@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C95F}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Mabry.Windows.Forms.Barcode</RootNamespace>
+    <AssemblyName>Mabry.Barcode</AssemblyName>
+    <TargetFrameworkVersion>v1.1</TargetFrameworkVersion>
+    <FileAlignment>4096</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="a.cs" />
+    <Compile Include="aa.cs" />
+    <Compile Include="ab.cs" />
+    <Compile Include="ac.cs" />
+    <Compile Include="ad.cs" />
+    <Compile Include="ae.cs" />
+    <Compile Include="af.cs" />
+    <Compile Include="ag.cs" />
+    <Compile Include="ah.cs" />
+    <Compile Include="ai.cs" />
+    <Compile Include="aj.cs" />
+    <Compile Include="ak.cs" />
+    <Compile Include="al.cs" />
+    <Compile Include="am.cs" />
+    <Compile Include="b.cs" />
+    <Compile Include="Barcode.cs" />
+    <Compile Include="c.cs" />
+    <Compile Include="d.cs" />
+    <Compile Include="DotfuscatorAttribute.cs" />
+    <Compile Include="e.cs" />
+    <Compile Include="f.cs" />
+    <Compile Include="g.cs" />
+    <Compile Include="h.cs" />
+    <Compile Include="i.cs" />
+    <Compile Include="j.cs" />
+    <Compile Include="k.cs" />
+    <Compile Include="l.cs" />
+    <Compile Include="Licenser.cs" />
+    <Compile Include="m.cs" />
+    <Compile Include="n.cs" />
+    <Compile Include="o.cs" />
+    <Compile Include="p.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="q.cs" />
+    <Compile Include="r.cs" />
+    <Compile Include="s.cs" />
+    <Compile Include="t.cs" />
+    <Compile Include="u.cs" />
+    <Compile Include="v.cs" />
+    <Compile Include="w.cs" />
+    <Compile Include="x.cs" />
+    <Compile Include="y.cs" />
+    <Compile Include="z.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Licenser.resources" />
+    <EmbeddedResource Include="Mabry\Windows\Forms\Barcode.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Mabry.Core\Mabry.Core.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C960}</Project>
+      <Name>Mabry.Core</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

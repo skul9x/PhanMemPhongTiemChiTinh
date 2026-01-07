@@ -1,0 +1,39 @@
+﻿using System;
+
+namespace Crownwood.Magic.Win32
+{
+	// Token: 0x02000092 RID: 146
+	public enum ShowWindowStyles : short
+	{
+		// Token: 0x040003C7 RID: 967
+		SW_HIDE,
+		// Token: 0x040003C8 RID: 968
+		SW_SHOWNORMAL,
+		// Token: 0x040003C9 RID: 969
+		SW_NORMAL = 1,
+		// Token: 0x040003CA RID: 970
+		SW_SHOWMINIMIZED,
+		// Token: 0x040003CB RID: 971
+		SW_SHOWMAXIMIZED,
+		// Token: 0x040003CC RID: 972
+		SW_MAXIMIZE = 3,
+		// Token: 0x040003CD RID: 973
+		SW_SHOWNOACTIVATE,
+		// Token: 0x040003CE RID: 974
+		SW_SHOW,
+		// Token: 0x040003CF RID: 975
+		SW_MINIMIZE,
+		// Token: 0x040003D0 RID: 976
+		SW_SHOWMINNOACTIVE,
+		// Token: 0x040003D1 RID: 977
+		SW_SHOWNA,
+		// Token: 0x040003D2 RID: 978
+		SW_RESTORE,
+		// Token: 0x040003D3 RID: 979
+		SW_SHOWDEFAULT,
+		// Token: 0x040003D4 RID: 980
+		SW_FORCEMINIMIZE,
+		// Token: 0x040003D5 RID: 981
+		SW_MAX = 11
+	}
+}

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Messages>
+  <Message>
+    <Msg_Code>MSG001</Msg_Code>
+    <VnMsg_Content>Thao tác thành công!</VnMsg_Content>
+    <EnMsg_Content>Operation successful!</EnMsg_Content>
+    <Msg_Type>INFOR</Msg_Type>
+    <VnMsg_Title>Thông báo</VnMsg_Title>
+    <EnMsg_Title>Information</EnMsg_Title>
+  </Message>
+  <Message>
+    <Msg_Code>MSG002</Msg_Code>
+    <VnMsg_Content>Bạn có chắc chắn muốn thực hiện thao tác này?</VnMsg_Content>
+    <EnMsg_Content>Are you sure you want to perform this action?</EnMsg_Content>
+    <Msg_Type>YESN</Msg_Type>
+    <VnMsg_Title>Xác nhận</VnMsg_Title>
+    <EnMsg_Title>Confirm</EnMsg_Title>
+  </Message>
+  <Message>
+    <Msg_Code>MSG003</Msg_Code>
+    <VnMsg_Content>Cảnh báo: Dữ liệu sẽ bị thay đổi!</VnMsg_Content>
+    <EnMsg_Content>Warning: Data will be changed!</EnMsg_Content>
+    <Msg_Type>WARN</Msg_Type>
+    <VnMsg_Title>Cảnh báo</VnMsg_Title>
+    <EnMsg_Title>Warning</EnMsg_Title>
+  </Message>
+  <Message>
+    <Msg_Code>MSG004</Msg_Code>
+    <VnMsg_Content>Có lỗi xảy ra trong quá trình xử lý!</VnMsg_Content>
+    <EnMsg_Content>An error occurred during processing!</EnMsg_Content>
+    <Msg_Type>ERR</Msg_Type>
+    <VnMsg_Title>Lỗi</VnMsg_Title>
+    <EnMsg_Title>Error</EnMsg_Title>
+  </Message>
+  <Message>
+    <Msg_Code>MSG005</Msg_Code>
+    <VnMsg_Content>Bạn có muốn tiếp tục không?</VnMsg_Content>
+    <EnMsg_Content>Do you want to continue?</EnMsg_Content>
+    <Msg_Type>OKC</Msg_Type>
+    <VnMsg_Title>Xác nhận</VnMsg_Title>
+    <EnMsg_Title>Confirm</EnMsg_Title>
+  </Message>
+  <Message>
+    <Msg_Code>SAVE_SUCCESS</Msg_Code>
+    <VnMsg_Content>Lưu dữ liệu thành công!</VnMsg_Content>
+    <EnMsg_Content>Data saved successfully!</EnMsg_Content>
+    <Msg_Type>INFOR</Msg_Type>
+    <VnMsg_Title>Thông báo</VnMsg_Title>
+    <EnMsg_Title>Information</EnMsg_Title>
+  </Message>
+  <Message>
+    <Msg_Code>DELETE_CONFIRM</Msg_Code>
+    <VnMsg_Content>Bạn có chắc chắn muốn xóa dữ liệu này?</VnMsg_Content>
+    <EnMsg_Content>Are you sure you want to delete this data?</EnMsg_Content>
+    <Msg_Type>YESN</Msg_Type>
+    <VnMsg_Title>Xác nhận xóa</VnMsg_Title>
+    <EnMsg_Title>Delete Confirmation</EnMsg_Title>
+  </Message>
+  <Message>
+    <Msg_Code>DELETE_SUCCESS</Msg_Code>
+    <VnMsg_Content>Xóa dữ liệu thành công!</VnMsg_Content>
+    <EnMsg_Content>Data deleted successfully!</EnMsg_Content>
+    <Msg_Type>INFOR</Msg_Type>
+    <VnMsg_Title>Thông báo</VnMsg_Title>
+    <EnMsg_Title>Information</EnMsg_Title>
+  </Message>
+  <Message>
+    <Msg_Code>REQUIRED_FIELD</Msg_Code>
+    <VnMsg_Content>Vui lòng nhập đầy đủ thông tin bắt buộc!</VnMsg_Content>
+    <EnMsg_Content>Please fill in all required fields!</EnMsg_Content>
+    <Msg_Type>WARN</Msg_Type>
+    <VnMsg_Title>Cảnh báo</VnMsg_Title>
+    <EnMsg_Title>Warning</EnMsg_Title>
+  </Message>
+  <Message>
+    <Msg_Code>NO_DATA</Msg_Code>
+    <VnMsg_Content>Không có dữ liệu!</VnMsg_Content>
+    <EnMsg_Content>No data found!</EnMsg_Content>
+    <Msg_Type>INFOR</Msg_Type>
+    <VnMsg_Title>Thông báo</VnMsg_Title>
+    <EnMsg_Title>Information</EnMsg_Title>
+  </Message>
+</Messages>

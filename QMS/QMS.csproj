@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C975}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>QMS</RootNamespace>
+    <AssemblyName>QMS</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>QMS.ico</ApplicationIcon>
+    <StartupObject>VNS.QMS.Program</StartupObject>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CachedCRPT_SOKHAM.cs" />
+    <Compile Include="CachedCRPT_SOTIEMCHUNG.cs" />
+    <Compile Include="CRPT_SOKHAM.cs" />
+    <Compile Include="CRPT_SOTIEMCHUNG.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <DependentUpon>Settings.settings</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="SView\UCs\medCheckBox.cs" />
+    <Compile Include="UCs\ucQMS.cs" />
+    <Compile Include="UCs\ucQMSItem.cs" />
+    <Compile Include="VNS\Core\Classes\ConnectionSQL.cs" />
+    <Compile Include="VNS\QMS\frm_QMS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VNS\QMS\frm_QMS.Designer.cs">
+      <DependentUpon>frm_QMS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VNS\QMS\frm_SoKham.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VNS\QMS\frm_SoKham.Designer.cs">
+      <DependentUpon>frm_SoKham.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VNS\QMS\Program.cs" />
+    <Compile Include="VNS\QMS\QMSProperties.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="CRPT_SOKHAM.rpt" />
+    <EmbeddedResource Include="CRPT_SOTIEMCHUNG.rpt" />
+    <EmbeddedResource Include="exe.licenses" />
+    <EmbeddedResource Include="Properties\Resources.resources" />
+    <EmbeddedResource Include="SView\UCs\medCheckBox.resources" />
+    <EmbeddedResource Include="UCs\ucQMS.resources" />
+    <EmbeddedResource Include="UCs\ucQMSItem.resources" />
+    <EmbeddedResource Include="VNS\QMS\frm_QMS.resources" />
+    <EmbeddedResource Include="VNS\QMS\frm_SoKham.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CrystalDecisions.CrystalReports.Engine\CrystalDecisions.CrystalReports.Engine.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C932}</Project>
+      <Name>CrystalDecisions.CrystalReports.Engine</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CrystalDecisions.ReportSource\CrystalDecisions.ReportSource.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C933}</Project>
+      <Name>CrystalDecisions.ReportSource</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CrystalDecisions.Shared\CrystalDecisions.Shared.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C934}</Project>
+      <Name>CrystalDecisions.Shared</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Microsoft.VisualBasic\Microsoft.VisualBasic.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C96B}</Project>
+      <Name>Microsoft.VisualBasic</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SubSonic\SubSonic.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C97B}</Project>
+      <Name>SubSonic</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml\System.Xml.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A7}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Dal.2\VNS.Dal.2.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C994}</Project>
+      <Name>VNS.Dal</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Libs\VNS.Libs.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C996}</Project>
+      <Name>VNS.Libs</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="app.manifest" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

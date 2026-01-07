@@ -1,0 +1,99 @@
+﻿using System;
+
+namespace Aspose.Words.NS039
+{
+	// Token: 0x02000396 RID: 918
+	internal enum enum000336
+	{
+		// Token: 0x04001C7E RID: 7294
+		f00120f = 2,
+		// Token: 0x04001C7F RID: 7295
+		f001210 = 4096,
+		// Token: 0x04001C80 RID: 7296
+		f001211 = 4103,
+		// Token: 0x04001C81 RID: 7297
+		f001212,
+		// Token: 0x04001C82 RID: 7298
+		f001213 = 4097,
+		// Token: 0x04001C83 RID: 7299
+		f001214 = 4114,
+		// Token: 0x04001C84 RID: 7300
+		f001215 = 514,
+		// Token: 0x04001C85 RID: 7301
+		f001216 = 4113,
+		// Token: 0x04001C86 RID: 7302
+		f001217 = 25,
+		// Token: 0x04001C87 RID: 7303
+		f001218 = 4116,
+		// Token: 0x04001C88 RID: 7304
+		f001219 = 11,
+		// Token: 0x04001C89 RID: 7305
+		f00121a = 4098,
+		// Token: 0x04001C8A RID: 7306
+		f00121b = 33,
+		// Token: 0x04001C8B RID: 7307
+		f00121c = 512,
+		// Token: 0x04001C8C RID: 7308
+		f00121d = 4105,
+		// Token: 0x04001C8D RID: 7309
+		f00121e = 5,
+		// Token: 0x04001C8E RID: 7310
+		f00121f = 42,
+		// Token: 0x04001C8F RID: 7311
+		f001220 = 513,
+		// Token: 0x04001C90 RID: 7312
+		f001221 = 258,
+		// Token: 0x04001C91 RID: 7313
+		f001222 = 12,
+		// Token: 0x04001C92 RID: 7314
+		f001223,
+		// Token: 0x04001C93 RID: 7315
+		f001224,
+		// Token: 0x04001C94 RID: 7316
+		f001225 = 256,
+		// Token: 0x04001C95 RID: 7317
+		f001226 = 2049,
+		// Token: 0x04001C96 RID: 7318
+		f001227 = 1,
+		// Token: 0x04001C97 RID: 7319
+		f001228 = 3,
+		// Token: 0x04001C98 RID: 7320
+		f001229 = 19,
+		// Token: 0x04001C99 RID: 7321
+		f00122a = 37,
+		// Token: 0x04001C9A RID: 7322
+		f00122b = 4101,
+		// Token: 0x04001C9B RID: 7323
+		f00122c = 38,
+		// Token: 0x04001C9C RID: 7324
+		f00122d = 4102,
+		// Token: 0x04001C9D RID: 7325
+		f00122e = 4115,
+		// Token: 0x04001C9E RID: 7326
+		f00122f = 4112,
+		// Token: 0x04001C9F RID: 7327
+		f001230 = 3073,
+		// Token: 0x04001CA0 RID: 7328
+		f001231 = 8,
+		// Token: 0x04001CA1 RID: 7329
+		f001232 = 4,
+		// Token: 0x04001CA2 RID: 7330
+		f001233 = 17,
+		// Token: 0x04001CA3 RID: 7331
+		f001234 = 21,
+		// Token: 0x04001CA4 RID: 7332
+		f001235,
+		// Token: 0x04001CA5 RID: 7333
+		f001236,
+		// Token: 0x04001CA6 RID: 7334
+		f001237 = 4568,
+		// Token: 0x04001CA7 RID: 7335
+		f001238 = 10,
+		// Token: 0x04001CA8 RID: 7336
+		f001239 = 4106,
+		// Token: 0x04001CA9 RID: 7337
+		f00123a,
+		// Token: 0x04001CAA RID: 7338
+		f00123b = 15
+	}
+}

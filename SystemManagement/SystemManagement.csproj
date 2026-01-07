@@ -1,0 +1,348 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C984}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>VietBaIT.HISLink.SystemManagement</RootNamespace>
+    <AssemblyName>SystemManagement</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>SystemManagement.ico</ApplicationIcon>
+    <StartupObject>VietBaIT.HISLink.SystemManagement.globalModule</StartupObject>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AboutBox1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AboutBox1.Designer.cs">
+      <DependentUpon>AboutBox1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="clsBuildTreeView.cs" />
+    <Compile Include="clsFunction.cs" />
+    <Compile Include="clsRole.cs" />
+    <Compile Include="clsTbrButton.cs" />
+    <Compile Include="clsUser.cs" />
+    <Compile Include="clsUtility.cs" />
+    <Compile Include="cls_Parameter.cs" />
+    <Compile Include="DVC_MenuItemForToolBar.cs" />
+    <Compile Include="DVC_ToolBarButton.cs" />
+    <Compile Include="frmAbout.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAbout.Designer.cs">
+      <DependentUpon>frmAbout.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManSysApp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManSysApp.Designer.cs">
+      <DependentUpon>frmManSysApp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmManSysApp_new.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManSysApp_new.Designer.cs">
+      <DependentUpon>frmManSysApp_new.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmSearchFunctions.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSearchFunctions.Designer.cs">
+      <DependentUpon>frmSearchFunctions.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmSearchTree.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSearchTree.Designer.cs">
+      <DependentUpon>frmSearchTree.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmSplash.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSplash.Designer.cs">
+      <DependentUpon>frmSplash.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_AddBranch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_AddBranch.Designer.cs">
+      <DependentUpon>Frm_AddBranch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_addImgAndIcon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_addImgAndIcon.Designer.cs">
+      <DependentUpon>frm_addImgAndIcon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_AddParameter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_AddParameter.Designer.cs">
+      <DependentUpon>frm_AddParameter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_BackupAndRestore.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_BackupAndRestore.Designer.cs">
+      <DependentUpon>frm_BackupAndRestore.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_ChangePwd.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_ChangePwd.Designer.cs">
+      <DependentUpon>frm_ChangePwd.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_ConfigurationOutput.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_ConfigurationOutput.Designer.cs">
+      <DependentUpon>frm_ConfigurationOutput.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_GetXMLFile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_GetXMLFile.Designer.cs">
+      <DependentUpon>frm_GetXMLFile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_ListImgsAndIcons.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_ListImgsAndIcons.Designer.cs">
+      <DependentUpon>frm_ListImgsAndIcons.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_ListOfRoleFunction.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_ListOfRoleFunction.Designer.cs">
+      <DependentUpon>frm_ListOfRoleFunction.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_ListUpdateVersion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_ListUpdateVersion.Designer.cs">
+      <DependentUpon>frm_ListUpdateVersion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_MultiLanguage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_MultiLanguage.Designer.cs">
+      <DependentUpon>frm_MultiLanguage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Options.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Options.Designer.cs">
+      <DependentUpon>frm_Options.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_TbrProperty.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_TbrProperty.Designer.cs">
+      <DependentUpon>frm_TbrProperty.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_UpdateVersion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_UpdateVersion.Designer.cs">
+      <DependentUpon>frm_UpdateVersion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_UpdateVersionBatch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_UpdateVersionBatch.Designer.cs">
+      <DependentUpon>frm_UpdateVersionBatch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_XuatMenuExcel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_XuatMenuExcel.Designer.cs">
+      <DependentUpon>Frm_XuatMenuExcel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="globalModule.cs" />
+    <Compile Include="IconMenuItem.cs" />
+    <Compile Include="InsertFunction.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InsertFunction.Designer.cs">
+      <DependentUpon>InsertFunction.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InsertGroup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InsertGroup.Designer.cs">
+      <DependentUpon>InsertGroup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InsertRole.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InsertRole.Designer.cs">
+      <DependentUpon>InsertRole.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InsertUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InsertUser.Designer.cs">
+      <DependentUpon>InsertUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="mdlMoneyToChar.cs" />
+    <Compile Include="My\MyApplication.cs" />
+    <Compile Include="My\MyComputer.cs" />
+    <Compile Include="My\MyProject.cs" />
+    <Compile Include="My\Resources\Resources.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SelectGroup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SelectGroup.Designer.cs">
+      <DependentUpon>SelectGroup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SelectUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SelectUser.Designer.cs">
+      <DependentUpon>SelectUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ToolBarBtn.cs" />
+    <Compile Include="_MenuItem.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="AboutBox1.resources" />
+    <EmbeddedResource Include="frmAbout.resources" />
+    <EmbeddedResource Include="frmLogin.resources" />
+    <EmbeddedResource Include="frmManSysApp.resources" />
+    <EmbeddedResource Include="frmManSysApp_new.resources" />
+    <EmbeddedResource Include="frmSearchFunctions.resources" />
+    <EmbeddedResource Include="frmSearchTree.resources" />
+    <EmbeddedResource Include="frmSplash.resources" />
+    <EmbeddedResource Include="Frm_AddBranch.resources" />
+    <EmbeddedResource Include="frm_addImgAndIcon.resources" />
+    <EmbeddedResource Include="frm_AddParameter.resources" />
+    <EmbeddedResource Include="frm_BackupAndRestore.resources" />
+    <EmbeddedResource Include="frm_ChangePwd.resources" />
+    <EmbeddedResource Include="frm_ConfigurationOutput.resources" />
+    <EmbeddedResource Include="frm_GetXMLFile.resources" />
+    <EmbeddedResource Include="frm_ListImgsAndIcons.resources" />
+    <EmbeddedResource Include="frm_ListOfRoleFunction.resources" />
+    <EmbeddedResource Include="frm_ListUpdateVersion.resources" />
+    <EmbeddedResource Include="frm_MultiLanguage.resources" />
+    <EmbeddedResource Include="frm_Options.resources" />
+    <EmbeddedResource Include="frm_TbrProperty.resources" />
+    <EmbeddedResource Include="frm_UpdateVersion.resources" />
+    <EmbeddedResource Include="frm_UpdateVersionBatch.resources" />
+    <EmbeddedResource Include="Frm_XuatMenuExcel.resources" />
+    <EmbeddedResource Include="IconMenuItem.resources" />
+    <EmbeddedResource Include="InsertFunction.resources" />
+    <EmbeddedResource Include="InsertGroup.resources" />
+    <EmbeddedResource Include="InsertRole.resources" />
+    <EmbeddedResource Include="InsertUser.resources" />
+    <EmbeddedResource Include="Resources.resources" />
+    <EmbeddedResource Include="SelectGroup.resources" />
+    <EmbeddedResource Include="SelectUser.resources" />
+    <EmbeddedResource Include="SysMan_DVC.plsk" />
+    <EmbeddedResource Include="SystemManagement.exe.licenses" />
+    <EmbeddedResource Include="ToolBarBtn.resources" />
+    <EmbeddedResource Include="_MenuItem.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\clsRegistry\clsRegistry.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C92A}</Project>
+      <Name>clsRegistry</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CreateKey\CreateKey.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C931}</Project>
+      <Name>CreateKey</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Encrypt\Encrypt.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C939}</Project>
+      <Name>Encrypt</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Interop.SQLDMO\Interop.SQLDMO.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C942}</Project>
+      <Name>Interop.SQLDMO</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Microsoft.VisualBasic\Microsoft.VisualBasic.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C96B}</Project>
+      <Name>Microsoft.VisualBasic</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\NLog\NLog.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C970}</Project>
+      <Name>NLog</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SysMessage\SysMessage.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C97C}</Project>
+      <Name>SysMessage</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Libs\VNS.Libs.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C996}</Project>
+      <Name>VNS.Libs</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\xvLogs\xvLogs.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C99D}</Project>
+      <Name>xvLogs</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="app.manifest" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

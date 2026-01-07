@@ -1,0 +1,192 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C946}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Janus.Data</RootNamespace>
+    <AssemblyName>Janus.Data.v3</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>4096</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="a.cs" />
+    <Compile Include="AggregateFunction.cs" />
+    <Compile Include="BindableList.cs" />
+    <Compile Include="BoundMode.cs" />
+    <Compile Include="CheckedBehavior.cs" />
+    <Compile Include="CheckedState.cs" />
+    <Compile Include="CollectionChangeType.cs" />
+    <Compile Include="CollectionChangingAction.cs" />
+    <Compile Include="ColumnBoundMode.cs" />
+    <Compile Include="CompareTarget.cs" />
+    <Compile Include="ConditionOperator.cs" />
+    <Compile Include="CustomGroupType.cs" />
+    <Compile Include="DataHolderRow.cs" />
+    <Compile Include="DataSourceManager.cs" />
+    <Compile Include="FilterEditType.cs" />
+    <Compile Include="FormatMode.cs" />
+    <Compile Include="GroupInterval.cs" />
+    <Compile Include="GroupMode.cs" />
+    <Compile Include="GroupTotals.cs" />
+    <Compile Include="HierarchicalGroupMode.cs" />
+    <Compile Include="HierarchicalMode.cs" />
+    <Compile Include="ICollectionOwner.cs" />
+    <Compile Include="IConditionOwner.cs" />
+    <Compile Include="IFilterCondition.cs" />
+    <Compile Include="IJanusChildTableCollection.cs" />
+    <Compile Include="IJanusCondition.cs" />
+    <Compile Include="IJanusConditionCollection.cs" />
+    <Compile Include="IJanusCustomGroup.cs" />
+    <Compile Include="IJanusCustomGroupCollection.cs" />
+    <Compile Include="IJanusCustomGroupRow.cs" />
+    <Compile Include="IJanusCustomGroupRowCollection.cs" />
+    <Compile Include="IJanusField.cs" />
+    <Compile Include="IJanusFieldCollection.cs" />
+    <Compile Include="IJanusGroup.cs" />
+    <Compile Include="IJanusGroupCollection.cs" />
+    <Compile Include="IJanusGroupTotal.cs" />
+    <Compile Include="IJanusGroupTotalCollection.cs" />
+    <Compile Include="IJanusSelfReferencingSettings.cs" />
+    <Compile Include="IJanusSortField.cs" />
+    <Compile Include="IJanusSortFieldCollection.cs" />
+    <Compile Include="IJanusStoredFilter.cs" />
+    <Compile Include="IJanusStoredFilterCollection.cs" />
+    <Compile Include="IJanusTable.cs" />
+    <Compile Include="IJanusValueItem.cs" />
+    <Compile Include="IJanusValueItemCollection.cs" />
+    <Compile Include="ILookUpTable.cs" />
+    <Compile Include="InheritableBoolean.cs" />
+    <Compile Include="Internal\JanusUnboundDataRow.cs" />
+    <Compile Include="Internal\JNSH.cs" />
+    <Compile Include="Internal\JNSK.cs" />
+    <Compile Include="Internal\JNSL.cs" />
+    <Compile Include="Internal\JNSW.cs" />
+    <Compile Include="ISupportFilterEditor.cs" />
+    <Compile Include="IValueConverter.cs" />
+    <Compile Include="IValueListOwner.cs" />
+    <Compile Include="JanusChildTableCollectionBase.cs" />
+    <Compile Include="JanusCollectionBase.cs" />
+    <Compile Include="JanusCollectionElement.cs" />
+    <Compile Include="JanusConditionBase.cs" />
+    <Compile Include="JanusConditionCollectionBase.cs" />
+    <Compile Include="JanusCustomGroupBase.cs" />
+    <Compile Include="JanusCustomGroupCollectionBase.cs" />
+    <Compile Include="JanusCustomGroupRowBase.cs" />
+    <Compile Include="JanusCustomGroupRowCollectionBase.cs" />
+    <Compile Include="JanusDataRow.cs" />
+    <Compile Include="JanusDataRowComparer.cs" />
+    <Compile Include="JanusFieldBase.cs" />
+    <Compile Include="JanusFieldCollectionBase.cs" />
+    <Compile Include="JanusGroupBase.cs" />
+    <Compile Include="JanusGroupCollectionBase.cs" />
+    <Compile Include="JanusGroupRow.cs" />
+    <Compile Include="JanusGroupTotalBase.cs" />
+    <Compile Include="JanusGroupTotalCollectionBase.cs" />
+    <Compile Include="JanusNewDataRow.cs" />
+    <Compile Include="JanusNewRowPosition.cs" />
+    <Compile Include="JanusRootRow.cs" />
+    <Compile Include="JanusRow.cs" />
+    <Compile Include="JanusRowCache.cs" />
+    <Compile Include="JanusRowCollection.cs" />
+    <Compile Include="JanusRowManager.cs" />
+    <Compile Include="JanusRowType.cs" />
+    <Compile Include="JanusSelfReferencingSettingsBase.cs" />
+    <Compile Include="JanusSortFieldBase.cs" />
+    <Compile Include="JanusSortFieldCollectionBase.cs" />
+    <Compile Include="JanusStoredFilterBase.cs" />
+    <Compile Include="JanusStoredFilterCollectionBase.cs" />
+    <Compile Include="JanusTableBase.cs" />
+    <Compile Include="JanusTableRow.cs" />
+    <Compile Include="JanusTotalRow.cs" />
+    <Compile Include="JanusValueItemBase.cs" />
+    <Compile Include="JanusValueItemCollectionBase.cs" />
+    <Compile Include="JNSA.cs" />
+    <Compile Include="JNSB.cs" />
+    <Compile Include="JNSC.cs" />
+    <Compile Include="JNSD.cs" />
+    <Compile Include="JNSE.cs" />
+    <Compile Include="JNSF.cs" />
+    <Compile Include="JNSG.cs" />
+    <Compile Include="JNSI.cs" />
+    <Compile Include="JNSJ.cs" />
+    <Compile Include="JNSM.cs" />
+    <Compile Include="JNSN.cs" />
+    <Compile Include="JNSO.cs" />
+    <Compile Include="JNSP.cs" />
+    <Compile Include="JNSQ.cs" />
+    <Compile Include="JNSR.cs" />
+    <Compile Include="JNSS.cs" />
+    <Compile Include="JNST.cs" />
+    <Compile Include="JNSV.cs" />
+    <Compile Include="JNSX.cs" />
+    <Compile Include="JNSY.cs" />
+    <Compile Include="LogicalOperator.cs" />
+    <Compile Include="NewRowPosition.cs" />
+    <Compile Include="OutlookDateRange.cs" />
+    <Compile Include="ParentRootMode.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <DependentUpon>Settings.settings</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="RowChangeType.cs" />
+    <Compile Include="RowCollectionType.cs" />
+    <Compile Include="SelfReferencingAggregationMode.cs" />
+    <Compile Include="SortOrder.cs" />
+    <Compile Include="TableListHolderRow.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

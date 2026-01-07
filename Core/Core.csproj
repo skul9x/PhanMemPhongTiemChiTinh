@@ -1,0 +1,239 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C92F}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Core</RootNamespace>
+    <AssemblyName>Core</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ApplicationIcon>Core.ico</ApplicationIcon>
+    <StartupObject>CIS.CoreApp.Program</StartupObject>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web.Services" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CIS2008\frm_Sysparams.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CIS2008\frm_Sysparams.Designer.cs">
+      <DependentUpon>frm_Sysparams.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CIS\ControlPanel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CIS\ControlPanel.Designer.cs">
+      <DependentUpon>ControlPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CIS\CoreApp\Conponent\TreeView.cs" />
+    <Compile Include="CIS\CoreApp\frm_ChangePass.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CIS\CoreApp\frm_ChangePass.Designer.cs">
+      <DependentUpon>frm_ChangePass.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CIS\CoreApp\frm_ChuyenKhoaKCB.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CIS\CoreApp\frm_ChuyenKhoaKCB.Designer.cs">
+      <DependentUpon>frm_ChuyenKhoaKCB.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CIS\CoreApp\frm_DonVi_LamViec.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CIS\CoreApp\frm_DonVi_LamViec.Designer.cs">
+      <DependentUpon>frm_DonVi_LamViec.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CIS\CoreApp\frm_MainForm_new.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CIS\CoreApp\frm_MainForm_new.Designer.cs">
+      <DependentUpon>frm_MainForm_new.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CIS\CoreApp\frm_Profile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CIS\CoreApp\frm_Profile.Designer.cs">
+      <DependentUpon>frm_Profile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CIS\CoreApp\frm_Settings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CIS\CoreApp\frm_Settings.Designer.cs">
+      <DependentUpon>frm_Settings.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CIS\CoreApp\Program.cs" />
+    <Compile Include="CIS\CoreApp\WS.cs" />
+    <Compile Include="EnDec.cs" />
+    <Compile Include="Leadtools\Demos\Messager.cs" />
+    <Compile Include="Leadtools\Demos\Support.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="VietBaIT\CoreApp\FormScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VietBaIT\CoreApp\FormScreen.Designer.cs">
+      <DependentUpon>FormScreen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VNSCore\AWS\GetConnectionStringCompletedEventArgs.cs" />
+    <Compile Include="VNSCore\AWS\GetConnectionStringCompletedEventHandler.cs" />
+    <Compile Include="VNSCore\AWS\IsValidLicenseCompletedEventArgs.cs" />
+    <Compile Include="VNSCore\AWS\IsValidLicenseCompletedEventHandler.cs" />
+    <Compile Include="VNSCore\AWS\IsValidLicenseTypeCompletedEventArgs.cs" />
+    <Compile Include="VNSCore\AWS\IsValidLicenseTypeCompletedEventHandler.cs" />
+    <Compile Include="VNSCore\AWS\LoginWS.cs" />
+    <Compile Include="VNSCore\FrmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VNSCore\FrmLogin.Designer.cs">
+      <DependentUpon>FrmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VNSCore\Properties\Resources.cs" />
+    <Compile Include="VNSCore\Properties\Settings.Designer.cs">
+      <DependentUpon>Settings.settings</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="VNS\Core\Classes\ConnectionSQL.cs" />
+    <Compile Include="VNS\Core\Classes\DynamicInitializer.cs" />
+    <Compile Include="VNS\Core\Classes\LoginService.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="CIS2008\frm_Sysparams.resources" />
+    <EmbeddedResource Include="CIS\ControlPanel.resources" />
+    <EmbeddedResource Include="CIS\CoreApp\frm_ChangePass.resources" />
+    <EmbeddedResource Include="CIS\CoreApp\frm_ChuyenKhoaKCB.resources" />
+    <EmbeddedResource Include="CIS\CoreApp\frm_DonVi_LamViec.resources" />
+    <EmbeddedResource Include="CIS\CoreApp\frm_MainForm_new.resources" />
+    <EmbeddedResource Include="CIS\CoreApp\frm_Profile.resources" />
+    <EmbeddedResource Include="CIS\CoreApp\frm_Settings.resources" />
+    <EmbeddedResource Include="Core.exe.licenses" />
+    <EmbeddedResource Include="VietBaIT\CoreApp\FormScreen.resources" />
+    <EmbeddedResource Include="VNSCore\FrmLogin.resources" />
+    <EmbeddedResource Include="VNSCore\Properties\Resources.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Encrypt\Encrypt.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C939}</Project>
+      <Name>Encrypt</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Windows.GridEX.v3\Janus.Windows.GridEX.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C94C}</Project>
+      <Name>Janus.Windows.GridEX.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Windows.UI.v3\Janus.Windows.UI.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C950}</Project>
+      <Name>Janus.Windows.UI.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Leadtools.Demos.Dialogs\Leadtools.Demos.Dialogs.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C959}</Project>
+      <Name>Leadtools.Demos.Dialogs</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Leadtools\Leadtools.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C95A}</Project>
+      <Name>Leadtools</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\NLog\NLog.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C970}</Project>
+      <Name>NLog</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SubSonic\SubSonic.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C97B}</Project>
+      <Name>SubSonic</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Bus\VNS.Bus.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C992}</Project>
+      <Name>VNS.Bus</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Dal.2\VNS.Dal.2.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C994}</Project>
+      <Name>VNS.Dal</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Libs\VNS.Libs.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C996}</Project>
+      <Name>VNS.Libs</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.UCs\VNS.UCs.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C998}</Project>
+      <Name>VNS.UCs</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="VNSCore\Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

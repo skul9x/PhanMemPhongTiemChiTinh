@@ -1,0 +1,12 @@
+﻿using System;
+using System.Runtime.CompilerServices;
+using Microsoft.VisualC;
+
+// Token: 0x020000A2 RID: 162
+[NativeCppClass]
+[DebugInfoInPDB]
+[MiscellaneousBits(64)]
+internal enum _BIN_TYPES
+{
+
+}

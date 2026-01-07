@@ -1,0 +1,196 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C98E}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>VMS.HIS.KSK</RootNamespace>
+    <AssemblyName>VMS.HIS.KSK</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Transactions" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Classess\BussinessKSK.cs" />
+    <Compile Include="Forms\FrmDanhMucKhachHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmDanhMucKhachHang.Designer.cs">
+      <DependentUpon>FrmDanhMucKhachHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FrmDanhSachNguoiKham.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmDanhSachNguoiKham.Designer.cs">
+      <DependentUpon>FrmDanhSachNguoiKham.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FrmThemMoiKhachHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmThemMoiKhachHang.Designer.cs">
+      <DependentUpon>FrmThemMoiKhachHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frm_ImportExcel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frm_ImportExcel.Designer.cs">
+      <DependentUpon>frm_ImportExcel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Microsoft\Office\Interop\Excel\AppEvents.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\AppEvents_Event.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\Application.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\DocEvents.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\DocEvents_Event.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\Range.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\Sheets.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\Workbook.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\WorkbookEvents.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\WorkbookEvents_Event.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\Workbooks.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\Worksheet.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\XlPlatform.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\XlRangeValueDataType.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\_Application.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\_Workbook.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\_Worksheet.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <DependentUpon>Settings.settings</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Forms\FrmDanhMucKhachHang.resources" />
+    <EmbeddedResource Include="Forms\FrmThemMoiKhachHang.resources" />
+    <EmbeddedResource Include="Forms\frm_ImportExcel.resources" />
+    <EmbeddedResource Include="Properties\Resources.resources" />
+    <EmbeddedResource Include="VMS.HIS.KSK.dll.licenses" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Janus.Windows.CalendarCombo.v3\Janus.Windows.CalendarCombo.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C948}</Project>
+      <Name>Janus.Windows.CalendarCombo.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Windows.GridEX.v3\Janus.Windows.GridEX.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C94C}</Project>
+      <Name>Janus.Windows.GridEX.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Windows.UI.v3\Janus.Windows.UI.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C950}</Project>
+      <Name>Janus.Windows.UI.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\NLog\NLog.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C970}</Project>
+      <Name>NLog</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SubSonic\SubSonic.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C97B}</Project>
+      <Name>SubSonic</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VMS.HLC.ASTM\VMS.HLC.ASTM.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C98F}</Project>
+      <Name>VMS.HLC.ASTM</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Bus\VNS.Bus.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C992}</Project>
+      <Name>VNS.Bus</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Dal.2\VNS.Dal.2.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C994}</Project>
+      <Name>VNS.Dal</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.HIS.UI\VNS.HIS.UI.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C995}</Project>
+      <Name>VNS.HIS.UI</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Libs\VNS.Libs.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C996}</Project>
+      <Name>VNS.Libs</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Libs\VNS.Libs.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C996}</Project>
+      <Name>VNS.Libs</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.UCs\VNS.UCs.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C998}</Project>
+      <Name>VNS.UCs</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

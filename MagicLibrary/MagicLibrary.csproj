@@ -1,0 +1,237 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C961}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Crownwood.Magic</RootNamespace>
+    <AssemblyName>MagicLibrary</AssemblyName>
+    <TargetFrameworkVersion>v1.0</TargetFrameworkVersion>
+    <FileAlignment>4096</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Design" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="-PrivateImplementationDetails-.cs" />
+    <Compile Include="Collections\CollectionChange.cs" />
+    <Compile Include="Collections\CollectionClear.cs" />
+    <Compile Include="Collections\CollectionWithEvents.cs" />
+    <Compile Include="Collections\ContentCollection.cs" />
+    <Compile Include="Collections\HotZoneCollection.cs" />
+    <Compile Include="Collections\ManagerContentCollection.cs" />
+    <Compile Include="Collections\MenuCommandCollection.cs" />
+    <Compile Include="Collections\StringCollection.cs" />
+    <Compile Include="Collections\TabGroupBaseCollection.cs" />
+    <Compile Include="Collections\TabPageCollection.cs" />
+    <Compile Include="Collections\TargetCollection.cs" />
+    <Compile Include="Collections\WindowCollection.cs" />
+    <Compile Include="Collections\WindowDetailCollection.cs" />
+    <Compile Include="Collections\WizardPageCollection.cs" />
+    <Compile Include="Collections\ZoneCollection.cs" />
+    <Compile Include="Common\ColorHelper.cs" />
+    <Compile Include="Common\ControlHelper.cs" />
+    <Compile Include="Common\ConversionHelper.cs" />
+    <Compile Include="Common\DebugHelper.cs" />
+    <Compile Include="Common\Direction.cs" />
+    <Compile Include="Common\DrawHelper.cs" />
+    <Compile Include="Common\Edge.cs" />
+    <Compile Include="Common\ResourceHelper.cs" />
+    <Compile Include="Common\VisualStyle.cs" />
+    <Compile Include="Controls\BorderForControl.cs" />
+    <Compile Include="Controls\InertButton.cs" />
+    <Compile Include="Controls\IResizeSource.cs" />
+    <Compile Include="Controls\ResizeAutoBar.cs" />
+    <Compile Include="Controls\ResizeBar.cs" />
+    <Compile Include="Controls\TabbedGroups.cs" />
+    <Compile Include="Controls\TabControl.cs" />
+    <Compile Include="Controls\TabControlDesigner.cs" />
+    <Compile Include="Controls\TabGroupBase.cs" />
+    <Compile Include="Controls\TabGroupLeaf.cs" />
+    <Compile Include="Controls\TabGroupSequence.cs" />
+    <Compile Include="Controls\TabPage.cs" />
+    <Compile Include="Controls\Target.cs" />
+    <Compile Include="Controls\TargetManager.cs" />
+    <Compile Include="Controls\TGCloseRequestEventArgs.cs" />
+    <Compile Include="Controls\TGContextMenuEventArgs.cs" />
+    <Compile Include="Controls\TGPageLoadingEventArgs.cs" />
+    <Compile Include="Controls\TGPageSavingEventArgs.cs" />
+    <Compile Include="Controls\WizardControl.cs" />
+    <Compile Include="Controls\WizardControlDesigner.cs" />
+    <Compile Include="Controls\WizardPage.cs" />
+    <Compile Include="Docking\AutoHidePanel.cs" />
+    <Compile Include="Docking\Content.cs" />
+    <Compile Include="Docking\ContextHandler.cs" />
+    <Compile Include="Docking\DockingManager.cs" />
+    <Compile Include="Docking\FloatingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Docking\FloatingForm.Designer.cs">
+      <DependentUpon>FloatingForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Docking\HotZone.cs" />
+    <Compile Include="Docking\HotZoneFloating.cs" />
+    <Compile Include="Docking\HotZoneNull.cs" />
+    <Compile Include="Docking\HotZoneReposition.cs" />
+    <Compile Include="Docking\HotZoneSequence.cs" />
+    <Compile Include="Docking\HotZoneTabbed.cs" />
+    <Compile Include="Docking\IHotZoneSource.cs" />
+    <Compile Include="Docking\IZoneMaximizeWindow.cs" />
+    <Compile Include="Docking\PropogateName.cs" />
+    <Compile Include="Docking\Redocker.cs" />
+    <Compile Include="Docking\RedockerContent.cs" />
+    <Compile Include="Docking\Restore.cs" />
+    <Compile Include="Docking\RestoreAutoHideAffinity.cs" />
+    <Compile Include="Docking\RestoreAutoHideState.cs" />
+    <Compile Include="Docking\RestoreContent.cs" />
+    <Compile Include="Docking\RestoreContentDockingAffinity.cs" />
+    <Compile Include="Docking\RestoreContentFloatingAffinity.cs" />
+    <Compile Include="Docking\RestoreContentState.cs" />
+    <Compile Include="Docking\RestoreWindowContent.cs" />
+    <Compile Include="Docking\RestoreZoneAffinity.cs" />
+    <Compile Include="Docking\State.cs" />
+    <Compile Include="Docking\TabStub.cs" />
+    <Compile Include="Docking\Window.cs" />
+    <Compile Include="Docking\WindowContent.cs" />
+    <Compile Include="Docking\WindowContentTabbed.cs" />
+    <Compile Include="Docking\WindowDetail.cs" />
+    <Compile Include="Docking\WindowDetailCaption.cs" />
+    <Compile Include="Docking\WindowDetailCaptionIDE.cs" />
+    <Compile Include="Docking\WindowDetailCaptionPlain.cs" />
+    <Compile Include="Docking\Zone.cs" />
+    <Compile Include="Docking\ZoneHelper.cs" />
+    <Compile Include="Docking\ZoneSequence.cs" />
+    <Compile Include="Forms\WizardDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\WizardDialog.Designer.cs">
+      <DependentUpon>WizardDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Menus\Animate.cs" />
+    <Compile Include="Menus\Animation.cs" />
+    <Compile Include="Menus\CommandHandler.cs" />
+    <Compile Include="Menus\DrawCommand.cs" />
+    <Compile Include="Menus\MenuCommand.cs" />
+    <Compile Include="Menus\MenuControl.cs" />
+    <Compile Include="Menus\MenuControlDesigner.cs" />
+    <Compile Include="Menus\PopupMenu.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Win32\AlphaFlags.cs" />
+    <Compile Include="Win32\AnimateFlags.cs" />
+    <Compile Include="Win32\BLENDFUNCTION.cs" />
+    <Compile Include="Win32\BrushStyles.cs" />
+    <Compile Include="Win32\CombineFlags.cs" />
+    <Compile Include="Win32\Cursors.cs" />
+    <Compile Include="Win32\DialogCodes.cs" />
+    <Compile Include="Win32\Gdi32.cs" />
+    <Compile Include="Win32\GetWindowLongFlags.cs" />
+    <Compile Include="Win32\HatchStyles.cs" />
+    <Compile Include="Win32\HitTest.cs" />
+    <Compile Include="Win32\LOGBRUSH.cs" />
+    <Compile Include="Win32\MouseActivateFlags.cs" />
+    <Compile Include="Win32\MSG.cs" />
+    <Compile Include="Win32\Msgs.cs" />
+    <Compile Include="Win32\PAINTSTRUCT.cs" />
+    <Compile Include="Win32\PeekMessageFlags.cs" />
+    <Compile Include="Win32\POINT.cs" />
+    <Compile Include="Win32\RasterOperations.cs" />
+    <Compile Include="Win32\RECT.cs" />
+    <Compile Include="Win32\SetWindowPosFlags.cs" />
+    <Compile Include="Win32\SetWindowPosZ.cs" />
+    <Compile Include="Win32\ShowWindowStyles.cs" />
+    <Compile Include="Win32\SIZE.cs" />
+    <Compile Include="Win32\SPIActions.cs" />
+    <Compile Include="Win32\SPIWinINIFlags.cs" />
+    <Compile Include="Win32\TrackerEventFlags.cs" />
+    <Compile Include="Win32\TRACKMOUSEEVENTS.cs" />
+    <Compile Include="Win32\UpdateLayeredWindowsFlags.cs" />
+    <Compile Include="Win32\User32.cs" />
+    <Compile Include="Win32\VirtualKeys.cs" />
+    <Compile Include="Win32\WindowExStyles.cs" />
+    <Compile Include="Win32\WindowStyles.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Controls\BorderForControl.resources" />
+    <EmbeddedResource Include="Controls\InertButton.bmp" />
+    <EmbeddedResource Include="Controls\InertButton.resources" />
+    <EmbeddedResource Include="Controls\ResizeBar\ResizeBar.resources" />
+    <EmbeddedResource Include="Controls\TabbedGroups.bmp" />
+    <EmbeddedResource Include="Controls\TabbedGroups.resources" />
+    <EmbeddedResource Include="Controls\TabControl.bmp" />
+    <EmbeddedResource Include="Controls\TabControl.resources" />
+    <EmbeddedResource Include="Controls\TabPage.resources" />
+    <EmbeddedResource Include="Controls\WizardControl.bmp" />
+    <EmbeddedResource Include="Controls\WizardControl.resources" />
+    <EmbeddedResource Include="Controls\WizardPage.resources" />
+    <EmbeddedResource Include="Crownwood.Magic.Resources.ImagesCaptionIDE.bmp" />
+    <EmbeddedResource Include="Crownwood.Magic.Resources.ImagesCaptionPlain.bmp" />
+    <EmbeddedResource Include="Crownwood.Magic.Resources.ImagesMenuControl.bmp" />
+    <EmbeddedResource Include="Crownwood.Magic.Resources.ImagesPopupMenu.bmp" />
+    <EmbeddedResource Include="Crownwood.Magic.Resources.ImagesTabbedGroups.bmp" />
+    <EmbeddedResource Include="Crownwood.Magic.Resources.ImagesTabControl.bmp" />
+    <EmbeddedResource Include="Crownwood.Magic.Resources.TabbedInvalid.cur" />
+    <EmbeddedResource Include="Crownwood.Magic.Resources.TabbedValid.cur" />
+    <EmbeddedResource Include="Crownwood.Magic.Resources.WizardPicture.bmp" />
+    <EmbeddedResource Include="Docking\AutoHidePanel.resources" />
+    <EmbeddedResource Include="Docking\FloatingForm.resources" />
+    <EmbeddedResource Include="Docking\Window.resources" />
+    <EmbeddedResource Include="Docking\WindowDetail.resources" />
+    <EmbeddedResource Include="Docking\WindowDetailCaption.resources" />
+    <EmbeddedResource Include="Docking\Zone.resources" />
+    <EmbeddedResource Include="Forms\WizardDialog.resources" />
+    <EmbeddedResource Include="Menus\MenuCommand.resources" />
+    <EmbeddedResource Include="Menus\MenuControl.bmp" />
+    <EmbeddedResource Include="Menus\MenuControl.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml\System.Xml.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A7}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

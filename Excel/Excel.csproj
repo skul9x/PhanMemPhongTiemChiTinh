@@ -1,0 +1,131 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C93B}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Excel</RootNamespace>
+    <AssemblyName>Excel</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Core\BinaryFormat\BIFFRECORDTYPE.cs" />
+    <Compile Include="Core\BinaryFormat\BIFFTYPE.cs" />
+    <Compile Include="Core\BinaryFormat\DECOLOR.cs" />
+    <Compile Include="Core\BinaryFormat\FATMARKERS.cs" />
+    <Compile Include="Core\BinaryFormat\FORMULAERROR.cs" />
+    <Compile Include="Core\BinaryFormat\STGTY.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffBlankCell.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffBOF.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffBoundSheet.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffContinue.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffDbCell.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffDimensions.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffEOF.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffFormatString.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffFormulaCell.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffFormulaString.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffIndex.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffIntegerCell.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffInterfaceHdr.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffLabelCell.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffLabelSSTCell.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffMulBlankCell.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffMulRKCell.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffNumberCell.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffQuickTip.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffRecord.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffRKCell.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffRow.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffSimpleValueRecord.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffSST.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffStream.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffUncalced.cs" />
+    <Compile Include="Core\BinaryFormat\XlsBiffWindow1.cs" />
+    <Compile Include="Core\BinaryFormat\XlsDirectoryEntry.cs" />
+    <Compile Include="Core\BinaryFormat\XlsFat.cs" />
+    <Compile Include="Core\BinaryFormat\XlsFormattedUnicodeString.cs" />
+    <Compile Include="Core\BinaryFormat\XlsHeader.cs" />
+    <Compile Include="Core\BinaryFormat\XlsRootDirectory.cs" />
+    <Compile Include="Core\BinaryFormat\XlsStream.cs" />
+    <Compile Include="Core\BinaryFormat\XlsWorkbookGlobals.cs" />
+    <Compile Include="Core\BinaryFormat\XlsWorksheet.cs" />
+    <Compile Include="Core\FormatReader.cs" />
+    <Compile Include="Core\Helpers.cs" />
+    <Compile Include="Core\OpenXmlFormat\XlsxDimension.cs" />
+    <Compile Include="Core\OpenXmlFormat\XlsxNumFmt.cs" />
+    <Compile Include="Core\OpenXmlFormat\XlsxSST.cs" />
+    <Compile Include="Core\OpenXmlFormat\XlsxStyles.cs" />
+    <Compile Include="Core\OpenXmlFormat\XlsxWorkbook.cs" />
+    <Compile Include="Core\OpenXmlFormat\XlsxWorksheet.cs" />
+    <Compile Include="Core\OpenXmlFormat\XlsxXf.cs" />
+    <Compile Include="Core\OpenXmlFormat\XmlReaderExtensions.cs" />
+    <Compile Include="Core\ReferenceHelper.cs" />
+    <Compile Include="Core\ZipWorker.cs" />
+    <Compile Include="Errors.cs" />
+    <Compile Include="ExcelBinaryReader.cs" />
+    <Compile Include="ExcelOpenXmlReader.cs" />
+    <Compile Include="ExcelReaderFactory.cs" />
+    <Compile Include="Exceptions\BiffRecordException.cs" />
+    <Compile Include="Exceptions\HeaderException.cs" />
+    <Compile Include="IExcelDataReader.cs" />
+    <Compile Include="Log\ILog.2.cs" />
+    <Compile Include="Log\ILog.cs" />
+    <Compile Include="Log\Log.cs" />
+    <Compile Include="Log\Logger\NullLog.cs" />
+    <Compile Include="Log\LogManager.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ReadOption.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ICSharpCode.SharpZipLib\ICSharpCode.SharpZipLib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C93F}</Project>
+      <Name>ICSharpCode.SharpZipLib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml\System.Xml.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A7}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

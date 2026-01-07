@@ -1,0 +1,141 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C948}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Janus.Windows.CalendarCombo</RootNamespace>
+    <AssemblyName>Janus.Windows.CalendarCombo.v3</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Design" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="a.cs" />
+    <Compile Include="BackgroundGradientMode.cs" />
+    <Compile Include="BorderStyle.cs" />
+    <Compile Include="ButtonAppearance.cs" />
+    <Compile Include="Calendar.cs" />
+    <Compile Include="CalendarBackgroundStyle.cs" />
+    <Compile Include="CalendarCombo.cs" />
+    <Compile Include="CalendarDayOfWeek.cs" />
+    <Compile Include="CalendarFormatStyle.cs" />
+    <Compile Include="CalendarLicenseProvider.cs" />
+    <Compile Include="ControlStyle.cs" />
+    <Compile Include="DateFormat.cs" />
+    <Compile Include="DatePortion.cs" />
+    <Compile Include="DayOfWeekAbbreviation.cs" />
+    <Compile Include="Design\CalendarComboDesigner.cs" />
+    <Compile Include="Design\ColorSchemeConverter.cs" />
+    <Compile Include="Design\ColorSchemeEditor.cs" />
+    <Compile Include="Design\DateTimeConverter.cs" />
+    <Compile Include="Design\DateTimeEditor.cs" />
+    <Compile Include="DropDownDesigner.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DropDownDesigner.Designer.cs">
+      <DependentUpon>DropDownDesigner.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DropDownEditor.cs" />
+    <Compile Include="EditStyle.cs" />
+    <Compile Include="FlagsEnumConverter.cs" />
+    <Compile Include="FlagsEnumEditor.cs" />
+    <Compile Include="FlatBorderHoverBehavior.cs" />
+    <Compile Include="HoverMode.cs" />
+    <Compile Include="JNSA.cs" />
+    <Compile Include="JNSC.cs" />
+    <Compile Include="JNSD.cs" />
+    <Compile Include="JNSE.cs" />
+    <Compile Include="JNSF.cs" />
+    <Compile Include="JNSG.cs" />
+    <Compile Include="JNSH.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="JNSH.Designer.cs">
+      <DependentUpon>JNSH.cs</DependentUpon>
+    </Compile>
+    <Compile Include="JNSI.cs" />
+    <Compile Include="JNSJ.cs" />
+    <Compile Include="JNSK.cs" />
+    <Compile Include="JNSL.cs" />
+    <Compile Include="JNSM.cs" />
+    <Compile Include="JNSN.cs" />
+    <Compile Include="JNSO.cs" />
+    <Compile Include="JNSP.cs" />
+    <Compile Include="JNSQ.cs" />
+    <Compile Include="JNSR.cs" />
+    <Compile Include="JNSS.cs" />
+    <Compile Include="JNST.cs" />
+    <Compile Include="JNSU.cs" />
+    <Compile Include="MaskedValidation.cs" />
+    <Compile Include="Office2007ColorScheme.cs" />
+    <Compile Include="ParseEventArgs.cs" />
+    <Compile Include="ParseEventHandler.cs" />
+    <Compile Include="PortionType.cs" />
+    <Compile Include="PredefinedStyle.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ResourceFile.cs" />
+    <Compile Include="ThemedArea.cs" />
+    <Compile Include="TriState.cs" />
+    <Compile Include="VisualStyle.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Calendar.resources" />
+    <EmbeddedResource Include="CalendarCombo.bmp" />
+    <EmbeddedResource Include="CalendarCombo.resources" />
+    <EmbeddedResource Include="DropDownDesigner.resources" />
+    <EmbeddedResource Include="JNSH.resources" />
+    <EmbeddedResource Include="ResourceFile.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Janus.Windows.Common.v3\Janus.Windows.Common.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C949}</Project>
+      <Name>Janus.Windows.Common.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

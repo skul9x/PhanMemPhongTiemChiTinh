@@ -1,0 +1,65 @@
+﻿using System;
+
+namespace System.Text
+{
+	/// <summary>Throws <see cref="T:System.Text.DecoderFallbackException" /> if an encoded input byte sequence cannot be converted to a decoded output character. This class cannot be inherited.</summary>
+	/// <filterpriority>2</filterpriority>
+	// Token: 0x02000A34 RID: 2612
+	[__DynamicallyInvokable]
+	[Serializable]
+	public sealed class DecoderExceptionFallback : DecoderFallback
+	{
+		/// <summary>Initializes a new instance of the <see cref="T:System.Text.DecoderExceptionFallback" /> class. </summary>
+		// Token: 0x06006665 RID: 26213 RVA: 0x001594EB File Offset: 0x001576EB
+		[__DynamicallyInvokable]
+		public DecoderExceptionFallback()
+		{
+		}
+
+		/// <summary>Initializes a new instance of the <see cref="T:System.Text.DecoderExceptionFallback" /> class. </summary>
+		/// <returns>A <see cref="T:System.Text.DecoderFallbackBuffer" /> object.</returns>
+		/// <filterpriority>2</filterpriority>
+		// Token: 0x06006666 RID: 26214 RVA: 0x001594F3 File Offset: 0x001576F3
+		[__DynamicallyInvokable]
+		public override DecoderFallbackBuffer CreateFallbackBuffer()
+		{
+			return new DecoderExceptionFallbackBuffer();
+		}
+
+		/// <summary>Gets the maximum number of characters this instance can return.</summary>
+		/// <returns>The return value is always zero.</returns>
+		/// <filterpriority>2</filterpriority>
+		// Token: 0x1700118A RID: 4490
+		// (get) Token: 0x06006667 RID: 26215 RVA: 0x001594FA File Offset: 0x001576FA
+		[__DynamicallyInvokable]
+		public override int MaxCharCount
+		{
+			[__DynamicallyInvokable]
+			get
+			{
+				return 0;
+			}
+		}
+
+		/// <summary>Indicates whether the current <see cref="T:System.Text.DecoderExceptionFallback" /> object and a specified object are equal.</summary>
+		/// <returns>true if <paramref name="value" /> is not null and is a <see cref="T:System.Text.DecoderExceptionFallback" /> object; otherwise, false.</returns>
+		/// <param name="value">An object that derives from the <see cref="T:System.Text.DecoderExceptionFallback" /> class.</param>
+		/// <filterpriority>2</filterpriority>
+		// Token: 0x06006668 RID: 26216 RVA: 0x00159500 File Offset: 0x00157700
+		[__DynamicallyInvokable]
+		public override bool Equals(object value)
+		{
+			return value is DecoderExceptionFallback;
+		}
+
+		/// <summary>Retrieves the hash code for this instance.</summary>
+		/// <returns>The return value is always the same arbitrary value, and has no special significance. </returns>
+		/// <filterpriority>2</filterpriority>
+		// Token: 0x06006669 RID: 26217 RVA: 0x0015951A File Offset: 0x0015771A
+		[__DynamicallyInvokable]
+		public override int GetHashCode()
+		{
+			return 879;
+		}
+	}
+}

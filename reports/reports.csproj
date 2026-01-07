@@ -1,0 +1,627 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C977}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>reports</RootNamespace>
+    <AssemblyName>reports</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <DependentUpon>Settings.settings</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Reports\baocao_chidinhcls_chitiet.cs" />
+    <Compile Include="Reports\baocao_chidinhcls_tonghop.cs" />
+    <Compile Include="Reports\baocao_danhsachhoadonthuphi.cs" />
+    <Compile Include="Reports\baocao_doanhthuphongkham_chitiet.cs" />
+    <Compile Include="Reports\baocao_doanhthuphongkham_tonghop.cs" />
+    <Compile Include="Reports\baocao_thutienkham_chitiet.cs" />
+    <Compile Include="Reports\baocao_thutienkham_tonghop.cs" />
+    <Compile Include="Reports\baocao_thutientheokhoa_chitiet.cs" />
+    <Compile Include="Reports\baocao_thutientheokhoa_tonghop.cs" />
+    <Compile Include="Reports\baocao_thuvienphi_chitiet.cs" />
+    <Compile Include="Reports\baocao_thuvienphi_tonghop.cs" />
+    <Compile Include="Reports\baocao_tiepdonbenhnhan_chitiet.cs" />
+    <Compile Include="Reports\baocao_tiepdonbenhnhan_tonghop.cs" />
+    <Compile Include="Reports\BCSoLuongNhapXuatTonKhoChanKhongNhom_HD.cs" />
+    <Compile Include="Reports\BCSoLuongNhapXuatTonKhoChan_HD.cs" />
+    <Compile Include="Reports\BCTongHopKhoLeKhongNhom.cs" />
+    <Compile Include="Reports\BHYT_05A_CT.cs" />
+    <Compile Include="Reports\BHYT_05A_TH.cs" />
+    <Compile Include="Reports\BHYT_14A_CU.cs" />
+    <Compile Include="Reports\BHYT_14A_MOI.cs" />
+    <Compile Include="Reports\BHYT_20A.cs" />
+    <Compile Include="Reports\BHYT_21A.cs" />
+    <Compile Include="Reports\BHYT_25A_CT_MAU1.cs" />
+    <Compile Include="Reports\BHYT_25A_CT_MAU2.cs" />
+    <Compile Include="Reports\BHYT_25A_TH.cs" />
+    <Compile Include="Reports\BHYT_79A_CT.cs" />
+    <Compile Include="Reports\BHYT_79A_TH.cs" />
+    <Compile Include="Reports\BHYT_InPhoi.cs" />
+    <Compile Include="Reports\Cachedbaocao_chidinhcls_chitiet.cs" />
+    <Compile Include="Reports\Cachedbaocao_chidinhcls_tonghop.cs" />
+    <Compile Include="Reports\Cachedbaocao_danhsachhoadonthuphi.cs" />
+    <Compile Include="Reports\Cachedbaocao_doanhthuphongkham_chitiet.cs" />
+    <Compile Include="Reports\Cachedbaocao_doanhthuphongkham_tonghop.cs" />
+    <Compile Include="Reports\Cachedbaocao_thutienkham_chitiet.cs" />
+    <Compile Include="Reports\Cachedbaocao_thutienkham_tonghop.cs" />
+    <Compile Include="Reports\Cachedbaocao_thutientheokhoa_chitiet.cs" />
+    <Compile Include="Reports\Cachedbaocao_thutientheokhoa_tonghop.cs" />
+    <Compile Include="Reports\Cachedbaocao_thuvienphi_chitiet.cs" />
+    <Compile Include="Reports\Cachedbaocao_thuvienphi_tonghop.cs" />
+    <Compile Include="Reports\Cachedbaocao_tiepdonbenhnhan_chitiet.cs" />
+    <Compile Include="Reports\Cachedbaocao_tiepdonbenhnhan_tonghop.cs" />
+    <Compile Include="Reports\CachedBCSoLuongNhapXuatTonKhoChanKhongNhom_HD.cs" />
+    <Compile Include="Reports\CachedBCSoLuongNhapXuatTonKhoChan_HD.cs" />
+    <Compile Include="Reports\CachedBCTongHopKhoLeKhongNhom.cs" />
+    <Compile Include="Reports\CachedBHYT_05A_CT.cs" />
+    <Compile Include="Reports\CachedBHYT_05A_TH.cs" />
+    <Compile Include="Reports\CachedBHYT_14A_CU.cs" />
+    <Compile Include="Reports\CachedBHYT_14A_MOI.cs" />
+    <Compile Include="Reports\CachedBHYT_20A.cs" />
+    <Compile Include="Reports\CachedBHYT_21A.cs" />
+    <Compile Include="Reports\CachedBHYT_25A_CT_MAU1.cs" />
+    <Compile Include="Reports\CachedBHYT_25A_CT_MAU2.cs" />
+    <Compile Include="Reports\CachedBHYT_25A_TH.cs" />
+    <Compile Include="Reports\CachedBHYT_79A_CT.cs" />
+    <Compile Include="Reports\CachedBHYT_79A_TH.cs" />
+    <Compile Include="Reports\CachedBHYT_InPhoi.cs" />
+    <Compile Include="Reports\CachedCRPT_BAOCAO_SLUONG_NHAPXUAT_TON_KHOCHAN_NHOM_LOAI.cs" />
+    <Compile Include="Reports\CachedCRPT_BAOCAO_SLUONG_NHAPXUAT_TON_KHOCHAN_NHOM_LOAI1.cs" />
+    <Compile Include="Reports\Cachedcrpt_PHIEUNHAPKHO_TAMPHUC.cs" />
+    <Compile Include="Reports\CachedCRPT_PHIEU_CAPPHATNOITRU_NEW.cs" />
+    <Compile Include="Reports\CachedCRPT_THETHUOC_KHOCHAN.cs" />
+    <Compile Include="Reports\CachedKYDONG_CRPT_TKE_THOP_THUOC.cs" />
+    <Compile Include="Reports\Cachednoitru_phieunhapvien.cs" />
+    <Compile Include="Reports\Cachedqhe_PhieuinGiaCLStheodoituong.cs" />
+    <Compile Include="Reports\Cachedquaythuoc_bienlaithanhtoan_A4.cs" />
+    <Compile Include="Reports\Cachedquaythuoc_bienlaithanhtoan_A5.cs" />
+    <Compile Include="Reports\Cachedquaythuoc_InDonthuocA4.cs" />
+    <Compile Include="Reports\Cachedquaythuoc_InDonthuocA5.cs" />
+    <Compile Include="Reports\Cachedthamkham_benh_an_ngoaitru.cs" />
+    <Compile Include="Reports\Cachedthamkham_benh_an_ngoaitru_tuyengiap.cs" />
+    <Compile Include="Reports\Cachedthamkham_benh_an_noitru.cs" />
+    <Compile Include="Reports\Cachedthamkham_benh_an_noitru_sub.cs" />
+    <Compile Include="Reports\Cachedthamkham_benh_an_thuong.cs" />
+    <Compile Include="Reports\Cachedthamkham_InDonthuocA4.cs" />
+    <Compile Include="Reports\Cachedthamkham_InDonthuocA5.cs" />
+    <Compile Include="Reports\Cachedthamkham_InphieuchidinhCLS_A4.cs" />
+    <Compile Include="Reports\Cachedthamkham_InphieuchidinhCLS_A5.cs" />
+    <Compile Include="Reports\Cachedthamkham_InphieuchidinhCLS_RIENG_A4.cs" />
+    <Compile Include="Reports\Cachedthamkham_InphieuchidinhCLS_RIENG_A5.cs" />
+    <Compile Include="Reports\Cachedthamkham_Inphieuchidinhtach_A5.cs" />
+    <Compile Include="Reports\Cachedthamkham_InphieuDiennao_A4.cs" />
+    <Compile Include="Reports\Cachedthamkham_InphieuHinhAnh_2Anh_A4.cs" />
+    <Compile Include="Reports\Cachedthamkham_InphieuHinhAnh_A4.cs" />
+    <Compile Include="Reports\Cachedthamkham_InphieuHinhAnh_A4_doc.cs" />
+    <Compile Include="Reports\Cachedthamkham_InphieuHinhAnh_Vertical_A4.cs" />
+    <Compile Include="Reports\Cachedthamkham_Inphieulinhthuocngoaitru_A4.cs" />
+    <Compile Include="Reports\Cachedthamkham_Inphieulinhthuocngoaitru_A5.cs" />
+    <Compile Include="Reports\Cachedthamkham_InPhieutomtatdieutringoaitru_A4.cs" />
+    <Compile Include="Reports\Cachedthamkham_InPhieutomtatdieutringoaitru_A5.cs" />
+    <Compile Include="Reports\Cachedthamkham_Inphieuxetnghiem_A4.cs" />
+    <Compile Include="Reports\Cachedthamkham_Inphieuxetnghiem_A5.cs" />
+    <Compile Include="Reports\Cachedthamkham_InphieuXQUANG_A4.cs" />
+    <Compile Include="Reports\Cachedthamkham_InphieuXQ_A4.cs" />
+    <Compile Include="Reports\Cachedthamkham_InphieuXQ_A5.cs" />
+    <Compile Include="Reports\Cachedthamkham_old_Inphieuchidinhtach_A4.cs" />
+    <Compile Include="Reports\Cachedthamkham_phieuchuyenvien.cs" />
+    <Compile Include="Reports\Cachedthamkham_phieuvaovien.cs" />
+    <Compile Include="Reports\Cachedthamkham_PHIEU_CHIDINH_CLS.cs" />
+    <Compile Include="Reports\Cachedthamkham_PHIEU_CHIDINH_CLS_A5.cs" />
+    <Compile Include="Reports\Cachedthamkham_PHIEU_CHIDINH_CLS_A5_DV.cs" />
+    <Compile Include="Reports\Cachedthamkham_PHIEU_CHIDINH_CLS_DV.cs" />
+    <Compile Include="Reports\Cachedthamkham_subreport_Inphieutomtatdieutrigoaitru_A4.cs" />
+    <Compile Include="Reports\Cachedthamkham_subreport_Inphieutomtatdieutrigoaitru_A5.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_Bienlai_BHYT_A4.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_Bienlai_BHYT_A4_miengiam.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_Bienlai_BHYT_A4_new.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_Bienlai_BHYT_A5.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_Bienlai_BHYT_A5_miengiam.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_Bienlai_BHYT_A5_new.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_Bienlai_Dichvu_A4.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_Bienlai_Dichvu_A5.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_Bienlai_Dichvu_Comiengiam_A4.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_Bienlai_Dichvu_Comiengiam_A5.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_crpt_PhieuDV.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_crpt_PhieuDV_A5.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_crpt_PhieuThu_BHYT_Cho_BN_A5.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_Hoadondo.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_InphieuBHYT_phuthu.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_PhieuBHYT_KD.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_PhieuBHYT_TRABNHAN.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_PhieuBHYT_TRABNHAN_KD.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_PhieuBHYT_Traituyen.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_PhieuBHYT_Traituyen_V2.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_PhieuBHYT_V2.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_PhieuBHYT_V2_HP.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_PhieuChi.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_PhieuDV.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_Phieuhoantien_A4.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_Phieuhoantien_A5.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_PhieuKCB.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_PhieuThu.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_PhieuThu_DM.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_PHIEUTHU_DONGCHITRA.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_RedInvoice.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_Thongkechiphikhambenh.cs" />
+    <Compile Include="Reports\Cachedthanhtoan_Thongkechiphikhambenh_v2.cs" />
+    <Compile Include="Reports\Cachedthuoc_baocaochitiet_nhapkho.cs" />
+    <Compile Include="Reports\Cachedthuoc_baocaokedon_theobacsy.cs" />
+    <Compile Include="Reports\Cachedthuoc_baocaothuocton_theokho.cs" />
+    <Compile Include="Reports\Cachedthuoc_baocaotrathuocnhacungcap.cs" />
+    <Compile Include="Reports\Cachedthuoc_baocao_chitiet_thuoccapphat_benhnhan.cs" />
+    <Compile Include="Reports\Cachedthuoc_baocao_danhsachBenhnhan_linhthuoc.cs" />
+    <Compile Include="Reports\Cachedthuoc_baocao_huythuoc.cs" />
+    <Compile Include="Reports\Cachedthuoc_baocao_huythuoc_P.cs" />
+    <Compile Include="Reports\Cachedthuoc_baocao_nhapkho_theonhacungcap.cs" />
+    <Compile Include="Reports\Cachedthuoc_baocao_nhapkho_theonhacungcap_P.cs" />
+    <Compile Include="Reports\Cachedthuoc_baocao_nhapxuattonkhole.cs" />
+    <Compile Include="Reports\Cachedthuoc_baocao_nhapxuattonkhole_theonhom.cs" />
+    <Compile Include="Reports\Cachedthuoc_baocao_nhapxuatton_khochan.cs" />
+    <Compile Include="Reports\Cachedthuoc_baocao_nhapxuatton_khochan_theonhom.cs" />
+    <Compile Include="Reports\Cachedthuoc_baocao_thanhly.cs" />
+    <Compile Include="Reports\Cachedthuoc_baocao_thuochethan.cs" />
+    <Compile Include="Reports\Cachedthuoc_bienban_huythuoc.cs" />
+    <Compile Include="Reports\Cachedthuoc_bienban_kiemkethuoc.cs" />
+    <Compile Include="Reports\Cachedthuoc_bienban_thanhly.cs" />
+    <Compile Include="Reports\Cachedthuoc_danhmucthuoc.cs" />
+    <Compile Include="Reports\Cachedthuoc_giathuoc_doituong.cs" />
+    <Compile Include="Reports\Cachedthuoc_noitru_phieudenghicapphatthuoc.cs" />
+    <Compile Include="Reports\Cachedthuoc_noitru_phieutonghopthuocgaynghiennoitru.cs" />
+    <Compile Include="Reports\Cachedthuoc_noitru_phieutonghopthuocnoitru.cs" />
+    <Compile Include="Reports\Cachedthuoc_noitru_phieutonghopvattunoitru.cs" />
+    <Compile Include="Reports\Cachedthuoc_noitru_phieuxacnhan_phatthuoc_benhnhan.cs" />
+    <Compile Include="Reports\Cachedthuoc_old_baocaonhapkhotheokho.cs" />
+    <Compile Include="Reports\Cachedthuoc_old_baocaonhapkho_theongay.cs" />
+    <Compile Include="Reports\Cachedthuoc_old_baocaonhapkho_theothuoc.cs" />
+    <Compile Include="Reports\Cachedthuoc_old_baocaothanhlythuoc.cs" />
+    <Compile Include="Reports\Cachedthuoc_old_baocaothuochethan_theokho.cs" />
+    <Compile Include="Reports\Cachedthuoc_old_baocaothuochethan_theongay.cs" />
+    <Compile Include="Reports\Cachedthuoc_old_baocaothuochethan_theothuoc.cs" />
+    <Compile Include="Reports\Cachedthuoc_old_baocaothuocton_theothuoc.cs" />
+    <Compile Include="Reports\Cachedthuoc_old_baocaovanchuyennoibo_theokho.cs" />
+    <Compile Include="Reports\Cachedthuoc_old_baocaovanchuyennoibo_theongay.cs" />
+    <Compile Include="Reports\Cachedthuoc_old_baocaovanchuyennoibo_theothuoc.cs" />
+    <Compile Include="Reports\Cachedthuoc_old_TonGia.cs" />
+    <Compile Include="Reports\Cachedthuoc_old_TonKho.cs" />
+    <Compile Include="Reports\Cachedthuoc_phieucapphatthuocnoitru.cs" />
+    <Compile Include="Reports\Cachedthuoc_phieucapphat_thuockhoa_PHIEUCAPPHATTHUOCKHOA.cs" />
+    <Compile Include="Reports\Cachedthuoc_phieudutru.cs" />
+    <Compile Include="Reports\Cachedthuoc_PhieuDutru_test.cs" />
+    <Compile Include="Reports\Cachedthuoc_phieunhapkho.cs" />
+    <Compile Include="Reports\Cachedthuoc_phieunhapkho_mau1.cs" />
+    <Compile Include="Reports\Cachedthuoc_phieunhaptrakho.cs" />
+    <Compile Include="Reports\Cachedthuoc_phieutrakholevekhochan.cs" />
+    <Compile Include="Reports\Cachedthuoc_phieutranhacungcap.cs" />
+    <Compile Include="Reports\Cachedthuoc_phieuxacnhan_trathuoc_benhnhan.cs" />
+    <Compile Include="Reports\Cachedthuoc_phieuxuatkho.cs" />
+    <Compile Include="Reports\Cachedthuoc_phieuxuatkho_mau1.cs" />
+    <Compile Include="Reports\Cachedthuoc_phieuxuatthuoc_gaynghien.cs" />
+    <Compile Include="Reports\Cachedthuoc_phieu_xuatkho_1lien.cs" />
+    <Compile Include="Reports\Cachedthuoc_phieu_xuatkho_2lien.cs" />
+    <Compile Include="Reports\Cachedthuoc_thethuoc.cs" />
+    <Compile Include="Reports\Cachedthuoc_thethuoc_chitiet.cs" />
+    <Compile Include="Reports\Cachedthuoc_thethuoc_khochan.cs" />
+    <Compile Include="Reports\Cachedthuoc_thethuoc_khole.cs" />
+    <Compile Include="Reports\Cachedthuoc_Tinhhinhcapphatthuoctheongay.cs" />
+    <Compile Include="Reports\Cachedthuoc_tke_thop_thuocTKE_THOP_THUOC.cs" />
+    <Compile Include="Reports\Cachedthuoc_tke_xnhan_thuoc_theongay.cs" />
+    <Compile Include="Reports\Cachedthuoc_Tonghoptonthuoctheongay.cs" />
+    <Compile Include="Reports\Cachedthuoc_YHHQInDSGiaTheoDoiTuong.cs" />
+    <Compile Include="Reports\Cachedthuoc_YHHQInDSThuocTheoDoiTuong.cs" />
+    <Compile Include="Reports\Cachedtiepdon_PhieuKCB_BHYT_A4.cs" />
+    <Compile Include="Reports\Cachedtiepdon_PhieuKCB_BHYT_A5.cs" />
+    <Compile Include="Reports\Cachedtiepdon_PhieuKCB_Dvu_A4.cs" />
+    <Compile Include="Reports\Cachedtiepdon_PhieuKCB_Dvu_A5.cs" />
+    <Compile Include="Reports\Cachedtiepdon_PHIEUKHAM_NHIET.cs" />
+    <Compile Include="Reports\CRPT_BAOCAO_SLUONG_NHAPXUAT_TON_KHOCHAN_NHOM_LOAI.cs" />
+    <Compile Include="Reports\CRPT_BAOCAO_SLUONG_NHAPXUAT_TON_KHOCHAN_NHOM_LOAI1.cs" />
+    <Compile Include="Reports\crpt_PHIEUNHAPKHO_TAMPHUC.cs" />
+    <Compile Include="Reports\CRPT_PHIEU_CAPPHATNOITRU_NEW.cs" />
+    <Compile Include="Reports\CRPT_THETHUOC_KHOCHAN.cs" />
+    <Compile Include="Reports\KYDONG_CRPT_TKE_THOP_THUOC.cs" />
+    <Compile Include="Reports\noitru_phieunhapvien.cs" />
+    <Compile Include="Reports\qhe_PhieuinGiaCLStheodoituong.cs" />
+    <Compile Include="Reports\quaythuoc_bienlaithanhtoan_A4.cs" />
+    <Compile Include="Reports\quaythuoc_bienlaithanhtoan_A5.cs" />
+    <Compile Include="Reports\quaythuoc_InDonthuocA4.cs" />
+    <Compile Include="Reports\quaythuoc_InDonthuocA5.cs" />
+    <Compile Include="Reports\thamkham_benh_an_ngoaitru.cs" />
+    <Compile Include="Reports\thamkham_benh_an_ngoaitru_tuyengiap.cs" />
+    <Compile Include="Reports\thamkham_benh_an_noitru.cs" />
+    <Compile Include="Reports\thamkham_benh_an_noitru_sub.cs" />
+    <Compile Include="Reports\thamkham_benh_an_thuong.cs" />
+    <Compile Include="Reports\thamkham_InDonthuocA4.cs" />
+    <Compile Include="Reports\thamkham_InDonthuocA5.cs" />
+    <Compile Include="Reports\thamkham_InphieuchidinhCLS_A4.cs" />
+    <Compile Include="Reports\thamkham_InphieuchidinhCLS_A5.cs" />
+    <Compile Include="Reports\thamkham_InphieuchidinhCLS_RIENG_A4.cs" />
+    <Compile Include="Reports\thamkham_InphieuchidinhCLS_RIENG_A5.cs" />
+    <Compile Include="Reports\thamkham_Inphieuchidinhtach_A5.cs" />
+    <Compile Include="Reports\thamkham_InphieuDiennao_A4.cs" />
+    <Compile Include="Reports\thamkham_InphieuHinhAnh_2Anh_A4.cs" />
+    <Compile Include="Reports\thamkham_InphieuHinhAnh_A4.cs" />
+    <Compile Include="Reports\thamkham_InphieuHinhAnh_A4_doc.cs" />
+    <Compile Include="Reports\thamkham_InphieuHinhAnh_Vertical_A4.cs" />
+    <Compile Include="Reports\thamkham_Inphieulinhthuocngoaitru_A4.cs" />
+    <Compile Include="Reports\thamkham_Inphieulinhthuocngoaitru_A5.cs" />
+    <Compile Include="Reports\thamkham_InPhieutomtatdieutringoaitru_A4.cs" />
+    <Compile Include="Reports\thamkham_InPhieutomtatdieutringoaitru_A5.cs" />
+    <Compile Include="Reports\thamkham_Inphieuxetnghiem_A4.cs" />
+    <Compile Include="Reports\thamkham_Inphieuxetnghiem_A5.cs" />
+    <Compile Include="Reports\thamkham_InphieuXQUANG_A4.cs" />
+    <Compile Include="Reports\thamkham_InphieuXQ_A4.cs" />
+    <Compile Include="Reports\thamkham_InphieuXQ_A5.cs" />
+    <Compile Include="Reports\thamkham_old_Inphieuchidinhtach_A4.cs" />
+    <Compile Include="Reports\thamkham_phieuchuyenvien.cs" />
+    <Compile Include="Reports\thamkham_phieuvaovien.cs" />
+    <Compile Include="Reports\thamkham_PHIEU_CHIDINH_CLS.cs" />
+    <Compile Include="Reports\thamkham_PHIEU_CHIDINH_CLS_A5.cs" />
+    <Compile Include="Reports\thamkham_PHIEU_CHIDINH_CLS_A5_DV.cs" />
+    <Compile Include="Reports\thamkham_PHIEU_CHIDINH_CLS_DV.cs" />
+    <Compile Include="Reports\thamkham_subreport_Inphieutomtatdieutrigoaitru_A4.cs" />
+    <Compile Include="Reports\thamkham_subreport_Inphieutomtatdieutrigoaitru_A5.cs" />
+    <Compile Include="Reports\thanhtoan_Bienlai_BHYT_A4.cs" />
+    <Compile Include="Reports\thanhtoan_Bienlai_BHYT_A4_miengiam.cs" />
+    <Compile Include="Reports\thanhtoan_Bienlai_BHYT_A4_new.cs" />
+    <Compile Include="Reports\thanhtoan_Bienlai_BHYT_A5.cs" />
+    <Compile Include="Reports\thanhtoan_Bienlai_BHYT_A5_miengiam.cs" />
+    <Compile Include="Reports\thanhtoan_Bienlai_BHYT_A5_new.cs" />
+    <Compile Include="Reports\thanhtoan_Bienlai_Dichvu_A4.cs" />
+    <Compile Include="Reports\thanhtoan_Bienlai_Dichvu_A5.cs" />
+    <Compile Include="Reports\thanhtoan_Bienlai_Dichvu_Comiengiam_A4.cs" />
+    <Compile Include="Reports\thanhtoan_Bienlai_Dichvu_Comiengiam_A5.cs" />
+    <Compile Include="Reports\thanhtoan_crpt_PhieuDV.cs" />
+    <Compile Include="Reports\thanhtoan_crpt_PhieuDV_A5.cs" />
+    <Compile Include="Reports\thanhtoan_crpt_PhieuThu_BHYT_Cho_BN_A5.cs" />
+    <Compile Include="Reports\thanhtoan_Hoadondo.cs" />
+    <Compile Include="Reports\thanhtoan_InphieuBHYT_phuthu.cs" />
+    <Compile Include="Reports\thanhtoan_PhieuBHYT_KD.cs" />
+    <Compile Include="Reports\thanhtoan_PhieuBHYT_TRABNHAN.cs" />
+    <Compile Include="Reports\thanhtoan_PhieuBHYT_TRABNHAN_KD.cs" />
+    <Compile Include="Reports\thanhtoan_PhieuBHYT_Traituyen.cs" />
+    <Compile Include="Reports\thanhtoan_PhieuBHYT_Traituyen_V2.cs" />
+    <Compile Include="Reports\thanhtoan_PhieuBHYT_V2.cs" />
+    <Compile Include="Reports\thanhtoan_PhieuBHYT_V2_HP.cs" />
+    <Compile Include="Reports\thanhtoan_PhieuChi.cs" />
+    <Compile Include="Reports\thanhtoan_PhieuDV.cs" />
+    <Compile Include="Reports\thanhtoan_Phieuhoantien_A4.cs" />
+    <Compile Include="Reports\thanhtoan_Phieuhoantien_A5.cs" />
+    <Compile Include="Reports\thanhtoan_PhieuKCB.cs" />
+    <Compile Include="Reports\thanhtoan_PhieuThu.cs" />
+    <Compile Include="Reports\thanhtoan_PhieuThu_DM.cs" />
+    <Compile Include="Reports\thanhtoan_PHIEUTHU_DONGCHITRA.cs" />
+    <Compile Include="Reports\thanhtoan_RedInvoice.cs" />
+    <Compile Include="Reports\thanhtoan_Thongkechiphikhambenh.cs" />
+    <Compile Include="Reports\thanhtoan_Thongkechiphikhambenh_v2.cs" />
+    <Compile Include="Reports\thuoc_baocaochitiet_nhapkho.cs" />
+    <Compile Include="Reports\thuoc_baocaokedon_theobacsy.cs" />
+    <Compile Include="Reports\thuoc_baocaothuocton_theokho.cs" />
+    <Compile Include="Reports\thuoc_baocaotrathuocnhacungcap.cs" />
+    <Compile Include="Reports\thuoc_baocao_chitiet_thuoccapphat_benhnhan.cs" />
+    <Compile Include="Reports\thuoc_baocao_danhsachBenhnhan_linhthuoc.cs" />
+    <Compile Include="Reports\thuoc_baocao_huythuoc.cs" />
+    <Compile Include="Reports\thuoc_baocao_huythuoc_P.cs" />
+    <Compile Include="Reports\thuoc_baocao_nhapkho_theonhacungcap.cs" />
+    <Compile Include="Reports\thuoc_baocao_nhapkho_theonhacungcap_P.cs" />
+    <Compile Include="Reports\thuoc_baocao_nhapxuattonkhole.cs" />
+    <Compile Include="Reports\thuoc_baocao_nhapxuattonkhole_theonhom.cs" />
+    <Compile Include="Reports\thuoc_baocao_nhapxuatton_khochan.cs" />
+    <Compile Include="Reports\thuoc_baocao_nhapxuatton_khochan_theonhom.cs" />
+    <Compile Include="Reports\thuoc_baocao_thanhly.cs" />
+    <Compile Include="Reports\thuoc_baocao_thuochethan.cs" />
+    <Compile Include="Reports\thuoc_bienban_huythuoc.cs" />
+    <Compile Include="Reports\thuoc_bienban_kiemkethuoc.cs" />
+    <Compile Include="Reports\thuoc_bienban_thanhly.cs" />
+    <Compile Include="Reports\thuoc_danhmucthuoc.cs" />
+    <Compile Include="Reports\thuoc_giathuoc_doituong.cs" />
+    <Compile Include="Reports\thuoc_noitru_phieudenghicapphatthuoc.cs" />
+    <Compile Include="Reports\thuoc_noitru_phieutonghopthuocgaynghiennoitru.cs" />
+    <Compile Include="Reports\thuoc_noitru_phieutonghopthuocnoitru.cs" />
+    <Compile Include="Reports\thuoc_noitru_phieutonghopvattunoitru.cs" />
+    <Compile Include="Reports\thuoc_noitru_phieuxacnhan_phatthuoc_benhnhan.cs" />
+    <Compile Include="Reports\thuoc_old_baocaonhapkhotheokho.cs" />
+    <Compile Include="Reports\thuoc_old_baocaonhapkho_theongay.cs" />
+    <Compile Include="Reports\thuoc_old_baocaonhapkho_theothuoc.cs" />
+    <Compile Include="Reports\thuoc_old_baocaothanhlythuoc.cs" />
+    <Compile Include="Reports\thuoc_old_baocaothuochethan_theokho.cs" />
+    <Compile Include="Reports\thuoc_old_baocaothuochethan_theongay.cs" />
+    <Compile Include="Reports\thuoc_old_baocaothuochethan_theothuoc.cs" />
+    <Compile Include="Reports\thuoc_old_baocaothuocton_theothuoc.cs" />
+    <Compile Include="Reports\thuoc_old_baocaovanchuyennoibo_theokho.cs" />
+    <Compile Include="Reports\thuoc_old_baocaovanchuyennoibo_theongay.cs" />
+    <Compile Include="Reports\thuoc_old_baocaovanchuyennoibo_theothuoc.cs" />
+    <Compile Include="Reports\thuoc_old_TonGia.cs" />
+    <Compile Include="Reports\thuoc_old_TonKho.cs" />
+    <Compile Include="Reports\thuoc_phieucapphatthuocnoitru.cs" />
+    <Compile Include="Reports\thuoc_phieucapphat_thuockhoa_PHIEUCAPPHATTHUOCKHOA.cs" />
+    <Compile Include="Reports\thuoc_phieudutru.cs" />
+    <Compile Include="Reports\thuoc_PhieuDutru_test.cs" />
+    <Compile Include="Reports\thuoc_phieunhapkho.cs" />
+    <Compile Include="Reports\thuoc_phieunhapkho_mau1.cs" />
+    <Compile Include="Reports\thuoc_phieunhaptrakho.cs" />
+    <Compile Include="Reports\thuoc_phieutrakholevekhochan.cs" />
+    <Compile Include="Reports\thuoc_phieutranhacungcap.cs" />
+    <Compile Include="Reports\thuoc_phieuxacnhan_trathuoc_benhnhan.cs" />
+    <Compile Include="Reports\thuoc_phieuxuatkho.cs" />
+    <Compile Include="Reports\thuoc_phieuxuatkho_mau1.cs" />
+    <Compile Include="Reports\thuoc_phieuxuatthuoc_gaynghien.cs" />
+    <Compile Include="Reports\thuoc_phieu_xuatkho_1lien.cs" />
+    <Compile Include="Reports\thuoc_phieu_xuatkho_2lien.cs" />
+    <Compile Include="Reports\thuoc_thethuoc.cs" />
+    <Compile Include="Reports\thuoc_thethuoc_chitiet.cs" />
+    <Compile Include="Reports\thuoc_thethuoc_khochan.cs" />
+    <Compile Include="Reports\thuoc_thethuoc_khole.cs" />
+    <Compile Include="Reports\thuoc_Tinhhinhcapphatthuoctheongay.cs" />
+    <Compile Include="Reports\thuoc_tke_thop_thuocTKE_THOP_THUOC.cs" />
+    <Compile Include="Reports\thuoc_tke_xnhan_thuoc_theongay.cs" />
+    <Compile Include="Reports\thuoc_Tonghoptonthuoctheongay.cs" />
+    <Compile Include="Reports\thuoc_YHHQInDSGiaTheoDoiTuong.cs" />
+    <Compile Include="Reports\thuoc_YHHQInDSThuocTheoDoiTuong.cs" />
+    <Compile Include="Reports\tiepdon_PhieuKCB_BHYT_A4.cs" />
+    <Compile Include="Reports\tiepdon_PhieuKCB_BHYT_A5.cs" />
+    <Compile Include="Reports\tiepdon_PhieuKCB_Dvu_A4.cs" />
+    <Compile Include="Reports\tiepdon_PhieuKCB_Dvu_A5.cs" />
+    <Compile Include="Reports\tiepdon_PHIEUKHAM_NHIET.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Properties\Resources.resources" />
+    <EmbeddedResource Include="Reports\baocao_chidinhcls_chitiet.rpt" />
+    <EmbeddedResource Include="Reports\baocao_chidinhcls_tonghop.rpt" />
+    <EmbeddedResource Include="Reports\baocao_danhsachhoadonthuphi.rpt" />
+    <EmbeddedResource Include="Reports\baocao_doanhthuphongkham_chitiet.rpt" />
+    <EmbeddedResource Include="Reports\baocao_doanhthuphongkham_tonghop.rpt" />
+    <EmbeddedResource Include="Reports\baocao_thutienkham_chitiet.rpt" />
+    <EmbeddedResource Include="Reports\baocao_thutienkham_tonghop.rpt" />
+    <EmbeddedResource Include="Reports\baocao_thutientheokhoa_chitiet.rpt" />
+    <EmbeddedResource Include="Reports\baocao_thutientheokhoa_tonghop.rpt" />
+    <EmbeddedResource Include="Reports\baocao_thuvienphi_chitiet.rpt" />
+    <EmbeddedResource Include="Reports\baocao_thuvienphi_tonghop.rpt" />
+    <EmbeddedResource Include="Reports\baocao_tiepdonbenhnhan_chitiet.rpt" />
+    <EmbeddedResource Include="Reports\baocao_tiepdonbenhnhan_tonghop.rpt" />
+    <EmbeddedResource Include="Reports\BCSoLuongNhapXuatTonKhoChanKhongNhom_HD.rpt" />
+    <EmbeddedResource Include="Reports\BCSoLuongNhapXuatTonKhoChan_HD.rpt" />
+    <EmbeddedResource Include="Reports\BCTongHopKhoLeKhongNhom.rpt" />
+    <EmbeddedResource Include="Reports\BHYT_05A_CT.rpt" />
+    <EmbeddedResource Include="Reports\BHYT_05A_TH.rpt" />
+    <EmbeddedResource Include="Reports\BHYT_14A_CU.rpt" />
+    <EmbeddedResource Include="Reports\BHYT_14A_MOI.rpt" />
+    <EmbeddedResource Include="Reports\BHYT_20A.rpt" />
+    <EmbeddedResource Include="Reports\BHYT_21A.rpt" />
+    <EmbeddedResource Include="Reports\BHYT_25A_CT_MAU1.rpt" />
+    <EmbeddedResource Include="Reports\BHYT_25A_CT_MAU2.rpt" />
+    <EmbeddedResource Include="Reports\BHYT_25A_TH.rpt" />
+    <EmbeddedResource Include="Reports\BHYT_79A_CT.rpt" />
+    <EmbeddedResource Include="Reports\BHYT_79A_TH.rpt" />
+    <EmbeddedResource Include="Reports\BHYT_InPhoi.rpt" />
+    <EmbeddedResource Include="Reports\CRPT_BAOCAO_SLUONG_NHAPXUAT_TON_KHOCHAN_NHOM_LOAI.rpt" />
+    <EmbeddedResource Include="Reports\CRPT_BAOCAO_SLUONG_NHAPXUAT_TON_KHOCHAN_NHOM_LOAI1.rpt" />
+    <EmbeddedResource Include="Reports\crpt_PHIEUNHAPKHO_TAMPHUC.rpt" />
+    <EmbeddedResource Include="Reports\CRPT_PHIEU_CAPPHATNOITRU_NEW.rpt" />
+    <EmbeddedResource Include="Reports\CRPT_THETHUOC_KHOCHAN.rpt" />
+    <EmbeddedResource Include="Reports\KYDONG_CRPT_TKE_THOP_THUOC.rpt" />
+    <EmbeddedResource Include="Reports\ListDrug.rpt" />
+    <EmbeddedResource Include="Reports\noitru_phieunhapvien.rpt" />
+    <EmbeddedResource Include="Reports\qhe_PhieuinGiaCLStheodoituong.rpt" />
+    <EmbeddedResource Include="Reports\quaythuoc_bienlaithanhtoan_A4.rpt" />
+    <EmbeddedResource Include="Reports\quaythuoc_bienlaithanhtoan_A5.rpt" />
+    <EmbeddedResource Include="Reports\quaythuoc_InDonthuocA4.rpt" />
+    <EmbeddedResource Include="Reports\quaythuoc_InDonthuocA5.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_benh_an_ngoaitru.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_benh_an_ngoaitru_tuyengiap.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_benh_an_noitru.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_benh_an_noitru_sub.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_benh_an_thuong.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_InDonthuocA4.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_InDonthuocA5.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_InphieuchidinhCLS_A4.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_InphieuchidinhCLS_A5.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_InphieuchidinhCLS_RIENG_A4.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_InphieuchidinhCLS_RIENG_A5.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_Inphieuchidinhtach_A5.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_InphieuDiennao_A4.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_InphieuDiennao_A5.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_InphieuDientim_A4.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_InphieuDientim_A5.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_InphieuHinhAnh_2Anh_A4.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_InphieuHinhAnh_A4.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_InphieuHinhAnh_A4_doc.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_InphieuHinhAnh_Vertical_A4.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_Inphieulinhthuocngoaitru_A4.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_Inphieulinhthuocngoaitru_A5.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_InphieuNoisoi_A4.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_InphieuNoisoi_A5.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_InphieuSieuam_A4.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_InphieuSieuam_A5.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_InPhieutomtatdieutringoaitru_A4.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_InPhieutomtatdieutringoaitru_A5.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_Inphieuxetnghiem_A4.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_Inphieuxetnghiem_A5.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_InphieuXQUANG_A4.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_InphieuXQ_A4.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_InphieuXQ_A5.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_old_Inphieuchidinhtach_A4.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_phieuchuyenvien.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_phieuvaovien.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_PHIEU_CHIDINH_CLS.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_PHIEU_CHIDINH_CLS_A5.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_PHIEU_CHIDINH_CLS_A5_DV.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_PHIEU_CHIDINH_CLS_DV.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_subreport_Inphieutomtatdieutrigoaitru_A4.rpt" />
+    <EmbeddedResource Include="Reports\thamkham_subreport_Inphieutomtatdieutrigoaitru_A5.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_Bienlai_BHYT_A4.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_Bienlai_BHYT_A4_miengiam.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_Bienlai_BHYT_A4_new.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_Bienlai_BHYT_A5.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_Bienlai_BHYT_A5_miengiam.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_Bienlai_BHYT_A5_new.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_Bienlai_Dichvu_A4.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_Bienlai_Dichvu_A5.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_Bienlai_Dichvu_Comiengiam_A4.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_Bienlai_Dichvu_Comiengiam_A5.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_crpt_PhieuDV.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_crpt_PhieuDV_A5.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_crpt_PhieuThu_BHYT_Cho_BN_A5.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_Hoadondo.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_InphieuBHYT_phuthu.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_PhieuBHYT_KD.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_PhieuBHYT_TRABNHAN.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_PhieuBHYT_TRABNHAN_KD.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_PhieuBHYT_Traituyen.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_PhieuBHYT_Traituyen_V2.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_PhieuBHYT_V2.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_PhieuBHYT_V2_HP.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_PhieuChi.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_PhieuDV.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_Phieuhoantien_A4.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_Phieuhoantien_A5.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_PhieuKCB.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_PhieuThu.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_PhieuThu_DM.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_PHIEUTHU_DONGCHITRA.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_RedInvoice.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_Thongkechiphikhambenh.rpt" />
+    <EmbeddedResource Include="Reports\thanhtoan_Thongkechiphikhambenh_v2.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_baocaochitiet_nhapkho.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_baocaokedon_theobacsy.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_baocaothuocton_theokho.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_baocaotrathuocnhacungcap.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_baocao_chitiet_thuoccapphat_benhnhan.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_baocao_danhsachBenhnhan_linhthuoc.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_baocao_huythuoc.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_baocao_huythuoc_P.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_baocao_nhapkho_theonhacungcap.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_baocao_nhapkho_theonhacungcap_P.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_baocao_nhapxuattonkhole.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_baocao_nhapxuattonkhole_theonhom.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_baocao_nhapxuatton_khochan.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_baocao_nhapxuatton_khochan_theonhom.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_baocao_thanhly.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_baocao_thuochethan.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_bienban_huythuoc.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_bienban_kiemkethuoc.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_bienban_thanhly.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_danhmucthuoc.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_giathuoc_doituong.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_noitru_phieudenghicapphatthuoc.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_noitru_phieutonghopthuocgaynghiennoitru.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_noitru_phieutonghopthuocnoitru.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_noitru_phieutonghopvattunoitru.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_noitru_phieuxacnhan_phatthuoc_benhnhan.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_old_baocaonhapkhotheokho.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_old_baocaonhapkho_theongay.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_old_baocaonhapkho_theothuoc.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_old_baocaothanhlythuoc.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_old_baocaothuochethan_theokho.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_old_baocaothuochethan_theongay.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_old_baocaothuochethan_theothuoc.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_old_baocaothuocton_theothuoc.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_old_baocaovanchuyennoibo_theokho.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_old_baocaovanchuyennoibo_theongay.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_old_baocaovanchuyennoibo_theothuoc.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_old_TonGia.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_old_TonKho.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_phieucapphatthuocnoitru.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_phieucapphat_thuockhoa_PHIEUCAPPHATTHUOCKHOA.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_phieudutru.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_PhieuDutru_test.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_phieunhapkho.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_phieunhapkho_mau1.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_phieunhaptrakho.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_phieutrakholevekhochan.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_phieutranhacungcap.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_phieuxacnhan_trathuoc_benhnhan.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_phieuxuatkho.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_phieuxuatkho_mau1.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_phieuxuatthuoc_gaynghien.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_phieu_xuatkho_1lien.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_phieu_xuatkho_2lien.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_thethuoc.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_thethuoc_chitiet.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_thethuoc_khochan.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_thethuoc_khole.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_Tinhhinhcapphatthuoctheongay.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_tke_thop_thuocTKE_THOP_THUOC.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_tke_xnhan_thuoc_theongay.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_Tonghoptonthuoctheongay.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_YHHQInDSGiaTheoDoiTuong.rpt" />
+    <EmbeddedResource Include="Reports\thuoc_YHHQInDSThuocTheoDoiTuong.rpt" />
+    <EmbeddedResource Include="Reports\tiepdon_PhieuKCB_BHYT_A4.rpt" />
+    <EmbeddedResource Include="Reports\tiepdon_PhieuKCB_BHYT_A5.rpt" />
+    <EmbeddedResource Include="Reports\tiepdon_PhieuKCB_Dvu_A4.rpt" />
+    <EmbeddedResource Include="Reports\tiepdon_PhieuKCB_Dvu_A5.rpt" />
+    <EmbeddedResource Include="Reports\tiepdon_PHIEUKHAM_NHIET.rpt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CrystalDecisions.CrystalReports.Engine\CrystalDecisions.CrystalReports.Engine.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C932}</Project>
+      <Name>CrystalDecisions.CrystalReports.Engine</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CrystalDecisions.ReportSource\CrystalDecisions.ReportSource.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C933}</Project>
+      <Name>CrystalDecisions.ReportSource</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CrystalDecisions.Shared\CrystalDecisions.Shared.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C934}</Project>
+      <Name>CrystalDecisions.Shared</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

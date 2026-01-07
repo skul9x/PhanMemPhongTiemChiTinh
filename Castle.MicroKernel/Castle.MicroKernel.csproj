@@ -1,0 +1,207 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C926}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Castle</RootNamespace>
+    <AssemblyName>Castle.MicroKernel</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>4096</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Configuration" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Facilities\EventWiring\EventWiringException.cs" />
+    <Compile Include="Facilities\EventWiring\EventWiringFacility.cs" />
+    <Compile Include="Facilities\EventWiring\WireInfo.cs" />
+    <Compile Include="Facilities\FactorySupport\AccessorActivator.cs" />
+    <Compile Include="Facilities\FactorySupport\FactoryActivator.cs" />
+    <Compile Include="Facilities\FactorySupport\FactorySupportFacility.cs" />
+    <Compile Include="Facilities\Remoting\RemoteActivator.cs" />
+    <Compile Include="Facilities\Remoting\RemoteActivatorThroughConnector.cs" />
+    <Compile Include="Facilities\Remoting\RemoteActivatorThroughRegistry.cs" />
+    <Compile Include="Facilities\Remoting\RemoteClientActivatedActivator.cs" />
+    <Compile Include="Facilities\Remoting\RemoteMarshallerActivator.cs" />
+    <Compile Include="Facilities\Remoting\RemotingFacility.cs" />
+    <Compile Include="Facilities\Remoting\RemotingInspector.cs" />
+    <Compile Include="Facilities\Remoting\RemotingRegistry.cs" />
+    <Compile Include="Facilities\Remoting\RemotingStrategy.cs" />
+    <Compile Include="Facilities\Startable\StartableFacility.cs" />
+    <Compile Include="Facilities\Startable\StartConcern.cs" />
+    <Compile Include="Facilities\Startable\StopConcern.cs" />
+    <Compile Include="Facilities\TypedFactory\Empty.cs" />
+    <Compile Include="Facilities\TypedFactory\FactoryEntry.cs" />
+    <Compile Include="Facilities\TypedFactory\FactoryInterceptor.cs" />
+    <Compile Include="Facilities\TypedFactory\TypedFactoryFacility.cs" />
+    <Compile Include="MicroKernel\AbstractSubSystem.cs" />
+    <Compile Include="MicroKernel\ComponentActivator\AbstractComponentActivator.cs" />
+    <Compile Include="MicroKernel\ComponentActivator\ComponentActivatorException.cs" />
+    <Compile Include="MicroKernel\ComponentActivator\DecomissioningResponsibility.cs" />
+    <Compile Include="MicroKernel\ComponentActivator\DecomissioningResponsibilityReference.cs" />
+    <Compile Include="MicroKernel\ComponentActivator\DefaultComponentActivator.cs" />
+    <Compile Include="MicroKernel\ComponentActivator\ExternalInstanceActivator.cs" />
+    <Compile Include="MicroKernel\ComponentActivator\WebUserControlComponentActivator.cs" />
+    <Compile Include="MicroKernel\ComponentDataDelegate.cs" />
+    <Compile Include="MicroKernel\ComponentInstanceDelegate.cs" />
+    <Compile Include="MicroKernel\ComponentModelDelegate.cs" />
+    <Compile Include="MicroKernel\ComponentNotFoundException.cs" />
+    <Compile Include="MicroKernel\ComponentRegistrationException.cs" />
+    <Compile Include="MicroKernel\CreationContext.cs" />
+    <Compile Include="MicroKernel\DefaultKernel.cs" />
+    <Compile Include="MicroKernel\DependencyDelegate.cs" />
+    <Compile Include="MicroKernel\DependencyTrackingScope.cs" />
+    <Compile Include="MicroKernel\Exceptions\CircularDependencyException.cs" />
+    <Compile Include="MicroKernel\ExtendedPropertiesConstants.cs" />
+    <Compile Include="MicroKernel\Facilities\AbstractFacility.cs" />
+    <Compile Include="MicroKernel\Facilities\FacilityException.cs" />
+    <Compile Include="MicroKernel\HandlerDelegate.cs" />
+    <Compile Include="MicroKernel\HandlerState.cs" />
+    <Compile Include="MicroKernel\HandlerStateDelegate.cs" />
+    <Compile Include="MicroKernel\Handlers\AbstractHandler.cs" />
+    <Compile Include="MicroKernel\Handlers\DefaultGenericHandler.cs" />
+    <Compile Include="MicroKernel\Handlers\DefaultHandler.cs" />
+    <Compile Include="MicroKernel\Handlers\DefaultHandlerFactory.cs" />
+    <Compile Include="MicroKernel\Handlers\HandlerException.cs" />
+    <Compile Include="MicroKernel\Handlers\IExposeDependencyInfo.cs" />
+    <Compile Include="MicroKernel\Handlers\ParentHandlerWithChildResolver.cs" />
+    <Compile Include="MicroKernel\IComponentActivator.cs" />
+    <Compile Include="MicroKernel\IComponentModelBuilder.cs" />
+    <Compile Include="MicroKernel\IConfigurationStore.cs" />
+    <Compile Include="MicroKernel\IDependencyResolver.cs" />
+    <Compile Include="MicroKernel\IFacility.cs" />
+    <Compile Include="MicroKernel\IHandler.cs" />
+    <Compile Include="MicroKernel\IHandlerFactory.cs" />
+    <Compile Include="MicroKernel\IKernel.cs" />
+    <Compile Include="MicroKernel\IKernelEvents.cs" />
+    <Compile Include="MicroKernel\ILifestyleManager.cs" />
+    <Compile Include="MicroKernel\INamingSubSystem.cs" />
+    <Compile Include="MicroKernel\IProxyFactory.cs" />
+    <Compile Include="MicroKernel\IReleasePolicy.cs" />
+    <Compile Include="MicroKernel\ISubDependencyResolver.cs" />
+    <Compile Include="MicroKernel\ISubSystem.cs" />
+    <Compile Include="MicroKernel\KernelEventSupport.cs" />
+    <Compile Include="MicroKernel\KernelException.cs" />
+    <Compile Include="MicroKernel\LifecycleConcerns\DisposalConcern.cs" />
+    <Compile Include="MicroKernel\LifecycleConcerns\ILifecycleConcern.cs" />
+    <Compile Include="MicroKernel\LifecycleConcerns\InitializationConcern.cs" />
+    <Compile Include="MicroKernel\LifecycleConcerns\SupportInitializeConcern.cs" />
+    <Compile Include="MicroKernel\Lifestyle\AbstractLifestyleManager.cs" />
+    <Compile Include="MicroKernel\Lifestyle\PerThreadLifestyleManager.cs" />
+    <Compile Include="MicroKernel\Lifestyle\PerWebRequestLifestyleManager.cs" />
+    <Compile Include="MicroKernel\Lifestyle\PerWebRequestLifestyleModule.cs" />
+    <Compile Include="MicroKernel\Lifestyle\PoolableLifestyleManager.cs" />
+    <Compile Include="MicroKernel\Lifestyle\Pool\DefaultPool.cs" />
+    <Compile Include="MicroKernel\Lifestyle\Pool\DefaultPoolFactory.cs" />
+    <Compile Include="MicroKernel\Lifestyle\Pool\IPool.cs" />
+    <Compile Include="MicroKernel\Lifestyle\Pool\IPoolFactory.cs" />
+    <Compile Include="MicroKernel\Lifestyle\Pool\PoolException.cs" />
+    <Compile Include="MicroKernel\Lifestyle\SingletonLifestyleManager.cs" />
+    <Compile Include="MicroKernel\Lifestyle\TransientLifestyleManager.cs" />
+    <Compile Include="MicroKernel\ModelBuilder\DefaultComponentModelBuilder.cs" />
+    <Compile Include="MicroKernel\ModelBuilder\IContributeComponentModelConstruction.cs" />
+    <Compile Include="MicroKernel\ModelBuilder\Inspectors\ComponentActivatorInspector.cs" />
+    <Compile Include="MicroKernel\ModelBuilder\Inspectors\ComponentProxyInspector.cs" />
+    <Compile Include="MicroKernel\ModelBuilder\Inspectors\ConfigurationModelInspector.cs" />
+    <Compile Include="MicroKernel\ModelBuilder\Inspectors\ConfigurationParametersInspector.cs" />
+    <Compile Include="MicroKernel\ModelBuilder\Inspectors\ConstructorDependenciesModelInspector.cs" />
+    <Compile Include="MicroKernel\ModelBuilder\Inspectors\GenericInspector.cs" />
+    <Compile Include="MicroKernel\ModelBuilder\Inspectors\InterceptorInspector.cs" />
+    <Compile Include="MicroKernel\ModelBuilder\Inspectors\LifecycleModelInspector.cs" />
+    <Compile Include="MicroKernel\ModelBuilder\Inspectors\LifestyleModelInspector.cs" />
+    <Compile Include="MicroKernel\ModelBuilder\Inspectors\MethodMetaInspector.cs" />
+    <Compile Include="MicroKernel\ModelBuilder\Inspectors\PropertiesDependenciesModelInspector.cs" />
+    <Compile Include="MicroKernel\Proxy\IProxyHook.cs" />
+    <Compile Include="MicroKernel\Proxy\NotSupportedProxyFactory.cs" />
+    <Compile Include="MicroKernel\Proxy\ProxyConstants.cs" />
+    <Compile Include="MicroKernel\Proxy\ProxyOptions.cs" />
+    <Compile Include="MicroKernel\Proxy\ProxyUtil.cs" />
+    <Compile Include="MicroKernel\Releasers\AllComponentsReleasePolicy.cs" />
+    <Compile Include="MicroKernel\Releasers\LifecycledComponentsReleasePolicy.cs" />
+    <Compile Include="MicroKernel\Releasers\NoTrackingReleasePolicy.cs" />
+    <Compile Include="MicroKernel\Resolvers\DefaultDependencyResolver.cs" />
+    <Compile Include="MicroKernel\Resolvers\DependencyResolverException.cs" />
+    <Compile Include="MicroKernel\SubSystemConstants.cs" />
+    <Compile Include="MicroKernel\SubSystems\Configuration\DefaultConfigurationStore.cs" />
+    <Compile Include="MicroKernel\SubSystems\Conversion\AbstractTypeConverter.cs" />
+    <Compile Include="MicroKernel\SubSystems\Conversion\ArrayConverter.cs" />
+    <Compile Include="MicroKernel\SubSystems\Conversion\AttributeAwareConverter.cs" />
+    <Compile Include="MicroKernel\SubSystems\Conversion\ComponentConverter.cs" />
+    <Compile Include="MicroKernel\SubSystems\Conversion\ConverterException.cs" />
+    <Compile Include="MicroKernel\SubSystems\Conversion\ConvertibleAttribute.cs" />
+    <Compile Include="MicroKernel\SubSystems\Conversion\DefaultComplexConverter.cs" />
+    <Compile Include="MicroKernel\SubSystems\Conversion\DefaultConversionManager.cs" />
+    <Compile Include="MicroKernel\SubSystems\Conversion\DictionaryConverter.cs" />
+    <Compile Include="MicroKernel\SubSystems\Conversion\EnumConverter.cs" />
+    <Compile Include="MicroKernel\SubSystems\Conversion\GenericDictionaryConverter.cs" />
+    <Compile Include="MicroKernel\SubSystems\Conversion\GenericListConverter.cs" />
+    <Compile Include="MicroKernel\SubSystems\Conversion\IConversionManager.cs" />
+    <Compile Include="MicroKernel\SubSystems\Conversion\IGenericCollectionConverterHelper.cs" />
+    <Compile Include="MicroKernel\SubSystems\Conversion\IKernelDependentConverter.cs" />
+    <Compile Include="MicroKernel\SubSystems\Conversion\ITypeConverter.cs" />
+    <Compile Include="MicroKernel\SubSystems\Conversion\ITypeConverterContext.cs" />
+    <Compile Include="MicroKernel\SubSystems\Conversion\ListConverter.cs" />
+    <Compile Include="MicroKernel\SubSystems\Conversion\PrimitiveConverter.cs" />
+    <Compile Include="MicroKernel\SubSystems\Conversion\TimeSpanConverter.cs" />
+    <Compile Include="MicroKernel\SubSystems\Conversion\TypeNameConverter.cs" />
+    <Compile Include="MicroKernel\SubSystems\Naming\BinaryTreeComponentName.cs" />
+    <Compile Include="MicroKernel\SubSystems\Naming\ComponentName.cs" />
+    <Compile Include="MicroKernel\SubSystems\Naming\DefaultNamingSubSystem.cs" />
+    <Compile Include="MicroKernel\SubSystems\Naming\KeySearchNamingSubSystem.cs" />
+    <Compile Include="MicroKernel\SubSystems\Naming\NamingPartsSubSystem.cs" />
+    <Compile Include="MicroKernel\SubSystems\Naming\TreeNode.cs" />
+    <Compile Include="MicroKernel\SubSystems\Resource\DefaultResourceSubSystem.cs" />
+    <Compile Include="MicroKernel\SubSystems\Resource\IResourceSubSystem.cs" />
+    <Compile Include="MicroKernel\Util\GenericTypeNameProvider.cs" />
+    <Compile Include="MicroKernel\Util\ReferenceComparer.cs" />
+    <Compile Include="MicroKernel\Util\ReferenceEqualityComparer.cs" />
+    <Compile Include="MicroKernel\Util\ReferenceExpressionUtil.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Castle.Core\Castle.Core.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C924}</Project>
+      <Name>Castle.Core</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Web\System.Web.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A4}</Project>
+      <Name>System.Web</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

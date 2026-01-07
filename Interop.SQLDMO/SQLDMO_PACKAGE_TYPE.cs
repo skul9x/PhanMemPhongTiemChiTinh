@@ -1,0 +1,19 @@
+﻿using System;
+
+namespace SQLDMO
+{
+	// Token: 0x02000021 RID: 33
+	public enum SQLDMO_PACKAGE_TYPE
+	{
+		// Token: 0x040001BB RID: 443
+		SQLDMO_Unknown,
+		// Token: 0x040001BC RID: 444
+		SQLDMO_OFFICE,
+		// Token: 0x040001BD RID: 445
+		SQLDMO_STANDARD,
+		// Token: 0x040001BE RID: 446
+		SQLDMO_ENTERPRISE,
+		// Token: 0x040001BF RID: 447
+		SQLDMO_MSDE
+	}
+}

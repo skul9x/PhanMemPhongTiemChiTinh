@@ -1,0 +1,134 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C966}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Microsoft.Practices.ObjectBuilder2</RootNamespace>
+    <AssemblyName>Microsoft.Practices.ObjectBuilder2</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>4096</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Builder.cs" />
+    <Compile Include="BuilderAwareStrategy.cs" />
+    <Compile Include="BuilderContext.cs" />
+    <Compile Include="BuilderStage.cs" />
+    <Compile Include="BuilderStrategy.cs" />
+    <Compile Include="BuildFailedException.cs" />
+    <Compile Include="BuildKey.cs" />
+    <Compile Include="BuildKeyMappingPolicy.cs" />
+    <Compile Include="BuildKeyMappingStrategy.cs" />
+    <Compile Include="BuildPlanStrategy.cs" />
+    <Compile Include="ConstructorSelectorPolicy.cs" />
+    <Compile Include="ConstructorSelectorPolicyBase.cs" />
+    <Compile Include="DefaultDynamicBuilderMethodCreatorPolicy.cs" />
+    <Compile Include="DependencyMissingException.cs" />
+    <Compile Include="DependencyResolverTrackerPolicy.cs" />
+    <Compile Include="DynamicBuildPlanGenerationContext.cs" />
+    <Compile Include="DynamicBuildPlanMethod.cs" />
+    <Compile Include="DynamicMethodBuildPlan.cs" />
+    <Compile Include="DynamicMethodBuildPlanCreatorPolicy.cs" />
+    <Compile Include="DynamicMethodCallStrategy.cs" />
+    <Compile Include="DynamicMethodConstructorStrategy.cs" />
+    <Compile Include="DynamicMethodPropertySetterStrategy.cs" />
+    <Compile Include="FixedTypeResolverPolicy.cs" />
+    <Compile Include="GenericTypeBuildKeyMappingPolicy.cs" />
+    <Compile Include="Guard.cs" />
+    <Compile Include="IBuilder.cs" />
+    <Compile Include="IBuilderAware.cs" />
+    <Compile Include="IBuilderContext.cs" />
+    <Compile Include="IBuilderPolicy.cs" />
+    <Compile Include="IBuilderStrategy.cs" />
+    <Compile Include="IBuildKey.cs" />
+    <Compile Include="IBuildKeyMappingPolicy.cs" />
+    <Compile Include="IBuildPlanCreatorPolicy.cs" />
+    <Compile Include="IBuildPlanPolicy.cs" />
+    <Compile Include="IConstructorSelectorPolicy.cs" />
+    <Compile Include="IDependencyResolverPolicy.cs" />
+    <Compile Include="IDependencyResolverTrackerPolicy.cs" />
+    <Compile Include="IDynamicBuilderMethodCreatorPolicy.cs" />
+    <Compile Include="ILifetimeContainer.cs" />
+    <Compile Include="ILifetimeFactoryPolicy.cs" />
+    <Compile Include="ILifetimePolicy.cs" />
+    <Compile Include="IllegalInjectionMethodException.cs" />
+    <Compile Include="IMethodSelectorPolicy.cs" />
+    <Compile Include="IPolicyList.cs" />
+    <Compile Include="IPropertySelectorPolicy.cs" />
+    <Compile Include="IReadableLocator.cs" />
+    <Compile Include="IReadWriteLocator.cs" />
+    <Compile Include="IRecoveryStack.cs" />
+    <Compile Include="IRequiresRecovery.cs" />
+    <Compile Include="IStagedStrategyChain.cs" />
+    <Compile Include="IStrategyChain.cs" />
+    <Compile Include="LifetimeContainer.cs" />
+    <Compile Include="LifetimeStrategy.cs" />
+    <Compile Include="Locator.cs" />
+    <Compile Include="MethodSelectorPolicy.cs" />
+    <Compile Include="MethodSelectorPolicyBase.cs" />
+    <Compile Include="NamedTypeBuildKey.cs" />
+    <Compile Include="PolicyList.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.cs" />
+    <Compile Include="PropertySelectorBase.cs" />
+    <Compile Include="PropertySelectorPolicy.cs" />
+    <Compile Include="ReadableLocator.cs" />
+    <Compile Include="ReadOnlyLocator.cs" />
+    <Compile Include="ReadWriteLocator.cs" />
+    <Compile Include="RecoveryStack.cs" />
+    <Compile Include="SelectedConstructor.cs" />
+    <Compile Include="SelectedMemberWithParameters.2.cs" />
+    <Compile Include="SelectedMemberWithParameters.cs" />
+    <Compile Include="SelectedMethod.cs" />
+    <Compile Include="SelectedProperty.cs" />
+    <Compile Include="Seq.2.cs" />
+    <Compile Include="Seq.cs" />
+    <Compile Include="Sequence.cs" />
+    <Compile Include="SingletonLifetimePolicy.cs" />
+    <Compile Include="StagedStrategyChain.cs" />
+    <Compile Include="StrategyChain.cs" />
+    <Compile Include="TransientLifetimePolicy.cs" />
+    <Compile Include="WeakRefDictionary.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Properties\Resources.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

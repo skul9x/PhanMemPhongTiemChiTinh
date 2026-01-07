@@ -1,0 +1,17 @@
+﻿using System;
+
+namespace Microsoft.QualityTools.Testing.Fakes.UnitTestIsolation
+{
+	// Token: 0x02000109 RID: 265
+	internal enum PROCESSOR_ARCHITECTURE : ushort
+	{
+		// Token: 0x04000064 RID: 100
+		PROCESSOR_ARCHITECTURE_AMD64 = 9,
+		// Token: 0x04000065 RID: 101
+		PROCESSOR_ARCHITECTURE_IA64 = 6,
+		// Token: 0x04000066 RID: 102
+		PROCESSOR_ARCHITECTURE_INTEL = 0,
+		// Token: 0x04000067 RID: 103
+		PROCESSOR_ARCHITECTURE_UNKNOWN = 65535
+	}
+}

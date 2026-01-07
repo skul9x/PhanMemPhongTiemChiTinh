@@ -1,0 +1,235 @@
+﻿using System;
+
+namespace Aspose.Words.NS046
+{
+	// Token: 0x020003FD RID: 1021
+	internal enum enum00039f
+	{
+		// Token: 0x04001E82 RID: 7810
+		f000090,
+		// Token: 0x04001E83 RID: 7811
+		f0013ee,
+		// Token: 0x04001E84 RID: 7812
+		f001087,
+		// Token: 0x04001E85 RID: 7813
+		f0007c4,
+		// Token: 0x04001E86 RID: 7814
+		f0013ef,
+		// Token: 0x04001E87 RID: 7815
+		f0013f0,
+		// Token: 0x04001E88 RID: 7816
+		f0013f1,
+		// Token: 0x04001E89 RID: 7817
+		f000b0b,
+		// Token: 0x04001E8A RID: 7818
+		f000b0c,
+		// Token: 0x04001E8B RID: 7819
+		f000a21,
+		// Token: 0x04001E8C RID: 7820
+		f0013f2,
+		// Token: 0x04001E8D RID: 7821
+		f0013f3,
+		// Token: 0x04001E8E RID: 7822
+		f0013f4,
+		// Token: 0x04001E8F RID: 7823
+		f0011f5,
+		// Token: 0x04001E90 RID: 7824
+		f000b0d,
+		// Token: 0x04001E91 RID: 7825
+		f000b0e,
+		// Token: 0x04001E92 RID: 7826
+		f0013f5,
+		// Token: 0x04001E93 RID: 7827
+		f0013f6,
+		// Token: 0x04001E94 RID: 7828
+		f0013f7,
+		// Token: 0x04001E95 RID: 7829
+		f0013f8,
+		// Token: 0x04001E96 RID: 7830
+		f0013f9,
+		// Token: 0x04001E97 RID: 7831
+		f0013fa,
+		// Token: 0x04001E98 RID: 7832
+		f0013fb,
+		// Token: 0x04001E99 RID: 7833
+		f0013fc,
+		// Token: 0x04001E9A RID: 7834
+		f0013fd,
+		// Token: 0x04001E9B RID: 7835
+		f0013fe,
+		// Token: 0x04001E9C RID: 7836
+		f0013ff,
+		// Token: 0x04001E9D RID: 7837
+		f001400,
+		// Token: 0x04001E9E RID: 7838
+		f001401,
+		// Token: 0x04001E9F RID: 7839
+		f001402,
+		// Token: 0x04001EA0 RID: 7840
+		f001403,
+		// Token: 0x04001EA1 RID: 7841
+		f001404,
+		// Token: 0x04001EA2 RID: 7842
+		f001405,
+		// Token: 0x04001EA3 RID: 7843
+		f001406,
+		// Token: 0x04001EA4 RID: 7844
+		f001407,
+		// Token: 0x04001EA5 RID: 7845
+		f001408,
+		// Token: 0x04001EA6 RID: 7846
+		f001409,
+		// Token: 0x04001EA7 RID: 7847
+		f00140a,
+		// Token: 0x04001EA8 RID: 7848
+		f00140b,
+		// Token: 0x04001EA9 RID: 7849
+		f00140c,
+		// Token: 0x04001EAA RID: 7850
+		f00140d,
+		// Token: 0x04001EAB RID: 7851
+		f00140e,
+		// Token: 0x04001EAC RID: 7852
+		f00140f,
+		// Token: 0x04001EAD RID: 7853
+		f001410,
+		// Token: 0x04001EAE RID: 7854
+		f001411,
+		// Token: 0x04001EAF RID: 7855
+		f001412,
+		// Token: 0x04001EB0 RID: 7856
+		f001413,
+		// Token: 0x04001EB1 RID: 7857
+		f001414,
+		// Token: 0x04001EB2 RID: 7858
+		f001415,
+		// Token: 0x04001EB3 RID: 7859
+		f000f42,
+		// Token: 0x04001EB4 RID: 7860
+		f000f43,
+		// Token: 0x04001EB5 RID: 7861
+		f001416,
+		// Token: 0x04001EB6 RID: 7862
+		f001417,
+		// Token: 0x04001EB7 RID: 7863
+		f001418,
+		// Token: 0x04001EB8 RID: 7864
+		f001419,
+		// Token: 0x04001EB9 RID: 7865
+		f000acd,
+		// Token: 0x04001EBA RID: 7866
+		f00141a,
+		// Token: 0x04001EBB RID: 7867
+		f00141b,
+		// Token: 0x04001EBC RID: 7868
+		f00141c,
+		// Token: 0x04001EBD RID: 7869
+		f00141d,
+		// Token: 0x04001EBE RID: 7870
+		f00141e,
+		// Token: 0x04001EBF RID: 7871
+		f00141f,
+		// Token: 0x04001EC0 RID: 7872
+		f001420,
+		// Token: 0x04001EC1 RID: 7873
+		f001421,
+		// Token: 0x04001EC2 RID: 7874
+		f001422,
+		// Token: 0x04001EC3 RID: 7875
+		f0004d5,
+		// Token: 0x04001EC4 RID: 7876
+		f000360,
+		// Token: 0x04001EC5 RID: 7877
+		f000361,
+		// Token: 0x04001EC6 RID: 7878
+		f000362,
+		// Token: 0x04001EC7 RID: 7879
+		f000363,
+		// Token: 0x04001EC8 RID: 7880
+		f000364,
+		// Token: 0x04001EC9 RID: 7881
+		f000365,
+		// Token: 0x04001ECA RID: 7882
+		f001423,
+		// Token: 0x04001ECB RID: 7883
+		f001424,
+		// Token: 0x04001ECC RID: 7884
+		f00006d,
+		// Token: 0x04001ECD RID: 7885
+		f00118e,
+		// Token: 0x04001ECE RID: 7886
+		f001425,
+		// Token: 0x04001ECF RID: 7887
+		f001426,
+		// Token: 0x04001ED0 RID: 7888
+		f001427,
+		// Token: 0x04001ED1 RID: 7889
+		f001428,
+		// Token: 0x04001ED2 RID: 7890
+		f001429,
+		// Token: 0x04001ED3 RID: 7891
+		f00142a,
+		// Token: 0x04001ED4 RID: 7892
+		f00142b,
+		// Token: 0x04001ED5 RID: 7893
+		f00142c,
+		// Token: 0x04001ED6 RID: 7894
+		f00142d,
+		// Token: 0x04001ED7 RID: 7895
+		f00142e,
+		// Token: 0x04001ED8 RID: 7896
+		f0008eb,
+		// Token: 0x04001ED9 RID: 7897
+		f00142f,
+		// Token: 0x04001EDA RID: 7898
+		f001430,
+		// Token: 0x04001EDB RID: 7899
+		f000e75,
+		// Token: 0x04001EDC RID: 7900
+		f001431,
+		// Token: 0x04001EDD RID: 7901
+		f001432,
+		// Token: 0x04001EDE RID: 7902
+		f001433,
+		// Token: 0x04001EDF RID: 7903
+		f001434,
+		// Token: 0x04001EE0 RID: 7904
+		f001435,
+		// Token: 0x04001EE1 RID: 7905
+		f001436,
+		// Token: 0x04001EE2 RID: 7906
+		f001437,
+		// Token: 0x04001EE3 RID: 7907
+		f001438,
+		// Token: 0x04001EE4 RID: 7908
+		f0009b2,
+		// Token: 0x04001EE5 RID: 7909
+		f001439,
+		// Token: 0x04001EE6 RID: 7910
+		f00143a,
+		// Token: 0x04001EE7 RID: 7911
+		f00143b,
+		// Token: 0x04001EE8 RID: 7912
+		f00143c,
+		// Token: 0x04001EE9 RID: 7913
+		f00143d,
+		// Token: 0x04001EEA RID: 7914
+		f00143e,
+		// Token: 0x04001EEB RID: 7915
+		f00143f,
+		// Token: 0x04001EEC RID: 7916
+		f001440,
+		// Token: 0x04001EED RID: 7917
+		f001441,
+		// Token: 0x04001EEE RID: 7918
+		f001442,
+		// Token: 0x04001EEF RID: 7919
+		f001443,
+		// Token: 0x04001EF0 RID: 7920
+		f001444,
+		// Token: 0x04001EF1 RID: 7921
+		f001445,
+		// Token: 0x04001EF2 RID: 7922
+		f001446
+	}
+}

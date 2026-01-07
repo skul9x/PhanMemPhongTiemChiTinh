@@ -1,0 +1,311 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C974}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Microsoft.Office.Core</RootNamespace>
+    <AssemblyName>office</AssemblyName>
+    <TargetFrameworkVersion>v1.1</TargetFrameworkVersion>
+    <FileAlignment>4096</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="stdole" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Adjustments.cs" />
+    <Compile Include="AnswerWizard.cs" />
+    <Compile Include="AnswerWizardFiles.cs" />
+    <Compile Include="Assistant.cs" />
+    <Compile Include="Balloon.cs" />
+    <Compile Include="BalloonCheckbox.cs" />
+    <Compile Include="BalloonCheckboxes.cs" />
+    <Compile Include="BalloonLabel.cs" />
+    <Compile Include="BalloonLabels.cs" />
+    <Compile Include="CalloutFormat.cs" />
+    <Compile Include="CanvasShapes.cs" />
+    <Compile Include="ColorFormat.cs" />
+    <Compile Include="COMAddIn.cs" />
+    <Compile Include="COMAddIns.cs" />
+    <Compile Include="CommandBar.cs" />
+    <Compile Include="CommandBarButton.cs" />
+    <Compile Include="CommandBarButtonClass.cs" />
+    <Compile Include="CommandBarComboBox.cs" />
+    <Compile Include="CommandBarComboBoxClass.cs" />
+    <Compile Include="CommandBarControl.cs" />
+    <Compile Include="CommandBarControls.cs" />
+    <Compile Include="CommandBarPopup.cs" />
+    <Compile Include="CommandBars.cs" />
+    <Compile Include="CommandBarsClass.cs" />
+    <Compile Include="ConnectorFormat.cs" />
+    <Compile Include="DiagramNode.cs" />
+    <Compile Include="DiagramNodeChildren.cs" />
+    <Compile Include="DiagramNodes.cs" />
+    <Compile Include="DocProperties.cs" />
+    <Compile Include="DocumentLibraryVersion.cs" />
+    <Compile Include="DocumentLibraryVersions.cs" />
+    <Compile Include="DocumentProperties.cs" />
+    <Compile Include="DocumentProperty.cs" />
+    <Compile Include="FileDialog.cs" />
+    <Compile Include="FileDialogFilter.cs" />
+    <Compile Include="FileDialogFilters.cs" />
+    <Compile Include="FileDialogSelectedItems.cs" />
+    <Compile Include="FileSearch.cs" />
+    <Compile Include="FileTypes.cs" />
+    <Compile Include="FillFormat.cs" />
+    <Compile Include="FoundFiles.cs" />
+    <Compile Include="FreeformBuilder.cs" />
+    <Compile Include="GroupShapes.cs" />
+    <Compile Include="HTMLProject.cs" />
+    <Compile Include="HTMLProjectItem.cs" />
+    <Compile Include="HTMLProjectItems.cs" />
+    <Compile Include="IAccessible.cs" />
+    <Compile Include="ICommandBarButtonEvents.cs" />
+    <Compile Include="ICommandBarComboBoxEvents.cs" />
+    <Compile Include="ICommandBarsEvents.cs" />
+    <Compile Include="IFind.cs" />
+    <Compile Include="IFoundFiles.cs" />
+    <Compile Include="ILicAgent.cs" />
+    <Compile Include="ILicValidator.cs" />
+    <Compile Include="ILicWizExternal.cs" />
+    <Compile Include="IMsoDiagram.cs" />
+    <Compile Include="IMsoDispCagNotifySink.cs" />
+    <Compile Include="IMsoEnvelopeVB.cs" />
+    <Compile Include="IMsoEnvelopeVBEvents.cs" />
+    <Compile Include="IMsoEnvelopeVBEvents_EnvelopeHideEventHandler.cs" />
+    <Compile Include="IMsoEnvelopeVBEvents_EnvelopeShowEventHandler.cs" />
+    <Compile Include="IMsoEnvelopeVBEvents_Event.cs" />
+    <Compile Include="IMsoEnvelopeVBEvents_EventProvider.cs" />
+    <Compile Include="IMsoEnvelopeVBEvents_SinkHelper.cs" />
+    <Compile Include="IMsoEServicesDialog.cs" />
+    <Compile Include="LanguageSettings.cs" />
+    <Compile Include="LineFormat.cs" />
+    <Compile Include="MailFormat.cs" />
+    <Compile Include="MsoAlertButtonType.cs" />
+    <Compile Include="MsoAlertCancelType.cs" />
+    <Compile Include="MsoAlertDefaultType.cs" />
+    <Compile Include="MsoAlertIconType.cs" />
+    <Compile Include="MsoAlignCmd.cs" />
+    <Compile Include="MsoAnimationType.cs" />
+    <Compile Include="MsoAppLanguageID.cs" />
+    <Compile Include="MsoArrowheadLength.cs" />
+    <Compile Include="MsoArrowheadStyle.cs" />
+    <Compile Include="MsoArrowheadWidth.cs" />
+    <Compile Include="MsoAutomationSecurity.cs" />
+    <Compile Include="MsoAutoShapeType.cs" />
+    <Compile Include="MsoBalloonButtonType.cs" />
+    <Compile Include="MsoBalloonErrorType.cs" />
+    <Compile Include="MsoBalloonType.cs" />
+    <Compile Include="MsoBarPosition.cs" />
+    <Compile Include="MsoBarProtection.cs" />
+    <Compile Include="MsoBarRow.cs" />
+    <Compile Include="MsoBarType.cs" />
+    <Compile Include="MsoBlackWhiteMode.cs" />
+    <Compile Include="MsoButtonSetType.cs" />
+    <Compile Include="MsoButtonState.cs" />
+    <Compile Include="MsoButtonStyle.cs" />
+    <Compile Include="MsoButtonStyleHidden.cs" />
+    <Compile Include="MsoCalloutAngleType.cs" />
+    <Compile Include="MsoCalloutDropType.cs" />
+    <Compile Include="MsoCalloutType.cs" />
+    <Compile Include="MsoCharacterSet.cs" />
+    <Compile Include="MsoColorType.cs" />
+    <Compile Include="MsoComboStyle.cs" />
+    <Compile Include="MsoCommandBarButtonHyperlinkType.cs" />
+    <Compile Include="MsoCondition.cs" />
+    <Compile Include="MsoConnector.cs" />
+    <Compile Include="MsoConnectorType.cs" />
+    <Compile Include="MsoControlOLEUsage.cs" />
+    <Compile Include="MsoControlType.cs" />
+    <Compile Include="MsoDebugOptions.cs" />
+    <Compile Include="MsoDiagramNodeType.cs" />
+    <Compile Include="MsoDiagramType.cs" />
+    <Compile Include="MsoDistributeCmd.cs" />
+    <Compile Include="MsoDocProperties.cs" />
+    <Compile Include="MsoEditingType.cs" />
+    <Compile Include="MsoEncoding.cs" />
+    <Compile Include="MsoEnvelope.cs" />
+    <Compile Include="MsoEnvelopeClass.cs" />
+    <Compile Include="MsoExtraInfoMethod.cs" />
+    <Compile Include="MsoExtrusionColorType.cs" />
+    <Compile Include="MsoFarEastLineBreakLanguageID.cs" />
+    <Compile Include="MsoFeatureInstall.cs" />
+    <Compile Include="MsoFileDialogType.cs" />
+    <Compile Include="MsoFileDialogView.cs" />
+    <Compile Include="MsoFileFindListBy.cs" />
+    <Compile Include="MsoFileFindOptions.cs" />
+    <Compile Include="MsoFileFindSortBy.cs" />
+    <Compile Include="MsoFileFindView.cs" />
+    <Compile Include="MsoFileNewAction.cs" />
+    <Compile Include="MsoFileNewSection.cs" />
+    <Compile Include="MsoFileType.cs" />
+    <Compile Include="MsoFillType.cs" />
+    <Compile Include="MsoFilterComparison.cs" />
+    <Compile Include="MsoFilterConjunction.cs" />
+    <Compile Include="MsoFlipCmd.cs" />
+    <Compile Include="MsoGradientColorType.cs" />
+    <Compile Include="MsoGradientStyle.cs" />
+    <Compile Include="MsoHorizontalAnchor.cs" />
+    <Compile Include="MsoHTMLProjectOpen.cs" />
+    <Compile Include="MsoHTMLProjectState.cs" />
+    <Compile Include="MsoHyperlinkType.cs" />
+    <Compile Include="MsoIconType.cs" />
+    <Compile Include="MsoLanguageID.cs" />
+    <Compile Include="MsoLanguageIDHidden.cs" />
+    <Compile Include="MsoLastModified.cs" />
+    <Compile Include="MsoLineDashStyle.cs" />
+    <Compile Include="MsoLineStyle.cs" />
+    <Compile Include="MsoMenuAnimation.cs" />
+    <Compile Include="MsoMixedType.cs" />
+    <Compile Include="MsoModeType.cs" />
+    <Compile Include="MsoMoveRow.cs" />
+    <Compile Include="MsoOLEMenuGroup.cs" />
+    <Compile Include="MsoOrgChartLayoutType.cs" />
+    <Compile Include="MsoOrgChartOrientation.cs" />
+    <Compile Include="MsoOrientation.cs" />
+    <Compile Include="MsoPatternType.cs" />
+    <Compile Include="MsoPermission.cs" />
+    <Compile Include="MsoPictureColorType.cs" />
+    <Compile Include="MsoPresetExtrusionDirection.cs" />
+    <Compile Include="MsoPresetGradientType.cs" />
+    <Compile Include="MsoPresetLightingDirection.cs" />
+    <Compile Include="MsoPresetLightingSoftness.cs" />
+    <Compile Include="MsoPresetMaterial.cs" />
+    <Compile Include="MsoPresetTextEffect.cs" />
+    <Compile Include="MsoPresetTextEffectShape.cs" />
+    <Compile Include="MsoPresetTexture.cs" />
+    <Compile Include="MsoPresetThreeDFormat.cs" />
+    <Compile Include="MsoRelativeNodePosition.cs" />
+    <Compile Include="MsoScaleFrom.cs" />
+    <Compile Include="MsoScreenSize.cs" />
+    <Compile Include="MsoScriptLanguage.cs" />
+    <Compile Include="MsoScriptLocation.cs" />
+    <Compile Include="MsoSearchIn.cs" />
+    <Compile Include="MsoSegmentType.cs" />
+    <Compile Include="MsoShadowType.cs" />
+    <Compile Include="MsoShapeType.cs" />
+    <Compile Include="MsoSharedWorkspaceTaskPriority.cs" />
+    <Compile Include="MsoSharedWorkspaceTaskStatus.cs" />
+    <Compile Include="MsoSortBy.cs" />
+    <Compile Include="MsoSortOrder.cs" />
+    <Compile Include="MsoSyncAvailableType.cs" />
+    <Compile Include="MsoSyncCompareType.cs" />
+    <Compile Include="MsoSyncConflictResolutionType.cs" />
+    <Compile Include="MsoSyncErrorType.cs" />
+    <Compile Include="MsoSyncEventType.cs" />
+    <Compile Include="MsoSyncStatusType.cs" />
+    <Compile Include="MsoSyncVersionType.cs" />
+    <Compile Include="MsoTargetBrowser.cs" />
+    <Compile Include="MsoTextEffectAlignment.cs" />
+    <Compile Include="MsoTextOrientation.cs" />
+    <Compile Include="MsoTextureType.cs" />
+    <Compile Include="MsoTriState.cs" />
+    <Compile Include="MsoVerticalAnchor.cs" />
+    <Compile Include="MsoWizardActType.cs" />
+    <Compile Include="MsoWizardMsgType.cs" />
+    <Compile Include="MsoZOrderCmd.cs" />
+    <Compile Include="NewFile.cs" />
+    <Compile Include="ODSOColumn.cs" />
+    <Compile Include="ODSOColumns.cs" />
+    <Compile Include="ODSOFilter.cs" />
+    <Compile Include="ODSOFilters.cs" />
+    <Compile Include="OfficeDataSourceObject.cs" />
+    <Compile Include="Permission.cs" />
+    <Compile Include="PictureFormat.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PropertyTest.cs" />
+    <Compile Include="PropertyTests.cs" />
+    <Compile Include="ScopeFolder.cs" />
+    <Compile Include="ScopeFolders.cs" />
+    <Compile Include="Script.cs" />
+    <Compile Include="Scripts.cs" />
+    <Compile Include="SearchFolders.cs" />
+    <Compile Include="SearchScope.cs" />
+    <Compile Include="SearchScopes.cs" />
+    <Compile Include="ShadowFormat.cs" />
+    <Compile Include="Shape.cs" />
+    <Compile Include="ShapeNode.cs" />
+    <Compile Include="ShapeNodes.cs" />
+    <Compile Include="ShapeRange.cs" />
+    <Compile Include="Shapes.cs" />
+    <Compile Include="SharedWorkspace.cs" />
+    <Compile Include="SharedWorkspaceFile.cs" />
+    <Compile Include="SharedWorkspaceFiles.cs" />
+    <Compile Include="SharedWorkspaceFolder.cs" />
+    <Compile Include="SharedWorkspaceFolders.cs" />
+    <Compile Include="SharedWorkspaceLink.cs" />
+    <Compile Include="SharedWorkspaceLinks.cs" />
+    <Compile Include="SharedWorkspaceMember.cs" />
+    <Compile Include="SharedWorkspaceMembers.cs" />
+    <Compile Include="SharedWorkspaceTask.cs" />
+    <Compile Include="SharedWorkspaceTasks.cs" />
+    <Compile Include="Signature.cs" />
+    <Compile Include="SignatureSet.cs" />
+    <Compile Include="SmartDocument.cs" />
+    <Compile Include="Sync.cs" />
+    <Compile Include="TextEffectFormat.cs" />
+    <Compile Include="TextFrame.cs" />
+    <Compile Include="ThreeDFormat.cs" />
+    <Compile Include="UserPermission.cs" />
+    <Compile Include="WebComponent.cs" />
+    <Compile Include="WebComponentFormat.cs" />
+    <Compile Include="WebComponentProperties.cs" />
+    <Compile Include="WebComponentWindowExternal.cs" />
+    <Compile Include="WebPageFont.cs" />
+    <Compile Include="WebPageFonts.cs" />
+    <Compile Include="_CommandBarActiveX.cs" />
+    <Compile Include="_CommandBarButton.cs" />
+    <Compile Include="_CommandBarButtonEvents.cs" />
+    <Compile Include="_CommandBarButtonEvents_ClickEventHandler.cs" />
+    <Compile Include="_CommandBarButtonEvents_Event.cs" />
+    <Compile Include="_CommandBarButtonEvents_EventProvider.cs" />
+    <Compile Include="_CommandBarButtonEvents_SinkHelper.cs" />
+    <Compile Include="_CommandBarComboBox.cs" />
+    <Compile Include="_CommandBarComboBoxEvents.cs" />
+    <Compile Include="_CommandBarComboBoxEvents_ChangeEventHandler.cs" />
+    <Compile Include="_CommandBarComboBoxEvents_Event.cs" />
+    <Compile Include="_CommandBarComboBoxEvents_EventProvider.cs" />
+    <Compile Include="_CommandBarComboBoxEvents_SinkHelper.cs" />
+    <Compile Include="_CommandBars.cs" />
+    <Compile Include="_CommandBarsEvents.cs" />
+    <Compile Include="_CommandBarsEvents_Event.cs" />
+    <Compile Include="_CommandBarsEvents_EventProvider.cs" />
+    <Compile Include="_CommandBarsEvents_OnUpdateEventHandler.cs" />
+    <Compile Include="_CommandBarsEvents_SinkHelper.cs" />
+    <Compile Include="_IMsoDispObj.cs" />
+    <Compile Include="_IMsoOleAccDispObj.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

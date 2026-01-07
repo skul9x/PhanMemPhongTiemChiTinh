@@ -1,0 +1,600 @@
+﻿using System;
+using System.Globalization;
+using System.Runtime.CompilerServices;
+using System.Runtime.ConstrainedExecution;
+using System.Runtime.InteropServices;
+using System.Security;
+
+namespace System
+{
+	/// <summary>Controls the system garbage collector, a service that automatically reclaims unused memory.</summary>
+	/// <filterpriority>2</filterpriority>
+	// Token: 0x020000E9 RID: 233
+	[__DynamicallyInvokable]
+	public static class GC
+	{
+		// Token: 0x06000E8F RID: 3727
+		[SecurityCritical]
+		[MethodImpl(MethodImplOptions.InternalCall)]
+		internal static extern int GetGCLatencyMode();
+
+		// Token: 0x06000E90 RID: 3728
+		[SecurityCritical]
+		[MethodImpl(MethodImplOptions.InternalCall)]
+		internal static extern int SetGCLatencyMode(int newLatencyMode);
+
+		// Token: 0x06000E91 RID: 3729
+		[SecurityCritical]
+		[SuppressUnmanagedCodeSecurity]
+		[DllImport("QCall", CharSet = CharSet.Unicode)]
+		internal static extern int _StartNoGCRegion(long totalSize, bool lohSizeKnown, long lohSize, bool disallowFullBlockingGC);
+
+		// Token: 0x06000E92 RID: 3730
+		[SecurityCritical]
+		[SuppressUnmanagedCodeSecurity]
+		[DllImport("QCall", CharSet = CharSet.Unicode)]
+		internal static extern int _EndNoGCRegion();
+
+		// Token: 0x06000E93 RID: 3731
+		[SecurityCritical]
+		[MethodImpl(MethodImplOptions.InternalCall)]
+		internal static extern int GetLOHCompactionMode();
+
+		// Token: 0x06000E94 RID: 3732
+		[SecurityCritical]
+		[MethodImpl(MethodImplOptions.InternalCall)]
+		internal static extern void SetLOHCompactionMode(int newLOHCompactionyMode);
+
+		// Token: 0x06000E95 RID: 3733
+		[SecurityCritical]
+		[MethodImpl(MethodImplOptions.InternalCall)]
+		private static extern int GetGenerationWR(IntPtr handle);
+
+		// Token: 0x06000E96 RID: 3734
+		[SecurityCritical]
+		[SuppressUnmanagedCodeSecurity]
+		[DllImport("QCall", CharSet = CharSet.Unicode)]
+		private static extern long GetTotalMemory();
+
+		// Token: 0x06000E97 RID: 3735
+		[SecurityCritical]
+		[SuppressUnmanagedCodeSecurity]
+		[DllImport("QCall", CharSet = CharSet.Unicode)]
+		private static extern void _Collect(int generation, int mode);
+
+		// Token: 0x06000E98 RID: 3736
+		[SecurityCritical]
+		[MethodImpl(MethodImplOptions.InternalCall)]
+		private static extern int GetMaxGeneration();
+
+		// Token: 0x06000E99 RID: 3737
+		[SecurityCritical]
+		[ReliabilityContract(Consistency.WillNotCorruptState, Cer.Success)]
+		[MethodImpl(MethodImplOptions.InternalCall)]
+		private static extern int _CollectionCount(int generation, int getSpecialGCCount);
+
+		// Token: 0x06000E9A RID: 3738
+		[SecurityCritical]
+		[MethodImpl(MethodImplOptions.InternalCall)]
+		internal static extern bool IsServerGC();
+
+		// Token: 0x06000E9B RID: 3739
+		[SecurityCritical]
+		[SuppressUnmanagedCodeSecurity]
+		[DllImport("QCall", CharSet = CharSet.Unicode)]
+		private static extern void _AddMemoryPressure(ulong bytesAllocated);
+
+		// Token: 0x06000E9C RID: 3740
+		[SecurityCritical]
+		[SuppressUnmanagedCodeSecurity]
+		[DllImport("QCall", CharSet = CharSet.Unicode)]
+		private static extern void _RemoveMemoryPressure(ulong bytesAllocated);
+
+		/// <summary>Informs the runtime of a large allocation of unmanaged memory that should be taken into account when scheduling garbage collection.</summary>
+		/// <param name="bytesAllocated">The incremental amount of unmanaged memory that has been allocated. </param>
+		/// <exception cref="T:System.ArgumentOutOfRangeException">
+		///   <paramref name="bytesAllocated" /> is less than or equal to 0.-or-On a 32-bit computer, <paramref name="bytesAllocated" /> is larger than <see cref="F:System.Int32.MaxValue" />. </exception>
+		/// <filterpriority>1</filterpriority>
+		/// <PermissionSet>
+		///   <IPermission class="System.Security.Permissions.SecurityPermission, mscorlib, Version=2.0.3600.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" version="1" Flags="UnmanagedCode" />
+		/// </PermissionSet>
+		// Token: 0x06000E9D RID: 3741 RVA: 0x0002CD34 File Offset: 0x0002AF34
+		[SecurityCritical]
+		[__DynamicallyInvokable]
+		public static void AddMemoryPressure(long bytesAllocated)
+		{
+			if (bytesAllocated <= 0L)
+			{
+				throw new ArgumentOutOfRangeException("bytesAllocated", Environment.GetResourceString("ArgumentOutOfRange_NeedPosNum"));
+			}
+			if (4 == IntPtr.Size && bytesAllocated > 2147483647L)
+			{
+				throw new ArgumentOutOfRangeException("pressure", Environment.GetResourceString("ArgumentOutOfRange_MustBeNonNegInt32"));
+			}
+			GC._AddMemoryPressure((ulong)bytesAllocated);
+		}
+
+		/// <summary>Informs the runtime that unmanaged memory has been released and no longer needs to be taken into account when scheduling garbage collection.</summary>
+		/// <param name="bytesAllocated">The amount of unmanaged memory that has been released. </param>
+		/// <exception cref="T:System.ArgumentOutOfRangeException">
+		///   <paramref name="bytesAllocated" /> is less than or equal to 0. -or- On a 32-bit computer, <paramref name="bytesAllocated" /> is larger than <see cref="F:System.Int32.MaxValue" />. </exception>
+		/// <filterpriority>1</filterpriority>
+		/// <PermissionSet>
+		///   <IPermission class="System.Security.Permissions.SecurityPermission, mscorlib, Version=2.0.3600.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" version="1" Flags="UnmanagedCode" />
+		/// </PermissionSet>
+		// Token: 0x06000E9E RID: 3742 RVA: 0x0002CD88 File Offset: 0x0002AF88
+		[SecurityCritical]
+		[__DynamicallyInvokable]
+		public static void RemoveMemoryPressure(long bytesAllocated)
+		{
+			if (bytesAllocated <= 0L)
+			{
+				throw new ArgumentOutOfRangeException("bytesAllocated", Environment.GetResourceString("ArgumentOutOfRange_NeedPosNum"));
+			}
+			if (4 == IntPtr.Size && bytesAllocated > 2147483647L)
+			{
+				throw new ArgumentOutOfRangeException("bytesAllocated", Environment.GetResourceString("ArgumentOutOfRange_MustBeNonNegInt32"));
+			}
+			GC._RemoveMemoryPressure((ulong)bytesAllocated);
+		}
+
+		/// <summary>Returns the current generation number of the specified object.</summary>
+		/// <returns>The current generation number of <paramref name="obj" />.</returns>
+		/// <param name="obj">The object that generation information is retrieved for. </param>
+		/// <filterpriority>1</filterpriority>
+		// Token: 0x06000E9F RID: 3743
+		[SecuritySafeCritical]
+		[MethodImpl(MethodImplOptions.InternalCall)]
+		public static extern int GetGeneration(object obj);
+
+		/// <summary>Forces an immediate garbage collection from generation zero through a specified generation.</summary>
+		/// <param name="generation">The number of the oldest generation that garbage collection can be performed on. </param>
+		/// <exception cref="T:System.ArgumentOutOfRangeException">
+		///   <paramref name="generation" /> is not valid. </exception>
+		/// <filterpriority>1</filterpriority>
+		// Token: 0x06000EA0 RID: 3744 RVA: 0x0002CDDB File Offset: 0x0002AFDB
+		[__DynamicallyInvokable]
+		public static void Collect(int generation)
+		{
+			GC.Collect(generation, GCCollectionMode.Default);
+		}
+
+		/// <summary>Forces an immediate garbage collection of all generations. </summary>
+		/// <filterpriority>1</filterpriority>
+		// Token: 0x06000EA1 RID: 3745 RVA: 0x0002CDE4 File Offset: 0x0002AFE4
+		[SecuritySafeCritical]
+		[__DynamicallyInvokable]
+		public static void Collect()
+		{
+			GC._Collect(-1, 2);
+		}
+
+		/// <summary>Forces a garbage collection from generation zero through a specified generation, at a time specified by a <see cref="T:System.GCCollectionMode" /> value.</summary>
+		/// <param name="generation">The number of the oldest generation that garbage collection can be performed on. </param>
+		/// <param name="mode">One of the <see cref="T:System.GCCollectionMode" /> values.</param>
+		/// <exception cref="T:System.ArgumentOutOfRangeException">
+		///   <paramref name="generation" /> is not valid.-or-<paramref name="mode" /> is not one of the <see cref="T:System.GCCollectionMode" /> values.</exception>
+		// Token: 0x06000EA2 RID: 3746 RVA: 0x0002CDED File Offset: 0x0002AFED
+		[SecuritySafeCritical]
+		[__DynamicallyInvokable]
+		public static void Collect(int generation, GCCollectionMode mode)
+		{
+			GC.Collect(generation, mode, true);
+		}
+
+		// Token: 0x06000EA3 RID: 3747 RVA: 0x0002CDF7 File Offset: 0x0002AFF7
+		[SecuritySafeCritical]
+		[__DynamicallyInvokable]
+		public static void Collect(int generation, GCCollectionMode mode, bool blocking)
+		{
+			GC.Collect(generation, mode, blocking, false);
+		}
+
+		// Token: 0x06000EA4 RID: 3748 RVA: 0x0002CE04 File Offset: 0x0002B004
+		[SecuritySafeCritical]
+		public static void Collect(int generation, GCCollectionMode mode, bool blocking, bool compacting)
+		{
+			if (generation < 0)
+			{
+				throw new ArgumentOutOfRangeException("generation", Environment.GetResourceString("ArgumentOutOfRange_GenericPositive"));
+			}
+			if (mode < GCCollectionMode.Default || mode > GCCollectionMode.Optimized)
+			{
+				throw new ArgumentOutOfRangeException(Environment.GetResourceString("ArgumentOutOfRange_Enum"));
+			}
+			int num = 0;
+			if (mode == GCCollectionMode.Optimized)
+			{
+				num |= 4;
+			}
+			if (compacting)
+			{
+				num |= 8;
+			}
+			if (blocking)
+			{
+				num |= 2;
+			}
+			else if (!compacting)
+			{
+				num |= 1;
+			}
+			GC._Collect(generation, num);
+		}
+
+		/// <summary>Returns the number of times garbage collection has occurred for the specified generation of objects.</summary>
+		/// <returns>The number of times garbage collection has occurred for the specified generation since the process was started.</returns>
+		/// <param name="generation">The generation of objects for which the garbage collection count is to be determined. </param>
+		/// <exception cref="T:System.ArgumentOutOfRangeException">
+		///   <paramref name="generation" /> is less than 0. </exception>
+		/// <filterpriority>1</filterpriority>
+		// Token: 0x06000EA5 RID: 3749 RVA: 0x0002CE6A File Offset: 0x0002B06A
+		[SecuritySafeCritical]
+		[ReliabilityContract(Consistency.WillNotCorruptState, Cer.Success)]
+		[__DynamicallyInvokable]
+		public static int CollectionCount(int generation)
+		{
+			if (generation < 0)
+			{
+				throw new ArgumentOutOfRangeException("generation", Environment.GetResourceString("ArgumentOutOfRange_GenericPositive"));
+			}
+			return GC._CollectionCount(generation, 0);
+		}
+
+		// Token: 0x06000EA6 RID: 3750 RVA: 0x0002CE8C File Offset: 0x0002B08C
+		[SecuritySafeCritical]
+		[ReliabilityContract(Consistency.WillNotCorruptState, Cer.Success)]
+		internal static int CollectionCount(int generation, bool getSpecialGCCount)
+		{
+			if (generation < 0)
+			{
+				throw new ArgumentOutOfRangeException("generation", Environment.GetResourceString("ArgumentOutOfRange_GenericPositive"));
+			}
+			return GC._CollectionCount(generation, getSpecialGCCount ? 1 : 0);
+		}
+
+		/// <summary>References the specified object, which makes it ineligible for garbage collection from the start of the current routine to the point where this method is called.</summary>
+		/// <param name="obj">The object to reference. </param>
+		/// <filterpriority>1</filterpriority>
+		// Token: 0x06000EA7 RID: 3751 RVA: 0x0002CEB4 File Offset: 0x0002B0B4
+		[ReliabilityContract(Consistency.WillNotCorruptState, Cer.Success)]
+		[__DynamicallyInvokable]
+		[MethodImpl(MethodImplOptions.NoInlining)]
+		public static void KeepAlive(object obj)
+		{
+		}
+
+		/// <summary>Returns the current generation number of the target of a specified weak reference.</summary>
+		/// <returns>The current generation number of the target of <paramref name="wo" />.</returns>
+		/// <param name="wo">A <see cref="T:System.WeakReference" /> that refers to the target object whose generation number is to be determined. </param>
+		/// <exception cref="T:System.ArgumentException">Garbage collection has already been performed on <paramref name="wo" />. </exception>
+		/// <filterpriority>1</filterpriority>
+		// Token: 0x06000EA8 RID: 3752 RVA: 0x0002CEB8 File Offset: 0x0002B0B8
+		[SecuritySafeCritical]
+		public static int GetGeneration(WeakReference wo)
+		{
+			int generationWR = GC.GetGenerationWR(wo.m_handle);
+			GC.KeepAlive(wo);
+			return generationWR;
+		}
+
+		/// <summary>Gets the maximum number of generations that the system currently supports.</summary>
+		/// <returns>A value that ranges from zero to the maximum number of supported generations.</returns>
+		/// <filterpriority>1</filterpriority>
+		// Token: 0x170001A2 RID: 418
+		// (get) Token: 0x06000EA9 RID: 3753 RVA: 0x0002CED8 File Offset: 0x0002B0D8
+		[__DynamicallyInvokable]
+		public static int MaxGeneration
+		{
+			[SecuritySafeCritical]
+			[__DynamicallyInvokable]
+			get
+			{
+				return GC.GetMaxGeneration();
+			}
+		}
+
+		// Token: 0x06000EAA RID: 3754
+		[SecurityCritical]
+		[SuppressUnmanagedCodeSecurity]
+		[DllImport("QCall", CharSet = CharSet.Unicode)]
+		private static extern void _WaitForPendingFinalizers();
+
+		/// <summary>Suspends the current thread until the thread that is processing the queue of finalizers has emptied that queue.</summary>
+		/// <filterpriority>1</filterpriority>
+		// Token: 0x06000EAB RID: 3755 RVA: 0x0002CEDF File Offset: 0x0002B0DF
+		[SecuritySafeCritical]
+		[__DynamicallyInvokable]
+		public static void WaitForPendingFinalizers()
+		{
+			GC._WaitForPendingFinalizers();
+		}
+
+		// Token: 0x06000EAC RID: 3756
+		[SecurityCritical]
+		[ReliabilityContract(Consistency.WillNotCorruptState, Cer.Success)]
+		[MethodImpl(MethodImplOptions.InternalCall)]
+		private static extern void _SuppressFinalize(object o);
+
+		/// <summary>Requests that the system not call the finalizer for the specified object.</summary>
+		/// <param name="obj">The object that a finalizer must not be called for. </param>
+		/// <exception cref="T:System.ArgumentNullException">
+		///   <paramref name="obj" /> is null. </exception>
+		/// <filterpriority>1</filterpriority>
+		// Token: 0x06000EAD RID: 3757 RVA: 0x0002CEE6 File Offset: 0x0002B0E6
+		[SecuritySafeCritical]
+		[ReliabilityContract(Consistency.WillNotCorruptState, Cer.Success)]
+		[__DynamicallyInvokable]
+		public static void SuppressFinalize(object obj)
+		{
+			if (obj == null)
+			{
+				throw new ArgumentNullException("obj");
+			}
+			GC._SuppressFinalize(obj);
+		}
+
+		// Token: 0x06000EAE RID: 3758
+		[SecurityCritical]
+		[MethodImpl(MethodImplOptions.InternalCall)]
+		private static extern void _ReRegisterForFinalize(object o);
+
+		/// <summary>Requests that the system call the finalizer for the specified object for which <see cref="M:System.GC.SuppressFinalize(System.Object)" /> has previously been called.</summary>
+		/// <param name="obj">The object that a finalizer must be called for. </param>
+		/// <exception cref="T:System.ArgumentNullException">
+		///   <paramref name="obj" /> is null. </exception>
+		/// <filterpriority>1</filterpriority>
+		// Token: 0x06000EAF RID: 3759 RVA: 0x0002CEFC File Offset: 0x0002B0FC
+		[SecuritySafeCritical]
+		[__DynamicallyInvokable]
+		public static void ReRegisterForFinalize(object obj)
+		{
+			if (obj == null)
+			{
+				throw new ArgumentNullException("obj");
+			}
+			GC._ReRegisterForFinalize(obj);
+		}
+
+		/// <summary>Retrieves the number of bytes currently thought to be allocated. A parameter indicates whether this method can wait a short interval before returning, to allow the system to collect garbage and finalize objects.</summary>
+		/// <returns>A number that is the best available approximation of the number of bytes currently allocated in managed memory.</returns>
+		/// <param name="forceFullCollection">true to indicate that this method can wait for garbage collection to occur before returning; otherwise, false.</param>
+		/// <filterpriority>1</filterpriority>
+		// Token: 0x06000EB0 RID: 3760 RVA: 0x0002CF14 File Offset: 0x0002B114
+		[SecuritySafeCritical]
+		[__DynamicallyInvokable]
+		public static long GetTotalMemory(bool forceFullCollection)
+		{
+			long num = GC.GetTotalMemory();
+			if (!forceFullCollection)
+			{
+				return num;
+			}
+			int num2 = 20;
+			long num3 = num;
+			float num4;
+			do
+			{
+				GC.WaitForPendingFinalizers();
+				GC.Collect();
+				num = num3;
+				num3 = GC.GetTotalMemory();
+				num4 = (float)(num3 - num) / (float)num;
+			}
+			while (num2-- > 0 && (-0.05 >= (double)num4 || (double)num4 >= 0.05));
+			return num3;
+		}
+
+		// Token: 0x06000EB1 RID: 3761
+		[SecurityCritical]
+		[MethodImpl(MethodImplOptions.InternalCall)]
+		private static extern long _GetAllocatedBytesForCurrentThread();
+
+		// Token: 0x06000EB2 RID: 3762 RVA: 0x0002CF6E File Offset: 0x0002B16E
+		[SecuritySafeCritical]
+		public static long GetAllocatedBytesForCurrentThread()
+		{
+			return GC._GetAllocatedBytesForCurrentThread();
+		}
+
+		// Token: 0x06000EB3 RID: 3763
+		[SecurityCritical]
+		[MethodImpl(MethodImplOptions.InternalCall)]
+		private static extern bool _RegisterForFullGCNotification(int maxGenerationPercentage, int largeObjectHeapPercentage);
+
+		// Token: 0x06000EB4 RID: 3764
+		[MethodImpl(MethodImplOptions.InternalCall)]
+		private static extern bool _CancelFullGCNotification();
+
+		// Token: 0x06000EB5 RID: 3765
+		[MethodImpl(MethodImplOptions.InternalCall)]
+		private static extern int _WaitForFullGCApproach(int millisecondsTimeout);
+
+		// Token: 0x06000EB6 RID: 3766
+		[MethodImpl(MethodImplOptions.InternalCall)]
+		private static extern int _WaitForFullGCComplete(int millisecondsTimeout);
+
+		/// <summary>Specifies that a garbage collection notification should be raised when conditions favor full garbage collection and when the collection has been completed.</summary>
+		/// <param name="maxGenerationThreshold">A number between 1 and 99 that specifies when the notification should be raised based on the objects surviving in generation 2. </param>
+		/// <param name="largeObjectHeapThreshold">A number between 1 and 99 that specifies when the notification should be raised based on objects allocated in the large object heap. </param>
+		/// <exception cref="T:System.InvalidOperationException">This member is not available when concurrent garbage collection is enabled. See the &lt;gcConcurrent&gt; runtime setting for information about how to disable concurrent garbage collection.</exception>
+		/// <exception cref="T:System.ArgumentOutOfRangeException">
+		///   <paramref name="maxGenerationThreshold " />or <paramref name="largeObjectHeapThreshold " />is not between 1 and 99.</exception>
+		// Token: 0x06000EB7 RID: 3767 RVA: 0x0002CF78 File Offset: 0x0002B178
+		[SecurityCritical]
+		public static void RegisterForFullGCNotification(int maxGenerationThreshold, int largeObjectHeapThreshold)
+		{
+			if (maxGenerationThreshold <= 0 || maxGenerationThreshold >= 100)
+			{
+				throw new ArgumentOutOfRangeException("maxGenerationThreshold", string.Format(CultureInfo.CurrentCulture, Environment.GetResourceString("ArgumentOutOfRange_Bounds_Lower_Upper"), 1, 99));
+			}
+			if (largeObjectHeapThreshold <= 0 || largeObjectHeapThreshold >= 100)
+			{
+				throw new ArgumentOutOfRangeException("largeObjectHeapThreshold", string.Format(CultureInfo.CurrentCulture, Environment.GetResourceString("ArgumentOutOfRange_Bounds_Lower_Upper"), 1, 99));
+			}
+			if (!GC._RegisterForFullGCNotification(maxGenerationThreshold, largeObjectHeapThreshold))
+			{
+				throw new InvalidOperationException(Environment.GetResourceString("InvalidOperation_NotWithConcurrentGC"));
+			}
+		}
+
+		/// <summary>Cancels the registration of a garbage collection notification.</summary>
+		/// <exception cref="T:System.InvalidOperationException">This member is not available when concurrent garbage collection is enabled. See the &lt;gcConcurrent&gt; runtime setting for information about how to disable concurrent garbage collection.</exception>
+		// Token: 0x06000EB8 RID: 3768 RVA: 0x0002D008 File Offset: 0x0002B208
+		[SecurityCritical]
+		public static void CancelFullGCNotification()
+		{
+			if (!GC._CancelFullGCNotification())
+			{
+				throw new InvalidOperationException(Environment.GetResourceString("InvalidOperation_NotWithConcurrentGC"));
+			}
+		}
+
+		/// <summary>Returns the status of a registered notification for determining whether a full garbage collection by the common langauge runtime is imminent.</summary>
+		/// <returns>The status of the registered garbage collection notification.</returns>
+		// Token: 0x06000EB9 RID: 3769 RVA: 0x0002D021 File Offset: 0x0002B221
+		[SecurityCritical]
+		public static GCNotificationStatus WaitForFullGCApproach()
+		{
+			return (GCNotificationStatus)GC._WaitForFullGCApproach(-1);
+		}
+
+		/// <summary>Returns, in a specified time-out period, the status of a registered notification for determining whether a full garbage collection by the common language runtime is imminent.</summary>
+		/// <returns>The status of the registered garbage collection notification.</returns>
+		/// <param name="millisecondsTimeout">The length of time to wait before a notification status can be obtained. Specify -1 to wait indefinitely.</param>
+		/// <exception cref="T:System.ArgumentOutOfRangeException">
+		///   <paramref name="millisecondsTimeout" /> must be either non-negative or less than or equal to <see cref="F:System.Int32.MaxValue" /> or -1.</exception>
+		// Token: 0x06000EBA RID: 3770 RVA: 0x0002D029 File Offset: 0x0002B229
+		[SecurityCritical]
+		public static GCNotificationStatus WaitForFullGCApproach(int millisecondsTimeout)
+		{
+			if (millisecondsTimeout < -1)
+			{
+				throw new ArgumentOutOfRangeException("millisecondsTimeout", Environment.GetResourceString("ArgumentOutOfRange_NeedNonNegOrNegative1"));
+			}
+			return (GCNotificationStatus)GC._WaitForFullGCApproach(millisecondsTimeout);
+		}
+
+		/// <summary>Returns the status of a registered notification for determining whether a full garbage collection by the common language runtime has completed.</summary>
+		/// <returns>The status of the registered garbage collection notification.</returns>
+		// Token: 0x06000EBB RID: 3771 RVA: 0x0002D04A File Offset: 0x0002B24A
+		[SecurityCritical]
+		public static GCNotificationStatus WaitForFullGCComplete()
+		{
+			return (GCNotificationStatus)GC._WaitForFullGCComplete(-1);
+		}
+
+		/// <summary>Returns, in a specified time-out period, the status of a registered notification for determining whether a full garbage collection by common language the runtime has completed.</summary>
+		/// <returns>The status of the registered garbage collection notification.</returns>
+		/// <param name="millisecondsTimeout">The length of time to wait before a notification status can be obtained. Specify -1 to wait indefinitely.</param>
+		/// <exception cref="T:System.InvalidOperationException">
+		///   <paramref name="millisecondsTimeout" /> must be either non-negative or less than or equal to <see cref="F:System.Int32.MaxValue" /> or -1.</exception>
+		// Token: 0x06000EBC RID: 3772 RVA: 0x0002D052 File Offset: 0x0002B252
+		[SecurityCritical]
+		public static GCNotificationStatus WaitForFullGCComplete(int millisecondsTimeout)
+		{
+			if (millisecondsTimeout < -1)
+			{
+				throw new ArgumentOutOfRangeException("millisecondsTimeout", Environment.GetResourceString("ArgumentOutOfRange_NeedNonNegOrNegative1"));
+			}
+			return (GCNotificationStatus)GC._WaitForFullGCComplete(millisecondsTimeout);
+		}
+
+		// Token: 0x06000EBD RID: 3773 RVA: 0x0002D074 File Offset: 0x0002B274
+		[SecurityCritical]
+		private static bool StartNoGCRegionWorker(long totalSize, bool hasLohSize, long lohSize, bool disallowFullBlockingGC)
+		{
+			GC.StartNoGCRegionStatus startNoGCRegionStatus = (GC.StartNoGCRegionStatus)GC._StartNoGCRegion(totalSize, hasLohSize, lohSize, disallowFullBlockingGC);
+			if (startNoGCRegionStatus == GC.StartNoGCRegionStatus.AmountTooLarge)
+			{
+				throw new ArgumentOutOfRangeException("totalSize", "totalSize is too large. For more information about setting the maximum size, see \"Latency Modes\" in http://go.microsoft.com/fwlink/?LinkId=522706");
+			}
+			if (startNoGCRegionStatus == GC.StartNoGCRegionStatus.AlreadyInProgress)
+			{
+				throw new InvalidOperationException("The NoGCRegion mode was already in progress");
+			}
+			return startNoGCRegionStatus != GC.StartNoGCRegionStatus.NotEnoughMemory;
+		}
+
+		// Token: 0x06000EBE RID: 3774 RVA: 0x0002D0B5 File Offset: 0x0002B2B5
+		[SecurityCritical]
+		public static bool TryStartNoGCRegion(long totalSize)
+		{
+			return GC.StartNoGCRegionWorker(totalSize, false, 0L, false);
+		}
+
+		// Token: 0x06000EBF RID: 3775 RVA: 0x0002D0C1 File Offset: 0x0002B2C1
+		[SecurityCritical]
+		public static bool TryStartNoGCRegion(long totalSize, long lohSize)
+		{
+			return GC.StartNoGCRegionWorker(totalSize, true, lohSize, false);
+		}
+
+		// Token: 0x06000EC0 RID: 3776 RVA: 0x0002D0CC File Offset: 0x0002B2CC
+		[SecurityCritical]
+		public static bool TryStartNoGCRegion(long totalSize, bool disallowFullBlockingGC)
+		{
+			return GC.StartNoGCRegionWorker(totalSize, false, 0L, disallowFullBlockingGC);
+		}
+
+		// Token: 0x06000EC1 RID: 3777 RVA: 0x0002D0D8 File Offset: 0x0002B2D8
+		[SecurityCritical]
+		public static bool TryStartNoGCRegion(long totalSize, long lohSize, bool disallowFullBlockingGC)
+		{
+			return GC.StartNoGCRegionWorker(totalSize, true, lohSize, disallowFullBlockingGC);
+		}
+
+		// Token: 0x06000EC2 RID: 3778 RVA: 0x0002D0E4 File Offset: 0x0002B2E4
+		[SecurityCritical]
+		private static GC.EndNoGCRegionStatus EndNoGCRegionWorker()
+		{
+			GC.EndNoGCRegionStatus endNoGCRegionStatus = (GC.EndNoGCRegionStatus)GC._EndNoGCRegion();
+			if (endNoGCRegionStatus == GC.EndNoGCRegionStatus.NotInProgress)
+			{
+				throw new InvalidOperationException("NoGCRegion mode must be set");
+			}
+			if (endNoGCRegionStatus == GC.EndNoGCRegionStatus.GCInduced)
+			{
+				throw new InvalidOperationException("Garbage collection was induced in NoGCRegion mode");
+			}
+			if (endNoGCRegionStatus == GC.EndNoGCRegionStatus.AllocationExceeded)
+			{
+				throw new InvalidOperationException("Allocated memory exceeds specified memory for NoGCRegion mode");
+			}
+			return GC.EndNoGCRegionStatus.Succeeded;
+		}
+
+		// Token: 0x06000EC3 RID: 3779 RVA: 0x0002D125 File Offset: 0x0002B325
+		[SecurityCritical]
+		public static void EndNoGCRegion()
+		{
+			GC.EndNoGCRegionWorker();
+		}
+
+		// Token: 0x02000ABA RID: 2746
+		private enum StartNoGCRegionStatus
+		{
+			// Token: 0x040030A9 RID: 12457
+			Succeeded,
+			// Token: 0x040030AA RID: 12458
+			NotEnoughMemory,
+			// Token: 0x040030AB RID: 12459
+			AmountTooLarge,
+			// Token: 0x040030AC RID: 12460
+			AlreadyInProgress
+		}
+
+		// Token: 0x02000ABB RID: 2747
+		private enum EndNoGCRegionStatus
+		{
+			// Token: 0x040030AE RID: 12462
+			Succeeded,
+			// Token: 0x040030AF RID: 12463
+			NotInProgress,
+			// Token: 0x040030B0 RID: 12464
+			GCInduced,
+			// Token: 0x040030B1 RID: 12465
+			AllocationExceeded
+		}
+	}
+}

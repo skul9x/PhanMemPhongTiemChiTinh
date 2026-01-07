@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C941}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Shell32</RootNamespace>
+    <AssemblyName>Interop.Shell32</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>4096</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DFConstraint.cs" />
+    <Compile Include="DShellFolderViewEvents.cs" />
+    <Compile Include="DShellFolderViewEvents_BeginDragEventHandler.cs" />
+    <Compile Include="DShellFolderViewEvents_DefaultVerbInvokedEventHandler.cs" />
+    <Compile Include="DShellFolderViewEvents_EnumDoneEventHandler.cs" />
+    <Compile Include="DShellFolderViewEvents_Event.cs" />
+    <Compile Include="DShellFolderViewEvents_EventProvider.cs" />
+    <Compile Include="DShellFolderViewEvents_SelectionChangedEventHandler.cs" />
+    <Compile Include="DShellFolderViewEvents_SinkHelper.cs" />
+    <Compile Include="DShellFolderViewEvents_VerbInvokedEventHandler.cs" />
+    <Compile Include="FileSearchBand.cs" />
+    <Compile Include="FileSearchBandClass.cs" />
+    <Compile Include="Folder.cs" />
+    <Compile Include="Folder2.cs" />
+    <Compile Include="Folder3.cs" />
+    <Compile Include="FolderItem.cs" />
+    <Compile Include="FolderItem2.cs" />
+    <Compile Include="FolderItems.cs" />
+    <Compile Include="FolderItems2.cs" />
+    <Compile Include="FolderItems3.cs" />
+    <Compile Include="FolderItemVerb.cs" />
+    <Compile Include="FolderItemVerbs.cs" />
+    <Compile Include="IFileSearchBand.cs" />
+    <Compile Include="IFolderViewOC.cs" />
+    <Compile Include="INewWDEvents.cs" />
+    <Compile Include="IShellDispatch.cs" />
+    <Compile Include="IShellDispatch2.cs" />
+    <Compile Include="IShellDispatch3.cs" />
+    <Compile Include="IShellDispatch4.cs" />
+    <Compile Include="IShellDispatch5.cs" />
+    <Compile Include="IShellFolderViewDual.cs" />
+    <Compile Include="IShellFolderViewDual2.cs" />
+    <Compile Include="IShellFolderViewDual3.cs" />
+    <Compile Include="IShellLinkDual.cs" />
+    <Compile Include="IShellLinkDual2.cs" />
+    <Compile Include="IWebWizardHost.cs" />
+    <Compile Include="OfflineFolderStatus.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Shell.cs" />
+    <Compile Include="ShellClass.cs" />
+    <Compile Include="ShellDispatchInproc.cs" />
+    <Compile Include="ShellDispatchInprocClass.cs" />
+    <Compile Include="ShellFolderItem.cs" />
+    <Compile Include="ShellFolderItemClass.cs" />
+    <Compile Include="ShellFolderView.cs" />
+    <Compile Include="ShellFolderViewClass.cs" />
+    <Compile Include="ShellFolderViewOC.cs" />
+    <Compile Include="ShellFolderViewOCClass.cs" />
+    <Compile Include="ShellFolderViewOptions.cs" />
+    <Compile Include="ShellLinkObject.cs" />
+    <Compile Include="ShellLinkObjectClass.cs" />
+    <Compile Include="ShellSpecialFolderConstants.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

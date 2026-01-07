@@ -1,0 +1,190 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C937}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CrystalDecisions.Windows.Forms</RootNamespace>
+    <AssemblyName>CrystalDecisions.Windows.Forms</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>4096</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Configuration" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CommonForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CommonForm.Designer.cs">
+      <DependentUpon>CommonForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CRViewerSys.cs" />
+    <Compile Include="CRViewerSysCategoryAttribute.cs" />
+    <Compile Include="CRViewerSysDescriptionAttribute.cs" />
+    <Compile Include="CRViewerSysDisplayNameAttribute.cs" />
+    <Compile Include="CrystalReportViewer.cs" />
+    <Compile Include="DBLoginDlg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DBLoginDlg.Designer.cs">
+      <DependentUpon>DBLoginDlg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DocumentChangeEvent.cs" />
+    <Compile Include="DocumentChangeEventHandler.cs" />
+    <Compile Include="DocumentControl.cs" />
+    <Compile Include="DrillDownDocument.cs" />
+    <Compile Include="DrillEventArgs.cs" />
+    <Compile Include="DrillEventHandler.cs" />
+    <Compile Include="DrillSubreportEventArgs.cs" />
+    <Compile Include="DrillSubreportEventHandler.cs" />
+    <Compile Include="ExceptionEventArgs.cs" />
+    <Compile Include="ExceptionEventHandler.cs" />
+    <Compile Include="GoToPageDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GoToPageDialog.Designer.cs">
+      <DependentUpon>GoToPageDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GroupNodeControl.cs" />
+    <Compile Include="GroupTreeEvent.cs" />
+    <Compile Include="GroupTreeEventHandler.cs" />
+    <Compile Include="ICrystalReportViewer.cs" />
+    <Compile Include="LogOnDlgInfo.cs" />
+    <Compile Include="LogOnDlgInfos.cs" />
+    <Compile Include="MainReportDocument.cs" />
+    <Compile Include="NavigateEventArgs.cs" />
+    <Compile Include="NavigateEventHandler.cs" />
+    <Compile Include="PageControl.cs" />
+    <Compile Include="PageView.cs" />
+    <Compile Include="ParameterFieldInfo.cs" />
+    <Compile Include="ParameterFieldsInfos.cs" />
+    <Compile Include="ParameterFieldValueInfo.cs" />
+    <Compile Include="PromptingDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PromptingDialog.Designer.cs">
+      <DependentUpon>PromptingDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RefreshEventHandler.cs" />
+    <Compile Include="ReportDocumentBase.cs" />
+    <Compile Include="ReportDocumentManager.cs" />
+    <Compile Include="ReportDocuments.cs" />
+    <Compile Include="ReportGroupTree.cs" />
+    <Compile Include="ReportObjectHitTest.cs" />
+    <Compile Include="SearchEventArgs.cs" />
+    <Compile Include="SearchEventHandler.cs" />
+    <Compile Include="TextSearchDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TextSearchDialog.Designer.cs">
+      <DependentUpon>TextSearchDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TotallerTreeView.cs" />
+    <Compile Include="ViewerDocument.cs" />
+    <Compile Include="ViewerEventArgs.cs" />
+    <Compile Include="ViewerNumberEdit.cs" />
+    <Compile Include="ViewerSysDescriptionAttribute.cs" />
+    <Compile Include="ZoomDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ZoomDialog.Designer.cs">
+      <DependentUpon>ZoomDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ZoomEventArgs.cs" />
+    <Compile Include="ZoomEventHandler.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Close.bmp" />
+    <EmbeddedResource Include="Close2.bmp" />
+    <EmbeddedResource Include="CRViewerSys.resources" />
+    <EmbeddedResource Include="CrystalReportViewer.bmp" />
+    <EmbeddedResource Include="DrillDownCursor.bmp" />
+    <EmbeddedResource Include="DrillImage.bmp" />
+    <EmbeddedResource Include="Export.bmp" />
+    <EmbeddedResource Include="Export2.bmp" />
+    <EmbeddedResource Include="FirstPage.bmp" />
+    <EmbeddedResource Include="FirstPage2.bmp" />
+    <EmbeddedResource Include="GoToPage.bmp" />
+    <EmbeddedResource Include="GpTree.bmp" />
+    <EmbeddedResource Include="GpTree2.bmp" />
+    <EmbeddedResource Include="Help.bmp" />
+    <EmbeddedResource Include="Help2.bmp" />
+    <EmbeddedResource Include="LastPage.bmp" />
+    <EmbeddedResource Include="LastPage2.bmp" />
+    <EmbeddedResource Include="NextPage.bmp" />
+    <EmbeddedResource Include="NextPage2.bmp" />
+    <EmbeddedResource Include="NoDrillImage.bmp" />
+    <EmbeddedResource Include="PrevPage.bmp" />
+    <EmbeddedResource Include="PrevPage2.bmp" />
+    <EmbeddedResource Include="Print.bmp" />
+    <EmbeddedResource Include="Print2.bmp" />
+    <EmbeddedResource Include="Refresh.bmp" />
+    <EmbeddedResource Include="Refresh2.bmp" />
+    <EmbeddedResource Include="Search.bmp" />
+    <EmbeddedResource Include="Search2.bmp" />
+    <EmbeddedResource Include="Zoom.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CrystalDecisions.CrystalReports.Engine\CrystalDecisions.CrystalReports.Engine.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C932}</Project>
+      <Name>CrystalDecisions.CrystalReports.Engine</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CrystalDecisions.ReportSource\CrystalDecisions.ReportSource.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C933}</Project>
+      <Name>CrystalDecisions.ReportSource</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CrystalDecisions.Shared\CrystalDecisions.Shared.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C934}</Project>
+      <Name>CrystalDecisions.Shared</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Web\System.Web.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A4}</Project>
+      <Name>System.Web</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

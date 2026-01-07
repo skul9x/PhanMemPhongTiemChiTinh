@@ -1,0 +1,46 @@
+﻿using System;
+
+namespace MySql.Data.MySqlClient
+{
+	// Token: 0x0200000E RID: 14
+	[Flags]
+	internal enum ClientFlags
+	{
+		// Token: 0x04000060 RID: 96
+		LONG_PASSWORD = 1,
+		// Token: 0x04000061 RID: 97
+		FOUND_ROWS = 2,
+		// Token: 0x04000062 RID: 98
+		LONG_FLAG = 4,
+		// Token: 0x04000063 RID: 99
+		CONNECT_WITH_DB = 8,
+		// Token: 0x04000064 RID: 100
+		NO_SCHEMA = 16,
+		// Token: 0x04000065 RID: 101
+		COMPRESS = 32,
+		// Token: 0x04000066 RID: 102
+		ODBC = 64,
+		// Token: 0x04000067 RID: 103
+		LOCAL_FILES = 128,
+		// Token: 0x04000068 RID: 104
+		IGNORE_SPACE = 256,
+		// Token: 0x04000069 RID: 105
+		PROTOCOL_41 = 512,
+		// Token: 0x0400006A RID: 106
+		INTERACTIVE = 1024,
+		// Token: 0x0400006B RID: 107
+		SSL = 2048,
+		// Token: 0x0400006C RID: 108
+		IGNORE_SIGPIPE = 4096,
+		// Token: 0x0400006D RID: 109
+		TRANSACTIONS = 8192,
+		// Token: 0x0400006E RID: 110
+		RESERVED = 16384,
+		// Token: 0x0400006F RID: 111
+		SECURE_CONNECTION = 32768,
+		// Token: 0x04000070 RID: 112
+		MULTI_STATEMENTS = 65536,
+		// Token: 0x04000071 RID: 113
+		MULTI_RESULTS = 131072
+	}
+}

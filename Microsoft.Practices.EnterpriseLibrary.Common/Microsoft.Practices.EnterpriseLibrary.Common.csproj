@@ -1,0 +1,268 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C964}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Microsoft.Practices.EnterpriseLibrary.Common</RootNamespace>
+    <AssemblyName>Microsoft.Practices.EnterpriseLibrary.Common</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileAlignment>4096</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Configuration.Install" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Management.Instrumentation" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Configuration\AssemblyQualifiedTypeNameConverter.cs" />
+    <Compile Include="Configuration\BaseFileConfigurationSourceImplementation.cs" />
+    <Compile Include="Configuration\ByteArrayTypeConverter.cs" />
+    <Compile Include="Configuration\ConfigurationChangedEventArgs.cs" />
+    <Compile Include="Configuration\ConfigurationChangedEventHandler.cs" />
+    <Compile Include="Configuration\ConfigurationChangingEventArgs.cs" />
+    <Compile Include="Configuration\ConfigurationChangingEventHandler.cs" />
+    <Compile Include="Configuration\ConfigurationElementTypeAttribute.cs" />
+    <Compile Include="Configuration\ConfigurationFileChangedEventArgs.cs" />
+    <Compile Include="Configuration\ConfigurationFileChangingEventArgs.cs" />
+    <Compile Include="Configuration\ConfigurationFileSourceWatcher.cs" />
+    <Compile Include="Configuration\ConfigurationSourceElement.cs" />
+    <Compile Include="Configuration\ConfigurationSourceFactory.cs" />
+    <Compile Include="Configuration\ConfigurationSourceSection.cs" />
+    <Compile Include="Configuration\ConfigurationSourceWatcher.cs" />
+    <Compile Include="Configuration\CustomProviderDataHelper.cs" />
+    <Compile Include="Configuration\DictionaryConfigurationSource.cs" />
+    <Compile Include="Configuration\FileConfigurationParameter.cs" />
+    <Compile Include="Configuration\FileConfigurationSource.cs" />
+    <Compile Include="Configuration\FileConfigurationSourceElement.cs" />
+    <Compile Include="Configuration\FileConfigurationSourceImplementation.cs" />
+    <Compile Include="Configuration\GenericEnumeratorWrapper.cs" />
+    <Compile Include="Configuration\IConfigurationParameter.cs" />
+    <Compile Include="Configuration\IConfigurationSource.cs" />
+    <Compile Include="Configuration\ICustomProviderData.cs" />
+    <Compile Include="Configuration\IHelperAssistedCustomConfigurationData.cs" />
+    <Compile Include="Configuration\IObjectWithName.cs" />
+    <Compile Include="Configuration\IObjectWithNameAndType.cs" />
+    <Compile Include="Configuration\IProtectedConfigurationSource.cs" />
+    <Compile Include="Configuration\Manageability\Adm\AdmCategory.cs" />
+    <Compile Include="Configuration\Manageability\Adm\AdmCheckboxPart.cs" />
+    <Compile Include="Configuration\Manageability\Adm\AdmComboBoxPart.cs" />
+    <Compile Include="Configuration\Manageability\Adm\AdmContent.cs" />
+    <Compile Include="Configuration\Manageability\Adm\AdmContentBuilder.cs" />
+    <Compile Include="Configuration\Manageability\Adm\AdmDropDownListItem.cs" />
+    <Compile Include="Configuration\Manageability\Adm\AdmDropDownListPart.cs" />
+    <Compile Include="Configuration\Manageability\Adm\AdmEditTextPart.cs" />
+    <Compile Include="Configuration\Manageability\Adm\AdministrativeTemplateGenerator.cs" />
+    <Compile Include="Configuration\Manageability\Adm\AdmNumericPart.cs" />
+    <Compile Include="Configuration\Manageability\Adm\AdmPart.cs" />
+    <Compile Include="Configuration\Manageability\Adm\AdmPolicy.cs" />
+    <Compile Include="Configuration\Manageability\Adm\AdmTextPart.cs" />
+    <Compile Include="Configuration\Manageability\ConfigurationChangeNotificationCoordinator.cs" />
+    <Compile Include="Configuration\Manageability\ConfigurationChangeWatcherCoordinator.cs" />
+    <Compile Include="Configuration\Manageability\ConfigurationElementManageabilityProvider.cs" />
+    <Compile Include="Configuration\Manageability\ConfigurationElementManageabilityProviderAttribute.cs" />
+    <Compile Include="Configuration\Manageability\ConfigurationElementManageabilityProviderBase.cs" />
+    <Compile Include="Configuration\Manageability\ConfigurationInstanceConfigurationAccessor.cs" />
+    <Compile Include="Configuration\Manageability\ConfigurationSectionManageabilityProvider.cs" />
+    <Compile Include="Configuration\Manageability\ConfigurationSectionManageabilityProviderAttribute.cs" />
+    <Compile Include="Configuration\Manageability\ConfigurationSectionManageabilityProviderBase.cs" />
+    <Compile Include="Configuration\Manageability\ConfigurationSectionSetting.cs" />
+    <Compile Include="Configuration\Manageability\ConfigurationSetting.cs" />
+    <Compile Include="Configuration\Manageability\ConfigurationSettingChangedEventArgs.cs" />
+    <Compile Include="Configuration\Manageability\Configuration\ConfigurationElementManageabilityProviderData.cs" />
+    <Compile Include="Configuration\Manageability\Configuration\ConfigurationSectionManageabilityProviderData.cs" />
+    <Compile Include="Configuration\Manageability\Configuration\ManageabilityProviderBuilder.cs" />
+    <Compile Include="Configuration\Manageability\Configuration\ManageableConfigurationSourceElement.cs" />
+    <Compile Include="Configuration\Manageability\CustomDataWmiMapperHelper.cs" />
+    <Compile Include="Configuration\Manageability\CustomProviderDataManageabilityProvider.cs" />
+    <Compile Include="Configuration\Manageability\GroupPolicyNotificationRegistration.cs" />
+    <Compile Include="Configuration\Manageability\GroupPolicyNotificationRegistrationBuilder.cs" />
+    <Compile Include="Configuration\Manageability\GroupPolicyUpdateDelegate.cs" />
+    <Compile Include="Configuration\Manageability\GroupPolicyWatcher.cs" />
+    <Compile Include="Configuration\Manageability\IConfigurationAccessor.cs" />
+    <Compile Include="Configuration\Manageability\IGroupPolicyWatcher.cs" />
+    <Compile Include="Configuration\Manageability\IManageabilityHelper.cs" />
+    <Compile Include="Configuration\Manageability\ImplementationKey.cs" />
+    <Compile Include="Configuration\Manageability\ImplementationKeyComparer.cs" />
+    <Compile Include="Configuration\Manageability\Installer.cs" />
+    <Compile Include="Configuration\Manageability\InstrumentationConfigurationSectionManageabilityProvider.cs" />
+    <Compile Include="Configuration\Manageability\InstrumentationConfigurationSectionWmiMapper.cs" />
+    <Compile Include="Configuration\Manageability\InstrumentationSetting.cs" />
+    <Compile Include="Configuration\Manageability\InstrumentationWmiPublisher.cs" />
+    <Compile Include="Configuration\Manageability\IRegistryAccessor.cs" />
+    <Compile Include="Configuration\Manageability\IRegistryKey.cs" />
+    <Compile Include="Configuration\Manageability\IWmiPublisher.cs" />
+    <Compile Include="Configuration\Manageability\KeyValuePairEncoder.cs" />
+    <Compile Include="Configuration\Manageability\KeyValuePairParser.cs" />
+    <Compile Include="Configuration\Manageability\ManageabilityExtensionsLogger.cs" />
+    <Compile Include="Configuration\Manageability\ManageabilityHelper.cs" />
+    <Compile Include="Configuration\Manageability\ManageableConfigurationSource.cs" />
+    <Compile Include="Configuration\Manageability\ManageableConfigurationSourceImplementation.cs" />
+    <Compile Include="Configuration\Manageability\ManageableConfigurationSourceSingletonHelper.cs" />
+    <Compile Include="Configuration\Manageability\ManagementEntityTypesRegistrar.cs" />
+    <Compile Include="Configuration\Manageability\NamedConfigurationSetting.cs" />
+    <Compile Include="Configuration\Manageability\NativeMethods.cs" />
+    <Compile Include="Configuration\Manageability\ParseHelper.cs" />
+    <Compile Include="Configuration\Manageability\Properties\Resources.cs" />
+    <Compile Include="Configuration\Manageability\PublishedInstancesManager.cs" />
+    <Compile Include="Configuration\Manageability\RegistryAccessException.cs" />
+    <Compile Include="Configuration\Manageability\RegistryAccessor.cs" />
+    <Compile Include="Configuration\Manageability\RegistryKeyBase.cs" />
+    <Compile Include="Configuration\Manageability\RegistryKeyWrapper.cs" />
+    <Compile Include="Configuration\NamedConfigurationElement.cs" />
+    <Compile Include="Configuration\NamedElementCollection.cs" />
+    <Compile Include="Configuration\NameTypeConfigurationElement.cs" />
+    <Compile Include="Configuration\NameTypeConfigurationElementCollection.cs" />
+    <Compile Include="Configuration\NullConfigurationSource.cs" />
+    <Compile Include="Configuration\ObjectBuilder\AssemblerAttribute.cs" />
+    <Compile Include="Configuration\ObjectBuilder\AssemblerBasedCustomFactory.cs" />
+    <Compile Include="Configuration\ObjectBuilder\AssemblerBasedObjectFactory.cs" />
+    <Compile Include="Configuration\ObjectBuilder\ConfigurationNameMapperAttribute.cs" />
+    <Compile Include="Configuration\ObjectBuilder\ConfigurationNameMappingStrategy.cs" />
+    <Compile Include="Configuration\ObjectBuilder\ConfigurationNameProvider.cs" />
+    <Compile Include="Configuration\ObjectBuilder\ConfigurationObjectPolicy.cs" />
+    <Compile Include="Configuration\ObjectBuilder\ConfigurationReflectionCache.cs" />
+    <Compile Include="Configuration\ObjectBuilder\ConfiguredObjectStrategy.cs" />
+    <Compile Include="Configuration\ObjectBuilder\CustomFactoryAttribute.cs" />
+    <Compile Include="Configuration\ObjectBuilder\CustomProviderAssembler.cs" />
+    <Compile Include="Configuration\ObjectBuilder\EnterpriseLibraryBuilderStrategy.cs" />
+    <Compile Include="Configuration\ObjectBuilder\EnterpriseLibraryFactory.cs" />
+    <Compile Include="Configuration\ObjectBuilder\ExplicitInstrumentationAttacher.cs" />
+    <Compile Include="Configuration\ObjectBuilder\IAssembler.cs" />
+    <Compile Include="Configuration\ObjectBuilder\IConfigurationNameMapper.cs" />
+    <Compile Include="Configuration\ObjectBuilder\IConfigurationObjectPolicy.cs" />
+    <Compile Include="Configuration\ObjectBuilder\ICustomFactory.cs" />
+    <Compile Include="Configuration\ObjectBuilder\IInstrumentationAttacher.cs" />
+    <Compile Include="Configuration\ObjectBuilder\InstrumentationAttacherFactory.cs" />
+    <Compile Include="Configuration\ObjectBuilder\InstrumentationAttachmentStrategy.cs" />
+    <Compile Include="Configuration\ObjectBuilder\InstrumentationStrategy.cs" />
+    <Compile Include="Configuration\ObjectBuilder\IReflectionCachePolicy.cs" />
+    <Compile Include="Configuration\ObjectBuilder\LocatorLookupStrategy.cs" />
+    <Compile Include="Configuration\ObjectBuilder\LocatorNameTypeFactoryBase.cs" />
+    <Compile Include="Configuration\ObjectBuilder\NameTypeFactoryBase.cs" />
+    <Compile Include="Configuration\ObjectBuilder\NoBindingInstrumentationAttacher.cs" />
+    <Compile Include="Configuration\ObjectBuilder\PairKey.cs" />
+    <Compile Include="Configuration\ObjectBuilder\ReflectionCachePolicy.cs" />
+    <Compile Include="Configuration\ObjectBuilder\ReflectionInstrumentationAttacher.cs" />
+    <Compile Include="Configuration\ObjectBuilder\TypeInstantiationAssembler.cs" />
+    <Compile Include="Configuration\PolymorphicConfigurationElementCollection.cs" />
+    <Compile Include="Configuration\SerializableConfigurationSection.cs" />
+    <Compile Include="Configuration\Storage\ConfigurationChangeFileWatcher.cs" />
+    <Compile Include="Configuration\Storage\ConfigurationChangeWatcher.cs" />
+    <Compile Include="Configuration\Storage\ConfigurationChangeWatcherPauser.cs" />
+    <Compile Include="Configuration\Storage\IConfigurationChangeWatcher.cs" />
+    <Compile Include="Configuration\SystemConfigurationSource.cs" />
+    <Compile Include="Configuration\SystemConfigurationSourceElement.cs" />
+    <Compile Include="Configuration\SystemConfigurationSourceImplementation.cs" />
+    <Compile Include="Configuration\Unity\ConstantResolverPolicy.cs" />
+    <Compile Include="Configuration\Unity\ConstructorArgumentMatchingPolicyCreator.cs" />
+    <Compile Include="Configuration\Unity\ContainerPolicyCreatorAttribute.cs" />
+    <Compile Include="Configuration\Unity\CustomProviderPolicyCreator.cs" />
+    <Compile Include="Configuration\Unity\DelegateBuildPlanPolicy.cs" />
+    <Compile Include="Configuration\Unity\EnterpriseLibraryBlockExtension.cs" />
+    <Compile Include="Configuration\Unity\EnterpriseLibraryCoreExtension.cs" />
+    <Compile Include="Configuration\Unity\FixedConstructorSelectorPolicy.cs" />
+    <Compile Include="Configuration\Unity\FixedPropertySelectorPolicy.cs" />
+    <Compile Include="Configuration\Unity\Fluent\IFinishPoliciesBuilding.cs" />
+    <Compile Include="Configuration\Unity\Fluent\IMapProperty.cs" />
+    <Compile Include="Configuration\Unity\Fluent\IPropertyAndFinishPolicyBuilding.cs" />
+    <Compile Include="Configuration\Unity\Fluent\IPropertyPolicyBuilding.cs" />
+    <Compile Include="Configuration\Unity\IContainerPolicyCreator.cs" />
+    <Compile Include="Configuration\Unity\PolicyBuilder.cs" />
+    <Compile Include="Configuration\Unity\ReferenceCollectionResolverPolicy.cs" />
+    <Compile Include="Configuration\Unity\ReferenceDictionaryResolverPolicy.cs" />
+    <Compile Include="Configuration\Unity\ReferenceResolverPolicy.cs" />
+    <Compile Include="Configuration\Unity\Resolve.cs" />
+    <Compile Include="Instrumentation\AbstractInstallerBuilder.cs" />
+    <Compile Include="Instrumentation\AppDomainNameFormatter.cs" />
+    <Compile Include="Instrumentation\BaseWmiEvent.cs" />
+    <Compile Include="Instrumentation\CommonWmiInstaller.cs" />
+    <Compile Include="Instrumentation\Configuration\InstrumentationConfigurationSection.cs" />
+    <Compile Include="Instrumentation\DefaultEventLoggerCustomFactoryBase.cs" />
+    <Compile Include="Instrumentation\EnterpriseLibraryPerformanceCounter.cs" />
+    <Compile Include="Instrumentation\EnterpriseLibraryPerformanceCounterFactory.cs" />
+    <Compile Include="Instrumentation\EventBinder.cs" />
+    <Compile Include="Instrumentation\EventLogDefinitionAttribute.cs" />
+    <Compile Include="Instrumentation\EventLogEntryFormatter.cs" />
+    <Compile Include="Instrumentation\EventLogInstallerBuilder.cs" />
+    <Compile Include="Instrumentation\HasInstallableResourcesAttribute.cs" />
+    <Compile Include="Instrumentation\IEventLogEntryFormatter.cs" />
+    <Compile Include="Instrumentation\IExplicitInstrumentationBinder.cs" />
+    <Compile Include="Instrumentation\IInstrumentationEventProvider.cs" />
+    <Compile Include="Instrumentation\InstrumentationBaseAttribute.cs" />
+    <Compile Include="Instrumentation\InstrumentationConsumerAttribute.cs" />
+    <Compile Include="Instrumentation\InstrumentationListener.cs" />
+    <Compile Include="Instrumentation\InstrumentationListenerAttribute.cs" />
+    <Compile Include="Instrumentation\InstrumentationProviderAttribute.cs" />
+    <Compile Include="Instrumentation\IPerformanceCounterNameFormatter.cs" />
+    <Compile Include="Instrumentation\NoPrefixNameFormatter.cs" />
+    <Compile Include="Instrumentation\PerformanceCounterAttribute.cs" />
+    <Compile Include="Instrumentation\PerformanceCounterInstallerBuilder.cs" />
+    <Compile Include="Instrumentation\PerformanceCounterInstanceName.cs" />
+    <Compile Include="Instrumentation\PerformanceCountersDefinitionAttribute.cs" />
+    <Compile Include="Instrumentation\ReflectionInstaller.cs" />
+    <Compile Include="Instrumentation\ReflectionInstrumentationBinder.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.cs" />
+    <Compile Include="ResourceStringLoader.cs" />
+    <Compile Include="Utility\ConstantStringResolver.cs" />
+    <Compile Include="Utility\DelegateStringResolver.cs" />
+    <Compile Include="Utility\IStringResolver.cs" />
+    <Compile Include="Utility\ResourceStringResolver.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Configuration\Manageability\Properties\Resources.resources" />
+    <EmbeddedResource Include="Properties\Resources.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Microsoft.Practices.ObjectBuilder2\Microsoft.Practices.ObjectBuilder2.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C966}</Project>
+      <Name>Microsoft.Practices.ObjectBuilder2</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Microsoft.Practices.Unity\Microsoft.Practices.Unity.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C968}</Project>
+      <Name>Microsoft.Practices.Unity</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml\System.Xml.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A7}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

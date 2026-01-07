@@ -1,0 +1,193 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C947}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Janus.Windows.ButtonBar</RootNamespace>
+    <AssemblyName>Janus.Windows.ButtonBar.v3</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Design" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="a.cs" />
+    <Compile Include="Alignment.cs" />
+    <Compile Include="AlphaMode.cs" />
+    <Compile Include="BackgroundGradientMode.cs" />
+    <Compile Include="BorderFlags.cs" />
+    <Compile Include="BorderStyle.cs" />
+    <Compile Include="ButtonBar.cs" />
+    <Compile Include="ButtonBarArea.cs" />
+    <Compile Include="ButtonBarContainerControl.cs" />
+    <Compile Include="ButtonBarFormatStyle.cs" />
+    <Compile Include="ButtonBarGroup.cs" />
+    <Compile Include="ButtonBarGroupCollection.cs" />
+    <Compile Include="ButtonBarGroupConverter.cs" />
+    <Compile Include="ButtonBarItem.cs" />
+    <Compile Include="ButtonBarItemCollection.cs" />
+    <Compile Include="ButtonBarItemConverter.cs" />
+    <Compile Include="ButtonBarLayout.cs" />
+    <Compile Include="ButtonBarLayoutCollection.cs" />
+    <Compile Include="ButtonBarLayoutConverter.cs" />
+    <Compile Include="ButtonBarLicenseProvider.cs" />
+    <Compile Include="ButtonBarOrientation.cs" />
+    <Compile Include="ButtonBarStateStyles.cs" />
+    <Compile Include="ButtonBarStyle.cs" />
+    <Compile Include="ButtonBarView.cs" />
+    <Compile Include="ButtonBarVisualStyleAreas.cs" />
+    <Compile Include="ButtonType.cs" />
+    <Compile Include="Design\AutoFormatDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\AutoFormatDialog.Designer.cs">
+      <DependentUpon>AutoFormatDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\ButtonBarDesigner.cs" />
+    <Compile Include="Design\ButtonBarGroupSerializer.cs" />
+    <Compile Include="Design\ButtonBarItemSerializer.cs" />
+    <Compile Include="Design\ButtonBarLayoutSerializer.cs" />
+    <Compile Include="Design\ColorSchemeConverter.cs" />
+    <Compile Include="Design\ColorSchemeEditor.cs" />
+    <Compile Include="Design\ContainerDesigner.cs" />
+    <Compile Include="Design\FlagsEnumConverter.cs" />
+    <Compile Include="Design\GroupEditor.cs" />
+    <Compile Include="Design\GroupsDesigner.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\GroupsDesigner.Designer.cs">
+      <DependentUpon>GroupsDesigner.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\ImageEditor.cs" />
+    <Compile Include="Design\ImageIndexConverter.cs" />
+    <Compile Include="Design\ImageKeyConverter.cs" />
+    <Compile Include="Design\JNSA.cs" />
+    <Compile Include="Design\JNSB.cs" />
+    <Compile Include="Design\JNSC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\JNSC.Designer.cs">
+      <DependentUpon>JNSC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\JNSD.cs" />
+    <Compile Include="Design\JNSM.cs" />
+    <Compile Include="Design\JNSP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\JNSP.Designer.cs">
+      <DependentUpon>JNSP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\LargeImageIndexEditor.cs" />
+    <Compile Include="Design\LargeImageKeyEditor.cs" />
+    <Compile Include="Design\SmallImageIndexEditor.cs" />
+    <Compile Include="Design\SmallImageKeyEditor.cs" />
+    <Compile Include="Design\ToolbarOptions.cs" />
+    <Compile Include="DragMode.cs" />
+    <Compile Include="DragStyle.cs" />
+    <Compile Include="DrawButtonBarAreaEventArgs.cs" />
+    <Compile Include="DrawButtonBarAreaEventHandler.cs" />
+    <Compile Include="EdgeStyle.cs" />
+    <Compile Include="GroupAppearance.cs" />
+    <Compile Include="GroupCancelEventArgs.cs" />
+    <Compile Include="GroupCancelEventHandler.cs" />
+    <Compile Include="GroupEventArgs.cs" />
+    <Compile Include="GroupEventHandler.cs" />
+    <Compile Include="HitTest.cs" />
+    <Compile Include="ImageDrawMode.cs" />
+    <Compile Include="Internal\JNSK.cs" />
+    <Compile Include="Internal\JNSL.cs" />
+    <Compile Include="ItemAppearance.cs" />
+    <Compile Include="ItemCancelEventArgs.cs" />
+    <Compile Include="ItemCancelEventHandler.cs" />
+    <Compile Include="ItemEventArgs.cs" />
+    <Compile Include="ItemEventHandler.cs" />
+    <Compile Include="ItemState.cs" />
+    <Compile Include="JNSE.cs" />
+    <Compile Include="JNSF.cs" />
+    <Compile Include="JNSG.cs" />
+    <Compile Include="JNSI.cs" />
+    <Compile Include="JNSJ.cs" />
+    <Compile Include="JNSN.cs" />
+    <Compile Include="JNSO.cs" />
+    <Compile Include="JNSQ.cs" />
+    <Compile Include="JNSR.cs" />
+    <Compile Include="newBorderStyle.cs" />
+    <Compile Include="Office2007ColorScheme.cs" />
+    <Compile Include="ON.cs" />
+    <Compile Include="OwnerDrawnArea.cs" />
+    <Compile Include="PredefinedStyle.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ResourceFile.cs" />
+    <Compile Include="ScrollLocation.cs" />
+    <Compile Include="ScrollType.cs" />
+    <Compile Include="SelectionArea.cs" />
+    <Compile Include="ThemedArea.cs" />
+    <Compile Include="TriState.cs" />
+    <Compile Include="UnfoldEffect.cs" />
+    <Compile Include="VisualStyle.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="ButtonBar.bmp" />
+    <EmbeddedResource Include="ButtonBarContainerControl.resources" />
+    <EmbeddedResource Include="Design\AutoFormatDialog.resources" />
+    <EmbeddedResource Include="Design\GroupsDesigner.resources" />
+    <EmbeddedResource Include="Design\JNSB.resources" />
+    <EmbeddedResource Include="Design\JNSC.resources" />
+    <EmbeddedResource Include="ResourceFile.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Janus.Windows.Common.v3\Janus.Windows.Common.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C949}</Project>
+      <Name>Janus.Windows.Common.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml\System.Xml.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A7}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

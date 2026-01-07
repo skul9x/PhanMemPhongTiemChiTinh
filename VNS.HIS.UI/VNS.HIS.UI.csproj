@@ -1,0 +1,2012 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C995}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>VNS</RootNamespace>
+    <AssemblyName>VNS.HIS.UI</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ProjectTypeGuids>{60DC8134-EBA5-43B8-BCC9-BB4BC16C2548};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Printing" />
+    <Reference Include="System.Transactions" />
+    <Reference Include="WindowsFormsIntegration" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="HIS\Classes\INPHIEU_THANHTOAN_NGOAITRU.cs" />
+    <Compile Include="HIS\Classes\INPHIEU_THANHTOAN_NGOAITRU1.cs" />
+    <Compile Include="HIS\UCs\Noitru\ucTamung.cs" />
+    <Compile Include="HIS\UI\Baocao\fm_baocaodoanhthutienkham.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\fm_baocaodoanhthutienkham.Designer.cs">
+      <DependentUpon>fm_baocaodoanhthutienkham.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_banthuoc_chitiet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_banthuoc_chitiet.Designer.cs">
+      <DependentUpon>frm_baocao_banthuoc_chitiet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_banthuoc_taiquay.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_banthuoc_taiquay.Designer.cs">
+      <DependentUpon>frm_baocao_banthuoc_taiquay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_benhnhan_linhthuoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_benhnhan_linhthuoc.Designer.cs">
+      <DependentUpon>frm_baocao_benhnhan_linhthuoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_chitiet_thuocdacapphat_benhnhan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_chitiet_thuocdacapphat_benhnhan.Designer.cs">
+      <DependentUpon>frm_baocao_chitiet_thuocdacapphat_benhnhan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_huychot_theoquy.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_huychot_theoquy.Designer.cs">
+      <DependentUpon>frm_baocao_huychot_theoquy.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_huythuoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_huythuoc.Designer.cs">
+      <DependentUpon>frm_baocao_huythuoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_nhapkho_chitiet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_nhapkho_chitiet.Designer.cs">
+      <DependentUpon>frm_baocao_nhapkho_chitiet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_nhapthuoctheoNhacungcap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_nhapthuoctheoNhacungcap.Designer.cs">
+      <DependentUpon>frm_baocao_nhapthuoctheoNhacungcap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_nhapxuathuoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_nhapxuathuoc.Designer.cs">
+      <DependentUpon>frm_baocao_nhapxuathuoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_nhapxuaton.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_nhapxuaton.Designer.cs">
+      <DependentUpon>frm_baocao_nhapxuaton.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_nhapxuaton_theokhoanoitru.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_nhapxuaton_theokhoanoitru.Designer.cs">
+      <DependentUpon>frm_baocao_nhapxuaton_theokhoanoitru.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_nhapxuaton_theoquy.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_nhapxuaton_theoquy.Designer.cs">
+      <DependentUpon>frm_baocao_nhapxuaton_theoquy.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_phanungnang_sautiemchung.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_phanungnang_sautiemchung.Designer.cs">
+      <DependentUpon>frm_baocao_phanungnang_sautiemchung.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_phanungthongthuong_sautiemchung.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_phanungthongthuong_sautiemchung.Designer.cs">
+      <DependentUpon>frm_baocao_phanungthongthuong_sautiemchung.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_thanhlythuoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_thanhlythuoc.Designer.cs">
+      <DependentUpon>frm_baocao_thanhlythuoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_thuockedon_theobacsy.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_thuockedon_theobacsy.Designer.cs">
+      <DependentUpon>frm_baocao_thuockedon_theobacsy.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_tinhhinhsudung_vacxin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_tinhhinhsudung_vacxin.Designer.cs">
+      <DependentUpon>frm_baocao_tinhhinhsudung_vacxin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_tonghopthuoc_hangngay.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_tonghopthuoc_hangngay.Designer.cs">
+      <DependentUpon>frm_baocao_tonghopthuoc_hangngay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_tonkho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_tonkho.Designer.cs">
+      <DependentUpon>frm_baocao_tonkho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_tonthuoc_trongkho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_tonthuoc_trongkho.Designer.cs">
+      <DependentUpon>frm_baocao_tonthuoc_trongkho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_tranhacungcap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_tranhacungcap.Designer.cs">
+      <DependentUpon>frm_baocao_tranhacungcap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_xuatthuoc_khoanoitru.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_xuatthuoc_khoanoitru.Designer.cs">
+      <DependentUpon>frm_baocao_xuatthuoc_khoanoitru.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_xuatvacxin_tuyenhuyen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_xuatvacxin_tuyenhuyen.Designer.cs">
+      <DependentUpon>frm_baocao_xuatvacxin_tuyenhuyen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_Sovatlieuchitiet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_Sovatlieuchitiet.Designer.cs">
+      <DependentUpon>frm_Sovatlieuchitiet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_thethuoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_thethuoc.Designer.cs">
+      <DependentUpon>frm_thethuoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_tonghopphatsinh_nhapxuat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BaoCao\Form_BaoCao\frm_tonghopphatsinh_nhapxuat.Designer.cs">
+      <DependentUpon>frm_tonghopphatsinh_nhapxuat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaochidinhCLS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaochidinhCLS.Designer.cs">
+      <DependentUpon>frm_baocaochidinhCLS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaodanhsachbenhnhantheodotuoi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaodanhsachbenhnhantheodotuoi.Designer.cs">
+      <DependentUpon>frm_baocaodanhsachbenhnhantheodotuoi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaodanhsachhoadonthuphi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaodanhsachhoadonthuphi.Designer.cs">
+      <DependentUpon>frm_baocaodanhsachhoadonthuphi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaodoanhthuphongkham.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaodoanhthuphongkham.Designer.cs">
+      <DependentUpon>frm_baocaodoanhthuphongkham.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaodoanhthutiemchung.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaodoanhthutiemchung.Designer.cs">
+      <DependentUpon>frm_baocaodoanhthutiemchung.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaodoanhthutiemchung_khonglaisuat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaodoanhthutiemchung_khonglaisuat.Designer.cs">
+      <DependentUpon>frm_baocaodoanhthutiemchung_khonglaisuat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaodoanhthutiencls.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaodoanhthutiencls.Designer.cs">
+      <DependentUpon>frm_baocaodoanhthutiencls.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaohuytien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaohuytien.Designer.cs">
+      <DependentUpon>frm_baocaohuytien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaomiengiam.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaomiengiam.Designer.cs">
+      <DependentUpon>frm_baocaomiengiam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaosoluongbenhnhantheobacsy.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaosoluongbenhnhantheobacsy.Designer.cs">
+      <DependentUpon>frm_baocaosoluongbenhnhantheobacsy.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaotamung_hoanung.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaotamung_hoanung.Designer.cs">
+      <DependentUpon>frm_baocaotamung_hoanung.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaothanhtoanchitiet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaothanhtoanchitiet.Designer.cs">
+      <DependentUpon>frm_baocaothanhtoanchitiet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaothutientheokhoaphong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaothutientheokhoaphong.Designer.cs">
+      <DependentUpon>frm_baocaothutientheokhoaphong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaothuvienphi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaothuvienphi.Designer.cs">
+      <DependentUpon>frm_baocaothuvienphi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaotiepdonbenhnhan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaotiepdonbenhnhan.Designer.cs">
+      <DependentUpon>frm_baocaotiepdonbenhnhan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaotonghop_chiphibenhvien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocaotonghop_chiphibenhvien.Designer.cs">
+      <DependentUpon>frm_baocaotonghop_chiphibenhvien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocao_hentiemchung.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocao_hentiemchung.Designer.cs">
+      <DependentUpon>frm_baocao_hentiemchung.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocao_thoigianthuchien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_baocao_thoigianthuchien.Designer.cs">
+      <DependentUpon>frm_baocao_thoigianthuchien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_danhsachbenhnhan_ngoaitru.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_danhsachbenhnhan_ngoaitru.Designer.cs">
+      <DependentUpon>frm_danhsachbenhnhan_ngoaitru.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_sobenhan_ngoaitru.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_sobenhan_ngoaitru.Designer.cs">
+      <DependentUpon>frm_sobenhan_ngoaitru.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_thongkechuyenvien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_thongkechuyenvien.Designer.cs">
+      <DependentUpon>frm_thongkechuyenvien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_thongkenhapvien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_thongkenhapvien.Designer.cs">
+      <DependentUpon>frm_thongkenhapvien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_thongketheoma_ICD10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_thongketheoma_ICD10.Designer.cs">
+      <DependentUpon>frm_thongketheoma_ICD10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_tonghopkhamchuabenh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\frm_tonghopkhamchuabenh.Designer.cs">
+      <DependentUpon>frm_tonghopkhamchuabenh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Baocao\noitru_baocao.cs" />
+    <Compile Include="HIS\UI\Baocao\thuoc_baocao.cs" />
+    <Compile Include="HIS\UI\Baocao\thuoc_phieuin_nhapxuat.cs" />
+    <Compile Include="HIS\UI\BENH_AN\frm_BENHAN_NGOAITRU.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BENH_AN\frm_BENHAN_NGOAITRU.Designer.cs">
+      <DependentUpon>frm_BENHAN_NGOAITRU.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BENH_AN\frm_BENHAN_NGOAITRU_TG.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BENH_AN\frm_BENHAN_NGOAITRU_TG.Designer.cs">
+      <DependentUpon>frm_BENHAN_NGOAITRU_TG.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\BENH_AN\frm_DSACH_BN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\BENH_AN\frm_DSACH_BN.Designer.cs">
+      <DependentUpon>frm_DSACH_BN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Classess\dmucchunghelper.cs" />
+    <Compile Include="HIS\UI\Classess\INPHIEU_THANHTOAN_NOITRU.cs" />
+    <Compile Include="HIS\UI\Classess\KcbInphieu.cs" />
+    <Compile Include="HIS\UI\Classess\KCB_BHYT.cs" />
+    <Compile Include="HIS\UI\Classess\KetNoiHoaDonDienTu.cs" />
+    <Compile Include="HIS\UI\DANHMUC\DMUC_DCHUNG.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\DMUC_DCHUNG.Designer.cs">
+      <DependentUpon>DMUC_DCHUNG.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\DMUC_KIEUDMUC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\DMUC_KIEUDMUC.Designer.cs">
+      <DependentUpon>DMUC_KIEUDMUC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_ChonDoituongKCB.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_ChonDoituongKCB.Designer.cs">
+      <DependentUpon>frm_ChonDoituongKCB.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_ChonQloiBHYT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_ChonQloiBHYT.Designer.cs">
+      <DependentUpon>frm_ChonQloiBHYT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmucdichvu_kcb.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmucdichvu_kcb.Designer.cs">
+      <DependentUpon>frm_dmucdichvu_kcb.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmuc_benh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmuc_benh.Designer.cs">
+      <DependentUpon>frm_dmuc_benh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmuc_benhvien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmuc_benhvien.Designer.cs">
+      <DependentUpon>frm_dmuc_benhvien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmuc_diachinh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmuc_diachinh.Designer.cs">
+      <DependentUpon>frm_dmuc_diachinh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmuc_dichvucls.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmuc_dichvucls.Designer.cs">
+      <DependentUpon>frm_dmuc_dichvucls.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmuc_dichvuCLS_chitiet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmuc_dichvuCLS_chitiet.Designer.cs">
+      <DependentUpon>frm_dmuc_dichvuCLS_chitiet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmuc_doituongBHYT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmuc_doituongBHYT.Designer.cs">
+      <DependentUpon>frm_dmuc_doituongBHYT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmuc_doituongkcb.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmuc_doituongkcb.Designer.cs">
+      <DependentUpon>frm_dmuc_doituongkcb.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmuc_hoatchat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmuc_hoatchat.Designer.cs">
+      <DependentUpon>frm_dmuc_hoatchat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmuc_kieukham.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmuc_kieukham.Designer.cs">
+      <DependentUpon>frm_dmuc_kieukham.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmuc_nhanvien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmuc_nhanvien.Designer.cs">
+      <DependentUpon>frm_dmuc_nhanvien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmuc_noiKCBBD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmuc_noiKCBBD.Designer.cs">
+      <DependentUpon>frm_dmuc_noiKCBBD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmuc_phongban.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_dmuc_phongban.Designer.cs">
+      <DependentUpon>frm_dmuc_phongban.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_qhe_doituong_dichvuCls.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_qhe_doituong_dichvuCls.Designer.cs">
+      <DependentUpon>frm_qhe_doituong_dichvuCls.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_quanly_baocao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_quanly_baocao.Designer.cs">
+      <DependentUpon>frm_quanly_baocao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_themmoi_baocao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_themmoi_baocao.Designer.cs">
+      <DependentUpon>frm_themmoi_baocao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_themmoi_benh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_themmoi_benh.Designer.cs">
+      <DependentUpon>frm_themmoi_benh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_themmoi_diachinh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_themmoi_diachinh.Designer.cs">
+      <DependentUpon>frm_themmoi_diachinh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_themmoi_diachinh_new.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_themmoi_diachinh_new.Designer.cs">
+      <DependentUpon>frm_themmoi_diachinh_new.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_themmoi_dichvucls.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_themmoi_dichvucls.Designer.cs">
+      <DependentUpon>frm_themmoi_dichvucls.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_themmoi_dichvucls_chitiet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_themmoi_dichvucls_chitiet.Designer.cs">
+      <DependentUpon>frm_themmoi_dichvucls_chitiet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_themmoi_dichvu_kcb.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_themmoi_dichvu_kcb.Designer.cs">
+      <DependentUpon>frm_themmoi_dichvu_kcb.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_themmoi_doituongBHYT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_themmoi_doituongBHYT.Designer.cs">
+      <DependentUpon>frm_themmoi_doituongBHYT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_themmoi_hoatchat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_themmoi_hoatchat.Designer.cs">
+      <DependentUpon>frm_themmoi_hoatchat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_themmoi_nhanvien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_themmoi_nhanvien.Designer.cs">
+      <DependentUpon>frm_themmoi_nhanvien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_themmoi_noiKCBBD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_themmoi_noiKCBBD.Designer.cs">
+      <DependentUpon>frm_themmoi_noiKCBBD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_themmoi_phongban.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\DANHMUC\frm_themmoi_phongban.Designer.cs">
+      <DependentUpon>frm_themmoi_phongban.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Baocao\BaocaoNoitru\Frm_Sokhambenh_NoiTru.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Baocao\BaocaoNoitru\Frm_Sokhambenh_NoiTru.Designer.cs">
+      <DependentUpon>Frm_Sokhambenh_NoiTru.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT.Designer.cs">
+      <DependentUpon>frm_BHYT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT_05A.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT_05A.Designer.cs">
+      <DependentUpon>frm_BHYT_05A.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT_14A.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT_14A.Designer.cs">
+      <DependentUpon>frm_BHYT_14A.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT_19A.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT_19A.Designer.cs">
+      <DependentUpon>frm_BHYT_19A.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT_20A.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT_20A.Designer.cs">
+      <DependentUpon>frm_BHYT_20A.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT_21A.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT_21A.Designer.cs">
+      <DependentUpon>frm_BHYT_21A.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT_25A.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT_25A.Designer.cs">
+      <DependentUpon>frm_BHYT_25A.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT_79A.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT_79A.Designer.cs">
+      <DependentUpon>frm_BHYT_79A.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT_80A.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT_80A.Designer.cs">
+      <DependentUpon>frm_BHYT_80A.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\UserControls\BHYT_05A.cs" />
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\UserControls\BHYT_14A.cs" />
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\UserControls\BHYT_19A.cs" />
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\UserControls\BHYT_20A.cs" />
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\UserControls\BHYT_21A.cs" />
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\UserControls\BHYT_25A.cs" />
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\UserControls\BHYT_79A.cs" />
+    <Compile Include="HIS\UI\FORMs\BAOCAO\BHYT\UserControls\BHYT_80A.cs" />
+    <Compile Include="HIS\UI\Forms\Baocao\ThongKe\FrmTraCuuDanhSachBenhNhanSuDungThuoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Baocao\ThongKe\FrmTraCuuDanhSachBenhNhanSuDungThuoc.Designer.cs">
+      <DependentUpon>FrmTraCuuDanhSachBenhNhanSuDungThuoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Baocao\ThongKe\frm_baocaochidinh_guimau.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Baocao\ThongKe\frm_baocaochidinh_guimau.Designer.cs">
+      <DependentUpon>frm_baocaochidinh_guimau.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Baocao\ThongKe\frm_baocaochidinh_hangngay.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Baocao\ThongKe\frm_baocaochidinh_hangngay.Designer.cs">
+      <DependentUpon>frm_baocaochidinh_hangngay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Baocao\ThongKe\frm_baocao_soketquacls.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Baocao\ThongKe\frm_baocao_soketquacls.Designer.cs">
+      <DependentUpon>frm_baocao_soketquacls.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Baocao\ThongKe\frm_BHYT_baocao_dongchitra.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Baocao\ThongKe\frm_BHYT_baocao_dongchitra.Designer.cs">
+      <DependentUpon>frm_BHYT_baocao_dongchitra.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Baocao\ThongKe\frm_BHYT_baocao_tonghop_chiphitangthem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Baocao\ThongKe\frm_BHYT_baocao_tonghop_chiphitangthem.Designer.cs">
+      <DependentUpon>frm_BHYT_baocao_tonghop_chiphitangthem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Baocao\ThongKe\frm_sokhambenh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Baocao\ThongKe\frm_sokhambenh.Designer.cs">
+      <DependentUpon>frm_sokhambenh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Baocao\ThongKe\frm_sokhambenh_dinhduong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Baocao\ThongKe\frm_sokhambenh_dinhduong.Designer.cs">
+      <DependentUpon>frm_sokhambenh_dinhduong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Baocao\ThongKe\frm_sotiemchung.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Baocao\ThongKe\frm_sotiemchung.Designer.cs">
+      <DependentUpon>frm_sotiemchung.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Baocao\ThongKe\frm_thongke_danhsachbenhnhanh_phongchucnang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Baocao\ThongKe\frm_thongke_danhsachbenhnhanh_phongchucnang.Designer.cs">
+      <DependentUpon>frm_thongke_danhsachbenhnhanh_phongchucnang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Baocao\ThongKe\frm_tiepdon_dinhduong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Baocao\ThongKe\frm_tiepdon_dinhduong.Designer.cs">
+      <DependentUpon>frm_tiepdon_dinhduong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\BenhAn\Forms\FrmBenhAnThuong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\BenhAn\Forms\FrmBenhAnThuong.Designer.cs">
+      <DependentUpon>FrmBenhAnThuong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\BenhAn\UCs\uc_bant_1.cs" />
+    <Compile Include="HIS\UI\Forms\BenhAn\UCs\uc_bant_2.cs" />
+    <Compile Include="HIS\UI\Forms\BenhAn\UCs\uc_bant_3.cs" />
+    <Compile Include="HIS\UI\Forms\BenhAn\UCs\uc_bant_4.cs" />
+    <Compile Include="HIS\UI\Forms\CanLamSang\FrmPhauThuatThuThuat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\CanLamSang\FrmPhauThuatThuThuat.Designer.cs">
+      <DependentUpon>FrmPhauThuatThuThuat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\CanLamSang\FrmQuanlycacphongchucnang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\CanLamSang\FrmQuanlycacphongchucnang.Designer.cs">
+      <DependentUpon>FrmQuanlycacphongchucnang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\CanLamSang\Frm_ASTM_CreateResultFromOrder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\CanLamSang\Frm_ASTM_CreateResultFromOrder.Designer.cs">
+      <DependentUpon>Frm_ASTM_CreateResultFromOrder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\CanLamSang\frm_KetnoiHisLis.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\CanLamSang\frm_KetnoiHisLis.Designer.cs">
+      <DependentUpon>frm_KetnoiHisLis.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\CanLamSang\frm_nhapketquaXN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\CanLamSang\frm_nhapketquaXN.Designer.cs">
+      <DependentUpon>frm_nhapketquaXN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\CanLamSang\frm_ViewImages.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\CanLamSang\frm_ViewImages.Designer.cs">
+      <DependentUpon>frm_ViewImages.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\CanLamSang\Phieuchidinh.cs" />
+    <Compile Include="HIS\UI\Forms\Cauhinh\frm_cauhinhthamsohethong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Cauhinh\frm_cauhinhthamsohethong.Designer.cs">
+      <DependentUpon>frm_cauhinhthamsohethong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Cauhinh\frm_Chondanhmucdungchung.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Cauhinh\frm_Chondanhmucdungchung.Designer.cs">
+      <DependentUpon>frm_Chondanhmucdungchung.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Cauhinh\frm_ChonngayThanhtoan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Cauhinh\frm_ChonngayThanhtoan.Designer.cs">
+      <DependentUpon>frm_ChonngayThanhtoan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Cauhinh\frm_ChonngayXacnhan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Cauhinh\frm_ChonngayXacnhan.Designer.cs">
+      <DependentUpon>frm_ChonngayXacnhan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Cauhinh\frm_ChonTrangthai.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Cauhinh\frm_ChonTrangthai.Designer.cs">
+      <DependentUpon>frm_ChonTrangthai.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Cauhinh\frm_CHON_BENHNHAN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Cauhinh\frm_CHON_BENHNHAN.Designer.cs">
+      <DependentUpon>frm_CHON_BENHNHAN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Cauhinh\frm_DSACH_BN_TKIEM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Cauhinh\frm_DSACH_BN_TKIEM.Designer.cs">
+      <DependentUpon>frm_DSACH_BN_TKIEM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Dungchung\frmDanhSachKiemKe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Dungchung\frmDanhSachKiemKe.Designer.cs">
+      <DependentUpon>frmDanhSachKiemKe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Dungchung\FrmThongTinCheckThe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Dungchung\FrmThongTinCheckThe.Designer.cs">
+      <DependentUpon>FrmThongTinCheckThe.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Dungchung\frmUpdateMaBenhAn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Dungchung\frmUpdateMaBenhAn.Designer.cs">
+      <DependentUpon>frmUpdateMaBenhAn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Dungchung\frmUpdateMaBenhNhan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Dungchung\frmUpdateMaBenhNhan.Designer.cs">
+      <DependentUpon>frmUpdateMaBenhNhan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Dungchung\frmUpdateMaLanKham.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Dungchung\frmUpdateMaLanKham.Designer.cs">
+      <DependentUpon>frmUpdateMaLanKham.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Dungchung\FrmUpdateNgaykham.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Dungchung\FrmUpdateNgaykham.Designer.cs">
+      <DependentUpon>FrmUpdateNgaykham.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Dungchung\frm_LogInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Dungchung\frm_LogInfo.Designer.cs">
+      <DependentUpon>frm_LogInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Dungchung\frm_QlyLsuthaydoiDoituongKCB.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Dungchung\frm_QlyLsuthaydoiDoituongKCB.Designer.cs">
+      <DependentUpon>frm_QlyLsuthaydoiDoituongKCB.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Dungchung\UCs\ucBHYT.cs" />
+    <Compile Include="HIS\UI\Forms\Dungchung\UCs\ucBHYT_H.cs" />
+    <Compile Include="HIS\UI\Forms\DUOC\FrmUpdateByIdThuocKho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\DUOC\FrmUpdateByIdThuocKho.Designer.cs">
+      <DependentUpon>FrmUpdateByIdThuocKho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\DUOC\frm_IE_Excel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\DUOC\frm_IE_Excel.Designer.cs">
+      <DependentUpon>frm_IE_Excel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\HinhAnh\frm_KetLuan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\HinhAnh\frm_KetLuan.Designer.cs">
+      <DependentUpon>frm_KetLuan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\HinhAnh\frm_Nhapketqua_HA.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\HinhAnh\frm_Nhapketqua_HA.Designer.cs">
+      <DependentUpon>frm_Nhapketqua_HA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\FrmKcbTracuuLichsuKcb.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\FrmKcbTracuuLichsuKcb.Designer.cs">
+      <DependentUpon>FrmKcbTracuuLichsuKcb.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\FrmThongTinDonThuoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\FrmThongTinDonThuoc.Designer.cs">
+      <DependentUpon>FrmThongTinDonThuoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\frm_BienBan_TuChoi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\frm_BienBan_TuChoi.Designer.cs">
+      <DependentUpon>frm_BienBan_TuChoi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\frm_ChietkhauTrenHoadon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\frm_ChietkhauTrenHoadon.Designer.cs">
+      <DependentUpon>frm_ChietkhauTrenHoadon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\frm_chuyendoituongkcb.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\frm_chuyendoituongkcb.Designer.cs">
+      <DependentUpon>frm_chuyendoituongkcb.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\frm_ChuyenPhongkham.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\frm_ChuyenPhongkham.Designer.cs">
+      <DependentUpon>frm_ChuyenPhongkham.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\frm_chuyenvien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\frm_chuyenvien.Designer.cs">
+      <DependentUpon>frm_chuyenvien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\frm_chuyenVTTHvaotronggoiDV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\frm_chuyenVTTHvaotronggoiDV.Designer.cs">
+      <DependentUpon>frm_chuyenVTTHvaotronggoiDV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\frm_danhsachbenhvien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\frm_danhsachbenhvien.Designer.cs">
+      <DependentUpon>frm_danhsachbenhvien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\frm_DanhsachGuiMau.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\frm_DanhsachGuiMau.Designer.cs">
+      <DependentUpon>frm_DanhsachGuiMau.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\Frm_KCB_DANGKY_DICHVU.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\Frm_KCB_DANGKY_DICHVU.Designer.cs">
+      <DependentUpon>Frm_KCB_DANGKY_DICHVU.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\frm_KCB_Lapphieuhen_Tiemchung.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\frm_KCB_Lapphieuhen_Tiemchung.Designer.cs">
+      <DependentUpon>frm_KCB_Lapphieuhen_Tiemchung.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\frm_NhapKetQua.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\frm_NhapKetQua.Designer.cs">
+      <DependentUpon>frm_NhapKetQua.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\frm_PhienHen_TraKetQua.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\frm_PhienHen_TraKetQua.Designer.cs">
+      <DependentUpon>frm_PhienHen_TraKetQua.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\frm_Phieuravien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\NGOAITRU\frm_Phieuravien.Designer.cs">
+      <DependentUpon>frm_Phieuravien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Noitru\FrmTrichBienBanHoiChan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\Noitru\FrmTrichBienBanHoiChan.Designer.cs">
+      <DependentUpon>FrmTrichBienBanHoiChan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\THANHTOAN\FrmDanhsachBenhnhanInphoiBhyt.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\THANHTOAN\FrmDanhsachBenhnhanInphoiBhyt.Designer.cs">
+      <DependentUpon>FrmDanhsachBenhnhanInphoiBhyt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\THANHTOAN\FrmDanhsachhoadon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\Forms\THANHTOAN\FrmDanhsachhoadon.Designer.cs">
+      <DependentUpon>FrmDanhsachhoadon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\HinhAnh\frm_DynamicInput.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\HinhAnh\frm_DynamicInput.Designer.cs">
+      <DependentUpon>frm_DynamicInput.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\HinhAnh\frm_DynamicSetup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\HinhAnh\frm_DynamicSetup.Designer.cs">
+      <DependentUpon>frm_DynamicSetup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\HOADONDO\frm_AddRedInvoice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\HOADONDO\frm_AddRedInvoice.Designer.cs">
+      <DependentUpon>frm_AddRedInvoice.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\HOADONDO\frm_AllocateRedInvoice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\HOADONDO\frm_AllocateRedInvoice.Designer.cs">
+      <DependentUpon>frm_AllocateRedInvoice.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\HOADONDO\frm_List_CapPhat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\HOADONDO\frm_List_CapPhat.Designer.cs">
+      <DependentUpon>frm_List_CapPhat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\HOADONDO\frm_List_RedInvoice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\HOADONDO\frm_List_RedInvoice.Designer.cs">
+      <DependentUpon>frm_List_RedInvoice.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\HOADONDO\frm_Log_RedInvoice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\HOADONDO\frm_Log_RedInvoice.Designer.cs">
+      <DependentUpon>frm_Log_RedInvoice.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\HOADONDO\frm_Print_RedInvoice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\HOADONDO\frm_Print_RedInvoice.Designer.cs">
+      <DependentUpon>frm_Print_RedInvoice.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_DanhSach_ICD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_DanhSach_ICD.Designer.cs">
+      <DependentUpon>frm_DanhSach_ICD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_KCB_CHIDINH_CLS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_KCB_CHIDINH_CLS.Designer.cs">
+      <DependentUpon>frm_KCB_CHIDINH_CLS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_KCB_DANGKY.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_KCB_DANGKY.Designer.cs">
+      <DependentUpon>frm_KCB_DANGKY.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_KCB_DSACH_BNHAN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_KCB_DSACH_BNHAN.Designer.cs">
+      <DependentUpon>frm_KCB_DSACH_BNHAN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_KCB_DSACH_CHUYENMAU.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_KCB_DSACH_CHUYENMAU.Designer.cs">
+      <DependentUpon>frm_KCB_DSACH_CHUYENMAU.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_KCB_KeVacxin_Tiemchung.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_KCB_KeVacxin_Tiemchung.Designer.cs">
+      <DependentUpon>frm_KCB_KeVacxin_Tiemchung.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_KCB_KE_DONTHUOC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_KCB_KE_DONTHUOC.Designer.cs">
+      <DependentUpon>frm_KCB_KE_DONTHUOC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_KCB_MokhoaBenhnhan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_KCB_MokhoaBenhnhan.Designer.cs">
+      <DependentUpon>frm_KCB_MokhoaBenhnhan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_KCB_THAMKHAM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_KCB_THAMKHAM.Designer.cs">
+      <DependentUpon>frm_KCB_THAMKHAM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_KCB_Thamkham_Tiemchung.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_KCB_Thamkham_Tiemchung.Designer.cs">
+      <DependentUpon>frm_KCB_Thamkham_Tiemchung.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_kedonthuoctaiquay.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_kedonthuoctaiquay.Designer.cs">
+      <DependentUpon>frm_kedonthuoctaiquay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_quanlynhomchidinh_cls.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_quanlynhomchidinh_cls.Designer.cs">
+      <DependentUpon>frm_quanlynhomchidinh_cls.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_quanly_donthuocmau.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_quanly_donthuocmau.Designer.cs">
+      <DependentUpon>frm_quanly_donthuocmau.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_QuickSearchDiseases.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_QuickSearchDiseases.Designer.cs">
+      <DependentUpon>frm_QuickSearchDiseases.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_SUA_SOBIENLAI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_SUA_SOBIENLAI.Designer.cs">
+      <DependentUpon>frm_SUA_SOBIENLAI.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_themmoi_donthuocmau.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_themmoi_donthuocmau.Designer.cs">
+      <DependentUpon>frm_themmoi_donthuocmau.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_themmoi_nhomcls.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_themmoi_nhomcls.Designer.cs">
+      <DependentUpon>frm_themmoi_nhomcls.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_ThemnoiKCBBD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NGOAITRU\frm_ThemnoiKCBBD.Designer.cs">
+      <DependentUpon>frm_ThemnoiKCBBD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_Add_GiuongNoiTru.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_Add_GiuongNoiTru.Designer.cs">
+      <DependentUpon>frm_Add_GiuongNoiTru.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_Add_PhongNoiTru.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_Add_PhongNoiTru.Designer.cs">
+      <DependentUpon>frm_Add_PhongNoiTru.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_Chuyengiuong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_Chuyengiuong.Designer.cs">
+      <DependentUpon>frm_Chuyengiuong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_ChuyenKhoa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_ChuyenKhoa.Designer.cs">
+      <DependentUpon>frm_ChuyenKhoa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_dmuc_buonggiuong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_dmuc_buonggiuong.Designer.cs">
+      <DependentUpon>frm_dmuc_buonggiuong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_dmuc_giabuonggiuong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_dmuc_giabuonggiuong.Designer.cs">
+      <DependentUpon>frm_dmuc_giabuonggiuong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_InPhieudieutri.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_InPhieudieutri.Designer.cs">
+      <DependentUpon>frm_InPhieudieutri.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_Nhapvien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_Nhapvien.Designer.cs">
+      <DependentUpon>frm_Nhapvien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_phanbuonggiuong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_phanbuonggiuong.Designer.cs">
+      <DependentUpon>frm_phanbuonggiuong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_Quanlyphanbuonggiuong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_Quanlyphanbuonggiuong.Designer.cs">
+      <DependentUpon>frm_Quanlyphanbuonggiuong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_QuanlyPhieudieutri.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_QuanlyPhieudieutri.Designer.cs">
+      <DependentUpon>frm_QuanlyPhieudieutri.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_Quanlytamung.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_Quanlytamung.Designer.cs">
+      <DependentUpon>frm_Quanlytamung.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_Saochep_phieudieutri.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_Saochep_phieudieutri.Designer.cs">
+      <DependentUpon>frm_Saochep_phieudieutri.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_Taobenhnhancapcuu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_Taobenhnhancapcuu.Designer.cs">
+      <DependentUpon>frm_Taobenhnhancapcuu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_themphieudieutri.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_themphieudieutri.Designer.cs">
+      <DependentUpon>frm_themphieudieutri.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_TimKiemKhoaPhongNoiTru.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_TimKiemKhoaPhongNoiTru.Designer.cs">
+      <DependentUpon>frm_TimKiemKhoaPhongNoiTru.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_TimKiem_BN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_TimKiem_BN.Designer.cs">
+      <DependentUpon>frm_TimKiem_BN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_TonghopRavien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_TonghopRavien.Designer.cs">
+      <DependentUpon>frm_TonghopRavien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_Xemtonghopchiphi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\NOITRU\frm_Xemtonghopchiphi.Designer.cs">
+      <DependentUpon>frm_Xemtonghopchiphi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\Properties\Resources.cs" />
+    <Compile Include="HIS\UI\Properties\Settings.Designer.cs">
+      <DependentUpon>Settings.settings</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="HIS\UI\THANHTOAN\frm_banthuoctaiquay.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THANHTOAN\frm_banthuoctaiquay.Designer.cs">
+      <DependentUpon>frm_banthuoctaiquay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THANHTOAN\frm_DanhSach_Phoi_BHYT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THANHTOAN\frm_DanhSach_Phoi_BHYT.Designer.cs">
+      <DependentUpon>frm_DanhSach_Phoi_BHYT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THANHTOAN\frm_DM_ConfigPaymentPrint.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THANHTOAN\frm_DM_ConfigPaymentPrint.Designer.cs">
+      <DependentUpon>frm_DM_ConfigPaymentPrint.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THANHTOAN\frm_HuyThanhtoan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THANHTOAN\frm_HuyThanhtoan.Designer.cs">
+      <DependentUpon>frm_HuyThanhtoan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THANHTOAN\frm_HuyThanhtoan_Quaythuoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THANHTOAN\frm_HuyThanhtoan_Quaythuoc.Designer.cs">
+      <DependentUpon>frm_HuyThanhtoan_Quaythuoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THANHTOAN\frm_InGopBenhNhan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THANHTOAN\frm_InGopBenhNhan.Designer.cs">
+      <DependentUpon>frm_InGopBenhNhan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THANHTOAN\frm_KiemTra_BHYT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THANHTOAN\frm_KiemTra_BHYT.Designer.cs">
+      <DependentUpon>frm_KiemTra_BHYT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THANHTOAN\frm_PhanbotientheoPTTT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THANHTOAN\frm_PhanbotientheoPTTT.Designer.cs">
+      <DependentUpon>frm_PhanbotientheoPTTT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THANHTOAN\frm_THANHTOAN_NGOAITRU.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THANHTOAN\frm_THANHTOAN_NGOAITRU.Designer.cs">
+      <DependentUpon>frm_THANHTOAN_NGOAITRU.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THANHTOAN\frm_THANHTOAN_NGOAITRU_TRONVIEN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THANHTOAN\frm_THANHTOAN_NGOAITRU_TRONVIEN.Designer.cs">
+      <DependentUpon>frm_THANHTOAN_NGOAITRU_TRONVIEN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THANHTOAN\frm_THANHTOAN_NOITRU.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THANHTOAN\frm_THANHTOAN_NOITRU.Designer.cs">
+      <DependentUpon>frm_THANHTOAN_NOITRU.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THANHTOAN\frm_Tralaitien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THANHTOAN\frm_Tralaitien.Designer.cs">
+      <DependentUpon>frm_Tralaitien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\FrmUpdateSoLuongTon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\FrmUpdateSoLuongTon.Designer.cs">
+      <DependentUpon>FrmUpdateSoLuongTon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_AddCapPhatThuocNoiTru.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_AddCapPhatThuocNoiTru.Designer.cs">
+      <DependentUpon>frm_AddCapPhatThuocNoiTru.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_AddCapphatThuoc_Khoa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_AddCapphatThuoc_Khoa.Designer.cs">
+      <DependentUpon>frm_AddCapphatThuoc_Khoa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_AddTrathuocKhoaveKho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_AddTrathuocKhoaveKho.Designer.cs">
+      <DependentUpon>frm_AddTrathuocKhoaveKho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_AddUpdateSoTon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_AddUpdateSoTon.Designer.cs">
+      <DependentUpon>frm_AddUpdateSoTon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_ChotcapphatThuoc_ngoaitru.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_ChotcapphatThuoc_ngoaitru.Designer.cs">
+      <DependentUpon>frm_ChotcapphatThuoc_ngoaitru.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_DanhmucKhothuoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_DanhmucKhothuoc.Designer.cs">
+      <DependentUpon>frm_DanhmucKhothuoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_danhmuc_loaithuoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_danhmuc_loaithuoc.Designer.cs">
+      <DependentUpon>frm_danhmuc_loaithuoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_DanhSachLoThuoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_DanhSachLoThuoc.Designer.cs">
+      <DependentUpon>frm_DanhSachLoThuoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_NhaplydoHuy.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_NhaplydoHuy.Designer.cs">
+      <DependentUpon>frm_NhaplydoHuy.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhatThuocBN_Noitru.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhatThuocBN_Noitru.Designer.cs">
+      <DependentUpon>frm_PhatThuocBN_Noitru.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_phatthuoc_ngoaitru.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_phatthuoc_ngoaitru.Designer.cs">
+      <DependentUpon>frm_phatthuoc_ngoaitru.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_phatthuoc_quaythuoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_phatthuoc_quaythuoc.Designer.cs">
+      <DependentUpon>frm_phatthuoc_quaythuoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhieucapphatNoitru.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhieucapphatNoitru.Designer.cs">
+      <DependentUpon>frm_PhieucapphatNoitru.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhieuCapphatThuocKhoa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhieuCapphatThuocKhoa.Designer.cs">
+      <DependentUpon>frm_PhieuCapphatThuocKhoa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhieuChuyenKho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhieuChuyenKho.Designer.cs">
+      <DependentUpon>frm_PhieuChuyenKho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhieuDuTru.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhieuDuTru.Designer.cs">
+      <DependentUpon>frm_PhieuDuTru.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhieuHuythuoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhieuHuythuoc.Designer.cs">
+      <DependentUpon>frm_PhieuHuythuoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhieuNhapKho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhieuNhapKho.Designer.cs">
+      <DependentUpon>frm_PhieuNhapKho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhieuThanhlythuoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhieuThanhlythuoc.Designer.cs">
+      <DependentUpon>frm_PhieuThanhlythuoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhieuTrathuocKhoaveKho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhieuTrathuocKhoaveKho.Designer.cs">
+      <DependentUpon>frm_PhieuTrathuocKhoaveKho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhieutrathuocNhacungcap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhieutrathuocNhacungcap.Designer.cs">
+      <DependentUpon>frm_PhieutrathuocNhacungcap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhieuTrathuocthua.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhieuTrathuocthua.Designer.cs">
+      <DependentUpon>frm_PhieuTrathuocthua.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhieuTrathuoc_KhoLeVeKhoChan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhieuTrathuoc_KhoLeVeKhoChan.Designer.cs">
+      <DependentUpon>frm_PhieuTrathuoc_KhoLeVeKhoChan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhieuXuatKho_XaHuyen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_PhieuXuatKho_XaHuyen.Designer.cs">
+      <DependentUpon>frm_PhieuXuatKho_XaHuyen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_qhe_doituong_thuoc_coban.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_qhe_doituong_thuoc_coban.Designer.cs">
+      <DependentUpon>frm_qhe_doituong_thuoc_coban.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_themmoi_kho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_themmoi_kho.Designer.cs">
+      <DependentUpon>frm_themmoi_kho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_themmoi_NhaptraKhoaveKholeNoitru.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_themmoi_NhaptraKhoaveKholeNoitru.Designer.cs">
+      <DependentUpon>frm_themmoi_NhaptraKhoaveKholeNoitru.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_themmoi_phieuchuyenkho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_themmoi_phieuchuyenkho.Designer.cs">
+      <DependentUpon>frm_themmoi_phieuchuyenkho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_themmoi_phieuhuythuoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_themmoi_phieuhuythuoc.Designer.cs">
+      <DependentUpon>frm_themmoi_phieuhuythuoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_Themmoi_Phieunhapkho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_Themmoi_Phieunhapkho.Designer.cs">
+      <DependentUpon>frm_Themmoi_Phieunhapkho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_themmoi_phieuthanhlythuoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_themmoi_phieuthanhlythuoc.Designer.cs">
+      <DependentUpon>frm_themmoi_phieuthanhlythuoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_themmoi_PhieutrathuocKholeVeKhoChan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_themmoi_PhieutrathuocKholeVeKhoChan.Designer.cs">
+      <DependentUpon>frm_themmoi_PhieutrathuocKholeVeKhoChan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_themmoi_PhieutrathuocNhacungcap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_themmoi_PhieutrathuocNhacungcap.Designer.cs">
+      <DependentUpon>frm_themmoi_PhieutrathuocNhacungcap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_themmoi_phieutrathuocthua.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_themmoi_phieutrathuocthua.Designer.cs">
+      <DependentUpon>frm_themmoi_phieutrathuocthua.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_themmoi_PhieuXuatKho_XaHuyen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_themmoi_PhieuXuatKho_XaHuyen.Designer.cs">
+      <DependentUpon>frm_themmoi_PhieuXuatKho_XaHuyen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_themmoi_phieuxuatthuoctutruc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_themmoi_phieuxuatthuoctutruc.Designer.cs">
+      <DependentUpon>frm_themmoi_phieuxuatthuoctutruc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_themmoi_thuoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_themmoi_thuoc.Designer.cs">
+      <DependentUpon>frm_themmoi_thuoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_ThuocChoXacNhan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HIS\UI\THUOC\frm_ThuocChoXacNhan.Designer.cs">
+      <DependentUpon>frm_ThuocChoXacNhan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UI\QMS\frm_DanhSachKham.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\QMS\frm_DanhSachKham.Designer.cs">
+      <DependentUpon>frm_DanhSachKham.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\QMS\frm_ScreenSoKham.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\QMS\frm_ScreenSoKham.Designer.cs">
+      <DependentUpon>frm_ScreenSoKham.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\QMS\frm_SoKham_GoiLai.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\QMS\frm_SoKham_GoiLai.Designer.cs">
+      <DependentUpon>frm_SoKham_GoiLai.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="HIS\UCs\Noitru\ucTamung.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_banthuoc_chitiet.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_banthuoc_taiquay.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_benhnhan_linhthuoc.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_chitiet_thuocdacapphat_benhnhan.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_huychot_theoquy.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_huythuoc.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_nhapkho_chitiet.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_nhapthuoctheoNhacungcap.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_nhapxuathuoc.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_nhapxuaton.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_nhapxuaton_theokhoanoitru.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_nhapxuaton_theoquy.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_phanungnang_sautiemchung.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_phanungthongthuong_sautiemchung.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_thanhlythuoc.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_thuockedon_theobacsy.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_tinhhinhsudung_vacxin.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_tonghopthuoc_hangngay.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_tonkho.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_tonthuoc_trongkho.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_tranhacungcap.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_xuatthuoc_khoanoitru.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_baocao_xuatvacxin_tuyenhuyen.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_Sovatlieuchitiet.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_thethuoc.resources" />
+    <EmbeddedResource Include="HIS\UI\BaoCao\Form_BaoCao\frm_tonghopphatsinh_nhapxuat.resources" />
+    <EmbeddedResource Include="HIS\UI\BENH_AN\frm_BENHAN_NGOAITRU.resources" />
+    <EmbeddedResource Include="HIS\UI\BENH_AN\frm_BENHAN_NGOAITRU_TG.resources" />
+    <EmbeddedResource Include="HIS\UI\BENH_AN\frm_DSACH_BN.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\DMUC_DCHUNG.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\DMUC_KIEUDMUC.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_ChonDoituongKCB.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_ChonQloiBHYT.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_dmucdichvu_kcb.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_dmuc_benh.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_dmuc_benhvien.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_dmuc_diachinh.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_dmuc_dichvucls.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_dmuc_dichvuCLS_chitiet.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_dmuc_doituongBHYT.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_dmuc_doituongkcb.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_dmuc_hoatchat.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_dmuc_kieukham.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_dmuc_nhanvien.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_dmuc_noiKCBBD.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_dmuc_phongban.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_qhe_doituong_dichvuCls.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_quanly_baocao.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_themmoi_baocao.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_themmoi_benh.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_themmoi_diachinh.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_themmoi_diachinh_new.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_themmoi_dichvucls.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_themmoi_dichvucls_chitiet.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_themmoi_dichvu_kcb.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_themmoi_doituongBHYT.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_themmoi_hoatchat.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_themmoi_nhanvien.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_themmoi_noiKCBBD.resources" />
+    <EmbeddedResource Include="HIS\UI\DANHMUC\frm_themmoi_phongban.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Baocao\BaocaoNoitru\Frm_Sokhambenh_NoiTru.resources" />
+    <EmbeddedResource Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT.resources" />
+    <EmbeddedResource Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT_05A.resources" />
+    <EmbeddedResource Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT_14A.resources" />
+    <EmbeddedResource Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT_19A.resources" />
+    <EmbeddedResource Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT_20A.resources" />
+    <EmbeddedResource Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT_21A.resources" />
+    <EmbeddedResource Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT_25A.resources" />
+    <EmbeddedResource Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT_79A.resources" />
+    <EmbeddedResource Include="HIS\UI\FORMs\BAOCAO\BHYT\frm_BHYT_80A.resources" />
+    <EmbeddedResource Include="HIS\UI\FORMs\BAOCAO\BHYT\UserControls\BHYT_05A.resources" />
+    <EmbeddedResource Include="HIS\UI\FORMs\BAOCAO\BHYT\UserControls\BHYT_14A.resources" />
+    <EmbeddedResource Include="HIS\UI\FORMs\BAOCAO\BHYT\UserControls\BHYT_19A.resources" />
+    <EmbeddedResource Include="HIS\UI\FORMs\BAOCAO\BHYT\UserControls\BHYT_20A.resources" />
+    <EmbeddedResource Include="HIS\UI\FORMs\BAOCAO\BHYT\UserControls\BHYT_21A.resources" />
+    <EmbeddedResource Include="HIS\UI\FORMs\BAOCAO\BHYT\UserControls\BHYT_25A.resources" />
+    <EmbeddedResource Include="HIS\UI\FORMs\BAOCAO\BHYT\UserControls\BHYT_79A.resources" />
+    <EmbeddedResource Include="HIS\UI\FORMs\BAOCAO\BHYT\UserControls\BHYT_80A.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Baocao\ThongKe\FrmTraCuuDanhSachBenhNhanSuDungThuoc.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Baocao\ThongKe\frm_baocaochidinh_guimau.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Baocao\ThongKe\frm_baocaochidinh_hangngay.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Baocao\ThongKe\frm_baocao_soketquacls.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Baocao\ThongKe\frm_BHYT_baocao_dongchitra.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Baocao\ThongKe\frm_BHYT_baocao_tonghop_chiphitangthem.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Baocao\ThongKe\frm_sokhambenh.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Baocao\ThongKe\frm_sokhambenh_dinhduong.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Baocao\ThongKe\frm_sotiemchung.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Baocao\ThongKe\frm_thongke_danhsachbenhnhanh_phongchucnang.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Baocao\ThongKe\frm_tiepdon_dinhduong.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\BenhAn\Forms\FrmBenhAnThuong.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\BenhAn\UCs\uc_bant_1.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\BenhAn\UCs\uc_bant_2.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\BenhAn\UCs\uc_bant_3.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\BenhAn\UCs\uc_bant_4.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\CanLamSang\FrmPhauThuatThuThuat.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\CanLamSang\FrmQuanlycacphongchucnang.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\CanLamSang\Frm_ASTM_CreateResultFromOrder.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\CanLamSang\frm_KetnoiHisLis.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\CanLamSang\frm_nhapketquaXN.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\CanLamSang\frm_ViewImages.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Cauhinh\frm_cauhinhthamsohethong.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Cauhinh\frm_Chondanhmucdungchung.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Cauhinh\frm_ChonngayThanhtoan.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Cauhinh\frm_ChonngayXacnhan.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Cauhinh\frm_ChonTrangthai.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Cauhinh\frm_CHON_BENHNHAN.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Cauhinh\frm_DSACH_BN_TKIEM.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Dungchung\frmDanhSachKiemKe.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Dungchung\FrmThongTinCheckThe.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Dungchung\frmUpdateMaBenhAn.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Dungchung\frmUpdateMaBenhNhan.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Dungchung\frmUpdateMaLanKham.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Dungchung\FrmUpdateNgaykham.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Dungchung\frm_LogInfo.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Dungchung\frm_QlyLsuthaydoiDoituongKCB.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Dungchung\UCs\ucBHYT.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Dungchung\UCs\ucBHYT_H.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\DUOC\FrmUpdateByIdThuocKho.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\DUOC\frm_IE_Excel.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\HinhAnh\frm_KetLuan.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\HinhAnh\frm_Nhapketqua_HA.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\NGOAITRU\FrmKcbTracuuLichsuKcb.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\NGOAITRU\FrmThongTinDonThuoc.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\NGOAITRU\frm_BienBan_TuChoi.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\NGOAITRU\frm_ChietkhauTrenHoadon.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\NGOAITRU\frm_chuyendoituongkcb.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\NGOAITRU\frm_ChuyenPhongkham.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\NGOAITRU\frm_chuyenvien.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\NGOAITRU\frm_chuyenVTTHvaotronggoiDV.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\NGOAITRU\frm_danhsachbenhvien.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\NGOAITRU\frm_DanhsachGuiMau.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\NGOAITRU\Frm_KCB_DANGKY_DICHVU.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\NGOAITRU\frm_KCB_Lapphieuhen_Tiemchung.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\NGOAITRU\frm_NhapKetQua.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\NGOAITRU\frm_PhienHen_TraKetQua.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\NGOAITRU\frm_Phieuravien.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\Noitru\FrmTrichBienBanHoiChan.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\THANHTOAN\FrmDanhsachBenhnhanInphoiBhyt.resources" />
+    <EmbeddedResource Include="HIS\UI\Forms\THANHTOAN\FrmDanhsachhoadon.resources" />
+    <EmbeddedResource Include="HIS\UI\HinhAnh\frm_DynamicInput.resources" />
+    <EmbeddedResource Include="HIS\UI\HinhAnh\frm_DynamicSetup.resources" />
+    <EmbeddedResource Include="HIS\UI\HOADONDO\frm_AddRedInvoice.resources" />
+    <EmbeddedResource Include="HIS\UI\HOADONDO\frm_AllocateRedInvoice.resources" />
+    <EmbeddedResource Include="HIS\UI\HOADONDO\frm_List_CapPhat.resources" />
+    <EmbeddedResource Include="HIS\UI\HOADONDO\frm_List_RedInvoice.resources" />
+    <EmbeddedResource Include="HIS\UI\HOADONDO\frm_Log_RedInvoice.resources" />
+    <EmbeddedResource Include="HIS\UI\HOADONDO\frm_Print_RedInvoice.resources" />
+    <EmbeddedResource Include="HIS\UI\NGOAITRU\frm_DanhSach_ICD.resources" />
+    <EmbeddedResource Include="HIS\UI\NGOAITRU\frm_KCB_CHIDINH_CLS.resources" />
+    <EmbeddedResource Include="HIS\UI\NGOAITRU\frm_KCB_DANGKY.resources" />
+    <EmbeddedResource Include="HIS\UI\NGOAITRU\frm_KCB_DSACH_BNHAN.resources" />
+    <EmbeddedResource Include="HIS\UI\NGOAITRU\frm_KCB_DSACH_CHUYENMAU.resources" />
+    <EmbeddedResource Include="HIS\UI\NGOAITRU\frm_KCB_KeVacxin_Tiemchung.resources" />
+    <EmbeddedResource Include="HIS\UI\NGOAITRU\frm_KCB_KE_DONTHUOC.resources" />
+    <EmbeddedResource Include="HIS\UI\NGOAITRU\frm_KCB_MokhoaBenhnhan.resources" />
+    <EmbeddedResource Include="HIS\UI\NGOAITRU\frm_KCB_THAMKHAM.resources" />
+    <EmbeddedResource Include="HIS\UI\NGOAITRU\frm_KCB_Thamkham_Tiemchung.resources" />
+    <EmbeddedResource Include="HIS\UI\NGOAITRU\frm_kedonthuoctaiquay.resources" />
+    <EmbeddedResource Include="HIS\UI\NGOAITRU\frm_quanlynhomchidinh_cls.resources" />
+    <EmbeddedResource Include="HIS\UI\NGOAITRU\frm_quanly_donthuocmau.resources" />
+    <EmbeddedResource Include="HIS\UI\NGOAITRU\frm_QuickSearchDiseases.resources" />
+    <EmbeddedResource Include="HIS\UI\NGOAITRU\frm_SUA_SOBIENLAI.resources" />
+    <EmbeddedResource Include="HIS\UI\NGOAITRU\frm_themmoi_donthuocmau.resources" />
+    <EmbeddedResource Include="HIS\UI\NGOAITRU\frm_themmoi_nhomcls.resources" />
+    <EmbeddedResource Include="HIS\UI\NGOAITRU\frm_ThemnoiKCBBD.resources" />
+    <EmbeddedResource Include="HIS\UI\NOITRU\frm_Add_GiuongNoiTru.resources" />
+    <EmbeddedResource Include="HIS\UI\NOITRU\frm_Add_PhongNoiTru.resources" />
+    <EmbeddedResource Include="HIS\UI\NOITRU\frm_Chuyengiuong.resources" />
+    <EmbeddedResource Include="HIS\UI\NOITRU\frm_ChuyenKhoa.resources" />
+    <EmbeddedResource Include="HIS\UI\NOITRU\frm_dmuc_buonggiuong.resources" />
+    <EmbeddedResource Include="HIS\UI\NOITRU\frm_dmuc_giabuonggiuong.resources" />
+    <EmbeddedResource Include="HIS\UI\NOITRU\frm_InPhieudieutri.resources" />
+    <EmbeddedResource Include="HIS\UI\NOITRU\frm_Nhapvien.resources" />
+    <EmbeddedResource Include="HIS\UI\NOITRU\frm_phanbuonggiuong.resources" />
+    <EmbeddedResource Include="HIS\UI\NOITRU\frm_Quanlyphanbuonggiuong.resources" />
+    <EmbeddedResource Include="HIS\UI\NOITRU\frm_QuanlyPhieudieutri.resources" />
+    <EmbeddedResource Include="HIS\UI\NOITRU\frm_Quanlytamung.resources" />
+    <EmbeddedResource Include="HIS\UI\NOITRU\frm_Saochep_phieudieutri.resources" />
+    <EmbeddedResource Include="HIS\UI\NOITRU\frm_Taobenhnhancapcuu.resources" />
+    <EmbeddedResource Include="HIS\UI\NOITRU\frm_themphieudieutri.resources" />
+    <EmbeddedResource Include="HIS\UI\NOITRU\frm_TimKiemKhoaPhongNoiTru.resources" />
+    <EmbeddedResource Include="HIS\UI\NOITRU\frm_TimKiem_BN.resources" />
+    <EmbeddedResource Include="HIS\UI\NOITRU\frm_TonghopRavien.resources" />
+    <EmbeddedResource Include="HIS\UI\NOITRU\frm_Xemtonghopchiphi.resources" />
+    <EmbeddedResource Include="HIS\UI\Properties\Resources.resources" />
+    <EmbeddedResource Include="HIS\UI\THANHTOAN\frm_banthuoctaiquay.resources" />
+    <EmbeddedResource Include="HIS\UI\THANHTOAN\frm_DanhSach_Phoi_BHYT.resources" />
+    <EmbeddedResource Include="HIS\UI\THANHTOAN\frm_DM_ConfigPaymentPrint.resources" />
+    <EmbeddedResource Include="HIS\UI\THANHTOAN\frm_HuyThanhtoan.resources" />
+    <EmbeddedResource Include="HIS\UI\THANHTOAN\frm_HuyThanhtoan_Quaythuoc.resources" />
+    <EmbeddedResource Include="HIS\UI\THANHTOAN\frm_InGopBenhNhan.resources" />
+    <EmbeddedResource Include="HIS\UI\THANHTOAN\frm_KiemTra_BHYT.resources" />
+    <EmbeddedResource Include="HIS\UI\THANHTOAN\frm_PhanbotientheoPTTT.resources" />
+    <EmbeddedResource Include="HIS\UI\THANHTOAN\frm_THANHTOAN_NGOAITRU.resources" />
+    <EmbeddedResource Include="HIS\UI\THANHTOAN\frm_THANHTOAN_NGOAITRU_TRONVIEN.resources" />
+    <EmbeddedResource Include="HIS\UI\THANHTOAN\frm_THANHTOAN_NOITRU.resources" />
+    <EmbeddedResource Include="HIS\UI\THANHTOAN\frm_Tralaitien.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\FrmUpdateSoLuongTon.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_AddCapPhatThuocNoiTru.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_AddCapphatThuoc_Khoa.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_AddTrathuocKhoaveKho.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_AddUpdateSoTon.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_ChotcapphatThuoc_ngoaitru.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_DanhmucKhothuoc.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_danhmuc_loaithuoc.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_DanhSachLoThuoc.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_NhaplydoHuy.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_PhatThuocBN_Noitru.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_phatthuoc_ngoaitru.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_phatthuoc_quaythuoc.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_PhieucapphatNoitru.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_PhieuCapphatThuocKhoa.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_PhieuChuyenKho.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_PhieuDuTru.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_PhieuHuythuoc.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_PhieuNhapKho.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_PhieuThanhlythuoc.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_PhieuTrathuocKhoaveKho.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_PhieutrathuocNhacungcap.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_PhieuTrathuocthua.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_PhieuTrathuoc_KhoLeVeKhoChan.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_PhieuXuatKho_XaHuyen.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_qhe_doituong_thuoc_coban.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_themmoi_kho.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_themmoi_NhaptraKhoaveKholeNoitru.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_themmoi_phieuchuyenkho.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_themmoi_phieuhuythuoc.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_Themmoi_Phieunhapkho.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_themmoi_phieuthanhlythuoc.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_themmoi_PhieutrathuocKholeVeKhoChan.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_themmoi_PhieutrathuocNhacungcap.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_themmoi_phieutrathuocthua.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_themmoi_PhieuXuatKho_XaHuyen.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_themmoi_phieuxuatthuoctutruc.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_themmoi_thuoc.resources" />
+    <EmbeddedResource Include="HIS\UI\THUOC\frm_ThuocChoXacNhan.resources" />
+    <EmbeddedResource Include="UI\QMS\frm_DanhSachKham.resources" />
+    <EmbeddedResource Include="UI\QMS\frm_ScreenSoKham.resources" />
+    <EmbeddedResource Include="UI\QMS\frm_SoKham_GoiLai.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.fm_baocaodoanhthutienkham.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.frm_baocaochidinhCLS.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.frm_baocaodanhsachbenhnhantheodotuoi.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.frm_baocaodanhsachhoadonthuphi.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.frm_baocaodoanhthuphongkham.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.frm_baocaodoanhthutiemchung.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.frm_baocaodoanhthutiemchung_khonglaisuat.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.frm_baocaodoanhthutiencls.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.frm_baocaohuytien.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.frm_baocaomiengiam.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.frm_baocaosoluongbenhnhantheobacsy.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.frm_baocaotamung_hoanung.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.frm_baocaothanhtoanchitiet.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.frm_baocaothutientheokhoaphong.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.frm_baocaothuvienphi.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.frm_baocaotiepdonbenhnhan.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.frm_baocaotonghop_chiphibenhvien.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.frm_baocao_hentiemchung.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.frm_baocao_thoigianthuchien.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.frm_danhsachbenhnhan_ngoaitru.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.frm_sobenhan_ngoaitru.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.frm_thongkechuyenvien.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.frm_thongkenhapvien.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.frm_thongketheoma_ICD10.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.Baocao.frm_tonghopkhamchuabenh.resources" />
+    <EmbeddedResource Include="VNS.HIS.UI.dll.licenses" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Aspose.Words\Aspose.Words.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C921}</Project>
+      <Name>Aspose.Words</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\C1.C1Excel.2\C1.C1Excel.2.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C923}</Project>
+      <Name>C1.C1Excel.2</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CrystalDecisions.CrystalReports.Engine\CrystalDecisions.CrystalReports.Engine.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C932}</Project>
+      <Name>CrystalDecisions.CrystalReports.Engine</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CrystalDecisions.Shared\CrystalDecisions.Shared.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C934}</Project>
+      <Name>CrystalDecisions.Shared</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CrystalDecisions.Windows.Forms\CrystalDecisions.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C937}</Project>
+      <Name>CrystalDecisions.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Excel\Excel.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C93B}</Project>
+      <Name>Excel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Data.v3\Janus.Data.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C946}</Project>
+      <Name>Janus.Data.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Windows.CalendarCombo.v3\Janus.Windows.CalendarCombo.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C948}</Project>
+      <Name>Janus.Windows.CalendarCombo.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Windows.Common.v3\Janus.Windows.Common.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C949}</Project>
+      <Name>Janus.Windows.Common.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Windows.GridEX.v3\Janus.Windows.GridEX.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C94C}</Project>
+      <Name>Janus.Windows.GridEX.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Windows.Ribbon.v3\Janus.Windows.Ribbon.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C94D}</Project>
+      <Name>Janus.Windows.Ribbon.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Windows.Schedule.v3\Janus.Windows.Schedule.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C94E}</Project>
+      <Name>Janus.Windows.Schedule.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Windows.UI.v3\Janus.Windows.UI.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C950}</Project>
+      <Name>Janus.Windows.UI.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Microsoft.VisualBasic\Microsoft.VisualBasic.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C96B}</Project>
+      <Name>Microsoft.VisualBasic</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\NLog\NLog.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C970}</Project>
+      <Name>NLog</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\RicherTextBox\RicherTextBox.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C979}</Project>
+      <Name>RicherTextBox</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SubSonic\SubSonic.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C97B}</Project>
+      <Name>SubSonic</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml\System.Xml.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A7}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VMS.API.Binding\VMS.API.Binding.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C98A}</Project>
+      <Name>VMS.API.Binding</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VMS.HIS.BA\VMS.HIS.BA.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C98B}</Project>
+      <Name>VMS.HIS.BA</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VMS.HIS.BHYT\VMS.HIS.BHYT.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C98C}</Project>
+      <Name>VMS.HIS.BHYT</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VMS.HLC.ASTM\VMS.HLC.ASTM.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C98F}</Project>
+      <Name>VMS.HLC.ASTM</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Bus\VNS.Bus.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C992}</Project>
+      <Name>VNS.Bus</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Dal.2\VNS.Dal.2.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C994}</Project>
+      <Name>VNS.Dal</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Libs\VNS.Libs.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C996}</Project>
+      <Name>VNS.Libs</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Libs\VNS.Libs.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C996}</Project>
+      <Name>VNS.Libs</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Libs\VNS.Libs.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C996}</Project>
+      <Name>VNS.Libs</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.UCs\VNS.UCs.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C998}</Project>
+      <Name>VNS.UCs</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\xvWpfUc\xvWpfUc.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A0}</Project>
+      <Name>xvWpfUc</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="HIS\UI\Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

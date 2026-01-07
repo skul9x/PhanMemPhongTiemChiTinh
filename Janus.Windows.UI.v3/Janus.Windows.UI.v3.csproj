@@ -1,0 +1,583 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C950}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Janus.Windows</RootNamespace>
+    <AssemblyName>Janus.Windows.UI.v3</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Design" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="a.cs" />
+    <Compile Include="EditControls\BackgroundStyle.cs" />
+    <Compile Include="EditControls\ButtonAppearance.cs" />
+    <Compile Include="EditControls\ButtonHitTest.cs" />
+    <Compile Include="EditControls\ButtonStyle.cs" />
+    <Compile Include="EditControls\ComboStyle.cs" />
+    <Compile Include="EditControls\Design\BaseEditControlDesigner.cs" />
+    <Compile Include="EditControls\Design\UIColorPickerDesigner.cs" />
+    <Compile Include="EditControls\EditStyle.cs" />
+    <Compile Include="EditControls\FrameStyle.cs" />
+    <Compile Include="EditControls\HoverMode.cs" />
+    <Compile Include="EditControls\ImageAlignment.cs" />
+    <Compile Include="EditControls\ImageHorizontalAlignment.cs" />
+    <Compile Include="EditControls\ImageVerticalAlignment.cs" />
+    <Compile Include="EditControls\JNSAA.cs" />
+    <Compile Include="EditControls\JNSAB.cs" />
+    <Compile Include="EditControls\JNSAD.cs" />
+    <Compile Include="EditControls\JNSAE.cs" />
+    <Compile Include="EditControls\JNSAJ.cs" />
+    <Compile Include="EditControls\JNSAK.cs" />
+    <Compile Include="EditControls\JNSAL.cs" />
+    <Compile Include="EditControls\JNSAQ.cs" />
+    <Compile Include="EditControls\JNSAW.cs" />
+    <Compile Include="EditControls\JNSBV.cs" />
+    <Compile Include="EditControls\JNSCN.cs" />
+    <Compile Include="EditControls\JNSCO.cs" />
+    <Compile Include="EditControls\JNSCU.cs" />
+    <Compile Include="EditControls\JNSCV.cs" />
+    <Compile Include="EditControls\JNSCW.cs" />
+    <Compile Include="EditControls\JNSCX.cs" />
+    <Compile Include="EditControls\JNSCY.cs" />
+    <Compile Include="EditControls\JNSDP.cs" />
+    <Compile Include="EditControls\JNSZ.cs" />
+    <Compile Include="EditControls\ScrollBars.cs" />
+    <Compile Include="EditControls\ScrollBarType.cs" />
+    <Compile Include="EditControls\TextAlignment.cs" />
+    <Compile Include="EditControls\UIButton.cs" />
+    <Compile Include="EditControls\UICheckBase.cs" />
+    <Compile Include="EditControls\UICheckBox.cs" />
+    <Compile Include="EditControls\UIColorButton.cs" />
+    <Compile Include="EditControls\UIColorEntry.cs" />
+    <Compile Include="EditControls\UIColorEntryCollection.cs" />
+    <Compile Include="EditControls\UIColorPicker.cs" />
+    <Compile Include="EditControls\UIComboBase.cs" />
+    <Compile Include="EditControls\UIComboBox.cs" />
+    <Compile Include="EditControls\UIComboBoxItem.cs" />
+    <Compile Include="EditControls\UIComboBoxItemCollection.cs" />
+    <Compile Include="EditControls\UIControlAppearance.cs" />
+    <Compile Include="EditControls\UIFontPicker.cs" />
+    <Compile Include="EditControls\UIGroupBox.cs" />
+    <Compile Include="EditControls\UIProgressBar.cs" />
+    <Compile Include="EditControls\UIRadioButton.cs" />
+    <Compile Include="EditControls\UITrackBar.cs" />
+    <Compile Include="JNSAC.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ResourceFile.cs" />
+    <Compile Include="UI\AlphaMode.cs" />
+    <Compile Include="UI\Appearance.cs" />
+    <Compile Include="UI\BackgroundGradientMode.cs" />
+    <Compile Include="UI\BackgroundImageDrawMode.cs" />
+    <Compile Include="UI\BorderStyle.cs" />
+    <Compile Include="UI\ColorName.cs" />
+    <Compile Include="UI\CommandBars\BarsDockStyle.cs" />
+    <Compile Include="UI\CommandBars\BuiltInTextList.cs" />
+    <Compile Include="UI\CommandBars\CancelCommandBarEventArgs.cs" />
+    <Compile Include="UI\CommandBars\CancelCommandBarEventHandler.cs" />
+    <Compile Include="UI\CommandBars\CancelDialogEventArgs.cs" />
+    <Compile Include="UI\CommandBars\CancelDialogEventHandler.cs" />
+    <Compile Include="UI\CommandBars\CommandAlignment.cs" />
+    <Compile Include="UI\CommandBars\CommandBarEventArgs.cs" />
+    <Compile Include="UI\CommandBars\CommandBarEventHandler.cs" />
+    <Compile Include="UI\CommandBars\CommandBarType.cs" />
+    <Compile Include="UI\CommandBars\CommandCloseReason.cs" />
+    <Compile Include="UI\CommandBars\CommandClosingEventArgs.cs" />
+    <Compile Include="UI\CommandBars\CommandClosingEventHandler.cs" />
+    <Compile Include="UI\CommandBars\CommandColors.cs" />
+    <Compile Include="UI\CommandBars\CommandEventArgs.cs" />
+    <Compile Include="UI\CommandBars\CommandEventHandler.cs" />
+    <Compile Include="UI\CommandBars\CommandMergeType.cs" />
+    <Compile Include="UI\CommandBars\CommandsBuiltInText.cs" />
+    <Compile Include="UI\CommandBars\CommandStyle.cs" />
+    <Compile Include="UI\CommandBars\CommandType.cs" />
+    <Compile Include="UI\CommandBars\ContentAlignment.cs" />
+    <Compile Include="UI\CommandBars\CustomizeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\CommandBars\CustomizeForm.Designer.cs">
+      <DependentUpon>CustomizeForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\CommandBars\CustomizeKeyboardForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\CommandBars\CustomizeKeyboardForm.Designer.cs">
+      <DependentUpon>CustomizeKeyboardForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\CommandBars\DialogEventArgs.cs" />
+    <Compile Include="UI\CommandBars\DialogEventHandler.cs" />
+    <Compile Include="UI\CommandBars\DialogType.cs" />
+    <Compile Include="UI\CommandBars\DockStyleCancelEventArgs.cs" />
+    <Compile Include="UI\CommandBars\DockStyleCancelEventHandler.cs" />
+    <Compile Include="UI\CommandBars\DockStyleEventArgs.cs" />
+    <Compile Include="UI\CommandBars\DockStyleEventHandler.cs" />
+    <Compile Include="UI\CommandBars\FrequencyMode.cs" />
+    <Compile Include="UI\CommandBars\JNSA.cs" />
+    <Compile Include="UI\CommandBars\JNSAO.cs" />
+    <Compile Include="UI\CommandBars\JNSAP.cs" />
+    <Compile Include="UI\CommandBars\JNSAV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\CommandBars\JNSAV.Designer.cs">
+      <DependentUpon>JNSAV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\CommandBars\JNSB.cs" />
+    <Compile Include="UI\CommandBars\JNSBU.cs" />
+    <Compile Include="UI\CommandBars\JNSCA.cs" />
+    <Compile Include="UI\CommandBars\JNSCB.cs" />
+    <Compile Include="UI\CommandBars\JNSCH.cs" />
+    <Compile Include="UI\CommandBars\JNSCI.cs" />
+    <Compile Include="UI\CommandBars\JNSCJ.cs" />
+    <Compile Include="UI\CommandBars\JNSCK.cs" />
+    <Compile Include="UI\CommandBars\JNSCT.cs" />
+    <Compile Include="UI\CommandBars\JNSDF.cs" />
+    <Compile Include="UI\CommandBars\JNSS.cs" />
+    <Compile Include="UI\CommandBars\JNST.cs" />
+    <Compile Include="UI\CommandBars\NameCommandBarForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\CommandBars\NameCommandBarForm.Designer.cs">
+      <DependentUpon>NameCommandBarForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\CommandBars\ResizeMode.cs" />
+    <Compile Include="UI\CommandBars\ShortcutBehavior.cs" />
+    <Compile Include="UI\CommandBars\TextAlign.cs" />
+    <Compile Include="UI\CommandBars\TextImageRelation.cs" />
+    <Compile Include="UI\CommandBars\UICommand.cs" />
+    <Compile Include="UI\CommandBars\UICommandBar.cs" />
+    <Compile Include="UI\CommandBars\UICommandBarCollection.cs" />
+    <Compile Include="UI\CommandBars\UICommandBarsLayout.cs" />
+    <Compile Include="UI\CommandBars\UICommandBarsLayoutCollection.cs" />
+    <Compile Include="UI\CommandBars\UICommandBarsLayoutConverter.cs" />
+    <Compile Include="UI\CommandBars\UICommandCategory.cs" />
+    <Compile Include="UI\CommandBars\UICommandCategoryCollection.cs" />
+    <Compile Include="UI\CommandBars\UICommandCollection.cs" />
+    <Compile Include="UI\CommandBars\UICommandManager.cs" />
+    <Compile Include="UI\CommandBars\UIContextMenu.cs" />
+    <Compile Include="UI\CommandBars\UIContextMenuCollection.cs" />
+    <Compile Include="UI\CommandBars\UIEditContextMenu.cs" />
+    <Compile Include="UI\CommandBars\UIPopupSettings.cs" />
+    <Compile Include="UI\CommandBars\UIRebar.cs" />
+    <Compile Include="UI\CommandBars\View.cs" />
+    <Compile Include="UI\Design\AddPanelWizard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Design\AddPanelWizard.Designer.cs">
+      <DependentUpon>AddPanelWizard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Design\AssociatedCommandConverter.cs" />
+    <Compile Include="UI\Design\AssociatedCommandEditor.cs" />
+    <Compile Include="UI\Design\CaptionContainerDesigner.cs" />
+    <Compile Include="UI\Design\CategoriesConverter.cs" />
+    <Compile Include="UI\Design\CategoriesEditor.cs" />
+    <Compile Include="UI\Design\ColorSchemeConverter.cs" />
+    <Compile Include="UI\Design\ColorSchemeEditor.cs" />
+    <Compile Include="UI\Design\CommandBarDesigner.cs" />
+    <Compile Include="UI\Design\CommandManagerDesigner.cs" />
+    <Compile Include="UI\Design\ContainerDesigner.cs" />
+    <Compile Include="UI\Design\ContextMenuConverter.cs" />
+    <Compile Include="UI\Design\ContextMenuEditor.cs" />
+    <Compile Include="UI\Design\ControlEditor.cs" />
+    <Compile Include="UI\Design\DataSourceFieldsConverter.cs" />
+    <Compile Include="UI\Design\DataSourceFieldsEditor.cs" />
+    <Compile Include="UI\Design\EditContextMenuSerializer.cs" />
+    <Compile Include="UI\Design\ImageEditor.cs" />
+    <Compile Include="UI\Design\ImageIndexConverter.cs" />
+    <Compile Include="UI\Design\ImageIndexEditor.cs" />
+    <Compile Include="UI\Design\ImageKeyConverter.cs" />
+    <Compile Include="UI\Design\ImageKeyEditor.cs" />
+    <Compile Include="UI\Design\InnerContainerDesigner.cs" />
+    <Compile Include="UI\Design\JanusTabDesigner.cs" />
+    <Compile Include="UI\Design\JanusTabPageDesigner.cs" />
+    <Compile Include="UI\Design\JNSAU.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Design\JNSAU.Designer.cs">
+      <DependentUpon>JNSAU.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Design\JNSBB.cs" />
+    <Compile Include="UI\Design\JNSBP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Design\JNSBP.Designer.cs">
+      <DependentUpon>JNSBP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Design\JNSBT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Design\JNSBT.Designer.cs">
+      <DependentUpon>JNSBT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Design\JNSCG.cs" />
+    <Compile Include="UI\Design\JNSCS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Design\JNSCS.Designer.cs">
+      <DependentUpon>JNSCS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Design\JNSDC.cs" />
+    <Compile Include="UI\Design\JNSDD.cs" />
+    <Compile Include="UI\Design\JNSDE.cs" />
+    <Compile Include="UI\Design\JNSDO.cs" />
+    <Compile Include="UI\Design\JNSO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Design\JNSO.Designer.cs">
+      <DependentUpon>JNSO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Design\JNSP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Design\JNSP.Designer.cs">
+      <DependentUpon>JNSP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Design\JNSQ.cs" />
+    <Compile Include="UI\Design\JNSR.cs" />
+    <Compile Include="UI\Design\JNSW.cs" />
+    <Compile Include="UI\Design\JNSX.cs" />
+    <Compile Include="UI\Design\LargeImageIndexEditor.cs" />
+    <Compile Include="UI\Design\LargeImageKeyEditor.cs" />
+    <Compile Include="UI\Design\ObjectTypeDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Design\ObjectTypeDialog.Designer.cs">
+      <DependentUpon>ObjectTypeDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Design\ObjectTypeEditor.cs" />
+    <Compile Include="UI\Design\PanelManagerSerializer.cs" />
+    <Compile Include="UI\Design\RebarDesigner.cs" />
+    <Compile Include="UI\Design\StatusControlEditor.cs" />
+    <Compile Include="UI\Design\TabPagesEditor.cs" />
+    <Compile Include="UI\Design\ToolbarOptions.cs" />
+    <Compile Include="UI\Design\UICommandBarsLayoutSerializer.cs" />
+    <Compile Include="UI\Design\UICommandCategoryConverter.cs" />
+    <Compile Include="UI\Design\UICommandConverter.cs" />
+    <Compile Include="UI\Design\UICommandSerializer.cs" />
+    <Compile Include="UI\Design\UIPanelBaseDesigner.cs" />
+    <Compile Include="UI\Design\UIPanelDesigner.cs" />
+    <Compile Include="UI\Design\UIPanelLayoutConverter.cs" />
+    <Compile Include="UI\Design\UIPanelLayoutSerializer.cs" />
+    <Compile Include="UI\Design\UIPanelManagerDesigner.cs" />
+    <Compile Include="UI\Design\UIStatusBarPanelConverter.cs" />
+    <Compile Include="UI\Design\UITabLayoutSerializer.cs" />
+    <Compile Include="UI\Dock\ActiveCaptionMode.cs" />
+    <Compile Include="UI\Dock\AutoHideStripDock.cs" />
+    <Compile Include="UI\Dock\BorderEdges.cs" />
+    <Compile Include="UI\Dock\BuiltInTextList.cs" />
+    <Compile Include="UI\Dock\ButtonState.cs" />
+    <Compile Include="UI\Dock\CaptionDoubleClickAction.cs" />
+    <Compile Include="UI\Dock\DefaultPanelSettings.cs" />
+    <Compile Include="UI\Dock\DockingStyleMode.cs" />
+    <Compile Include="UI\Dock\DropTargetType.cs" />
+    <Compile Include="UI\Dock\GroupSelectedPanelChangedEventArgs.cs" />
+    <Compile Include="UI\Dock\GroupSelectedPanelChangedEventHandler.cs" />
+    <Compile Include="UI\Dock\GroupSelectedPanelChangingEventArgs.cs" />
+    <Compile Include="UI\Dock\GroupSelectedPanelChangingEventHandler.cs" />
+    <Compile Include="UI\Dock\Internal\IPanelButtonOwner.cs" />
+    <Compile Include="UI\Dock\Internal\ItemOrientation.cs" />
+    <Compile Include="UI\Dock\Internal\JNSAM.cs" />
+    <Compile Include="UI\Dock\Internal\JNSAN.cs" />
+    <Compile Include="UI\Dock\Internal\JNSBA.cs" />
+    <Compile Include="UI\Dock\Internal\JNSBY.cs" />
+    <Compile Include="UI\Dock\Internal\JNSBZ.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Dock\Internal\JNSBZ.Designer.cs">
+      <DependentUpon>JNSBZ.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Dock\Internal\JNSCR.cs" />
+    <Compile Include="UI\Dock\Internal\JNSDJ.cs" />
+    <Compile Include="UI\Dock\Internal\JNSDK.cs" />
+    <Compile Include="UI\Dock\Internal\JNSDL.cs" />
+    <Compile Include="UI\Dock\Internal\JNSDM.cs" />
+    <Compile Include="UI\Dock\Internal\JNSDN.cs" />
+    <Compile Include="UI\Dock\Internal\JNSJ.cs" />
+    <Compile Include="UI\Dock\Internal\JNSM.cs" />
+    <Compile Include="UI\Dock\Internal\JNSN.cs" />
+    <Compile Include="UI\Dock\Internal\JNSU.cs" />
+    <Compile Include="UI\Dock\Internal\PanelDropInfo.cs" />
+    <Compile Include="UI\Dock\Internal\TabButtonType.cs" />
+    <Compile Include="UI\Dock\JNSAH.cs" />
+    <Compile Include="UI\Dock\JNSAI.cs" />
+    <Compile Include="UI\Dock\JNSAT.cs" />
+    <Compile Include="UI\Dock\JNSAY.cs" />
+    <Compile Include="UI\Dock\JNSAZ.cs" />
+    <Compile Include="UI\Dock\JNSBG.cs" />
+    <Compile Include="UI\Dock\JNSBO.cs" />
+    <Compile Include="UI\Dock\JNSBR.cs" />
+    <Compile Include="UI\Dock\JNSBS.cs" />
+    <Compile Include="UI\Dock\JNSCL.cs" />
+    <Compile Include="UI\Dock\JNSCM.cs" />
+    <Compile Include="UI\Dock\JNSCQ.cs" />
+    <Compile Include="UI\Dock\JNSDB.cs" />
+    <Compile Include="UI\Dock\JNSDG.cs" />
+    <Compile Include="UI\Dock\JNSDH.cs" />
+    <Compile Include="UI\Dock\JNSDI.cs" />
+    <Compile Include="UI\Dock\JNSI.cs" />
+    <Compile Include="UI\Dock\JNSK.cs" />
+    <Compile Include="UI\Dock\JNSL.cs" />
+    <Compile Include="UI\Dock\JNSV.cs" />
+    <Compile Include="UI\Dock\MdiGroupOrientation.cs" />
+    <Compile Include="UI\Dock\MdiTabClosedEventArgs.cs" />
+    <Compile Include="UI\Dock\MdiTabClosedEventHandler.cs" />
+    <Compile Include="UI\Dock\MdiTabClosingEventArgs.cs" />
+    <Compile Include="UI\Dock\MdiTabClosingEventHandler.cs" />
+    <Compile Include="UI\Dock\MdiTabEventArgs.cs" />
+    <Compile Include="UI\Dock\MdiTabEventHandler.cs" />
+    <Compile Include="UI\Dock\MdiTabGroupCreatedEventArgs.cs" />
+    <Compile Include="UI\Dock\MdiTabGroupCreatedEventHandler.cs" />
+    <Compile Include="UI\Dock\MdiTabGroupEventArgs.cs" />
+    <Compile Include="UI\Dock\MdiTabGroupEventHandler.cs" />
+    <Compile Include="UI\Dock\MdiTabHitTest.cs" />
+    <Compile Include="UI\Dock\MdiTabInitializeEventArgs.cs" />
+    <Compile Include="UI\Dock\MdiTabInitializeEventHandler.cs" />
+    <Compile Include="UI\Dock\MdiTabMouseEventArgs.cs" />
+    <Compile Include="UI\Dock\MdiTabMouseEventHandler.cs" />
+    <Compile Include="UI\Dock\PanelActionCancelEventArgs.cs" />
+    <Compile Include="UI\Dock\PanelActionCancelEventHandler.cs" />
+    <Compile Include="UI\Dock\PanelActionEventArgs.cs" />
+    <Compile Include="UI\Dock\PanelActionEventHandler.cs" />
+    <Compile Include="UI\Dock\PanelButtonType.cs" />
+    <Compile Include="UI\Dock\PanelCaptionDisplayMode.cs" />
+    <Compile Include="UI\Dock\PanelCaptionStyle.cs" />
+    <Compile Include="UI\Dock\PanelColors.cs" />
+    <Compile Include="UI\Dock\PanelDockState.cs" />
+    <Compile Include="UI\Dock\PanelDockStyle.cs" />
+    <Compile Include="UI\Dock\PanelDragDropEventArgs.cs" />
+    <Compile Include="UI\Dock\PanelDragDropEventHandler.cs" />
+    <Compile Include="UI\Dock\PanelDropAction.cs" />
+    <Compile Include="UI\Dock\PanelGroupStyle.cs" />
+    <Compile Include="UI\Dock\PanelImageAlignment.cs" />
+    <Compile Include="UI\Dock\PanelInnerAreaStyle.cs" />
+    <Compile Include="UI\Dock\PanelPadding.cs" />
+    <Compile Include="UI\Dock\PanelsBuiltInText.cs" />
+    <Compile Include="UI\Dock\PanelTextAlignment.cs" />
+    <Compile Include="UI\Dock\PanelVisualStyle.cs" />
+    <Compile Include="UI\Dock\PersistMode.cs" />
+    <Compile Include="UI\Dock\ResizeMode.cs" />
+    <Compile Include="UI\Dock\RestoreMdiChildFormEventArgs.cs" />
+    <Compile Include="UI\Dock\RestoreMdiChildFormEventHandler.cs" />
+    <Compile Include="UI\Dock\ScrollMode.cs" />
+    <Compile Include="UI\Dock\TabAlignment.cs" />
+    <Compile Include="UI\Dock\TabbedMdiSettings.cs" />
+    <Compile Include="UI\Dock\TabDisplayMode.cs" />
+    <Compile Include="UI\Dock\TabGroupStyle.cs" />
+    <Compile Include="UI\Dock\TabScrollButtons.cs" />
+    <Compile Include="UI\Dock\UIAutoHideStrip.cs" />
+    <Compile Include="UI\Dock\UIFloatingWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Dock\UIFloatingWindow.Designer.cs">
+      <DependentUpon>UIFloatingWindow.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Dock\UIMdiChildTab.cs" />
+    <Compile Include="UI\Dock\UIMdiTabGroup.cs" />
+    <Compile Include="UI\Dock\UIPager.cs" />
+    <Compile Include="UI\Dock\UIPanel.cs" />
+    <Compile Include="UI\Dock\UIPanelBase.cs" />
+    <Compile Include="UI\Dock\UIPanelCaptionContainer.cs" />
+    <Compile Include="UI\Dock\UIPanelCollection.cs" />
+    <Compile Include="UI\Dock\UIPanelGroup.cs" />
+    <Compile Include="UI\Dock\UIPanelInnerContainer.cs" />
+    <Compile Include="UI\Dock\UIPanelLayout.cs" />
+    <Compile Include="UI\Dock\UIPanelLayoutCollection.cs" />
+    <Compile Include="UI\Dock\UIPanelManager.cs" />
+    <Compile Include="UI\Dock\UISplitterMdi.cs" />
+    <Compile Include="UI\DropDownAnimation.cs" />
+    <Compile Include="UI\InheritableBoolean.cs" />
+    <Compile Include="UI\Internal\IFormatStyleOwner.cs" />
+    <Compile Include="UI\Internal\JNSAG.cs" />
+    <Compile Include="UI\Internal\JNSAR.cs" />
+    <Compile Include="UI\Internal\JNSAS.cs" />
+    <Compile Include="UI\Internal\JNSAX.cs" />
+    <Compile Include="UI\Internal\JNSBE.cs" />
+    <Compile Include="UI\Internal\JNSBF.cs" />
+    <Compile Include="UI\Internal\JNSBJ.cs" />
+    <Compile Include="UI\Internal\JNSBK.cs" />
+    <Compile Include="UI\Internal\JNSBL.cs" />
+    <Compile Include="UI\Internal\JNSBM.cs" />
+    <Compile Include="UI\Internal\JNSBN.cs" />
+    <Compile Include="UI\Internal\JNSBX.cs" />
+    <Compile Include="UI\Internal\JNSCC.cs" />
+    <Compile Include="UI\Internal\JNSCD.cs" />
+    <Compile Include="UI\Internal\JNSCE.cs" />
+    <Compile Include="UI\Internal\JNSCF.cs" />
+    <Compile Include="UI\Internal\JNSCZ.cs" />
+    <Compile Include="UI\Internal\JNSD.cs" />
+    <Compile Include="UI\Internal\JNSDA.cs" />
+    <Compile Include="UI\Internal\JNSE.cs" />
+    <Compile Include="UI\Internal\JNSF.cs" />
+    <Compile Include="UI\Internal\JNSG.cs" />
+    <Compile Include="UI\Internal\JNSH.cs" />
+    <Compile Include="UI\Internal\JNSY.cs" />
+    <Compile Include="UI\JNSBC.cs" />
+    <Compile Include="UI\JNSBD.cs" />
+    <Compile Include="UI\JNSBH.cs" />
+    <Compile Include="UI\JNSBI.cs" />
+    <Compile Include="UI\JNSBQ.cs" />
+    <Compile Include="UI\JNSBW.cs" />
+    <Compile Include="UI\Office2007ColorScheme.cs" />
+    <Compile Include="UI\ON.cs" />
+    <Compile Include="UI\PredefinedStyle.cs" />
+    <Compile Include="UI\StateStyle.cs" />
+    <Compile Include="UI\StatusBar\StatusBarEventArgs.cs" />
+    <Compile Include="UI\StatusBar\StatusBarEventHandler.cs" />
+    <Compile Include="UI\StatusBar\StatusBarPanelType.cs" />
+    <Compile Include="UI\StatusBar\ToggleKeyValue.cs" />
+    <Compile Include="UI\StatusBar\UIStatusBar.cs" />
+    <Compile Include="UI\StatusBar\UIStatusBarPanel.cs" />
+    <Compile Include="UI\StatusBar\UIStatusBarPanelCollection.cs" />
+    <Compile Include="UI\Tab\JNSAF.cs" />
+    <Compile Include="UI\Tab\JNSCP.cs" />
+    <Compile Include="UI\Tab\PageBorder.cs" />
+    <Compile Include="UI\Tab\TabBorderStyle.cs" />
+    <Compile Include="UI\Tab\TabCancelEventArgs.cs" />
+    <Compile Include="UI\Tab\TabCancelEventHandler.cs" />
+    <Compile Include="UI\Tab\TabDisplay.cs" />
+    <Compile Include="UI\Tab\TabEventArgs.cs" />
+    <Compile Include="UI\Tab\TabEventHandler.cs" />
+    <Compile Include="UI\Tab\TabStripAlignment.cs" />
+    <Compile Include="UI\Tab\TabVisualStyle.cs" />
+    <Compile Include="UI\Tab\TextOrientation.cs" />
+    <Compile Include="UI\Tab\UITab.cs" />
+    <Compile Include="UI\Tab\UITabLayout.cs" />
+    <Compile Include="UI\Tab\UITabLayoutCollection.cs" />
+    <Compile Include="UI\Tab\UITabLayoutConverter.cs" />
+    <Compile Include="UI\Tab\UITabPage.cs" />
+    <Compile Include="UI\Tab\UITabPageCollection.cs" />
+    <Compile Include="UI\TriState.cs" />
+    <Compile Include="UI\UIBarsLicenseProvider.cs" />
+    <Compile Include="UI\UIFormatStyle.cs" />
+    <Compile Include="UI\UIStateStyles.cs" />
+    <Compile Include="UI\VisualStyle.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="EditControls\UIButton.bmp" />
+    <EmbeddedResource Include="EditControls\UIButton.resources" />
+    <EmbeddedResource Include="EditControls\UICheckBase.resources" />
+    <EmbeddedResource Include="EditControls\UICheckBox.bmp" />
+    <EmbeddedResource Include="EditControls\UICheckBox.resources" />
+    <EmbeddedResource Include="EditControls\UIColorButton.bmp" />
+    <EmbeddedResource Include="EditControls\UIColorPicker.bmp" />
+    <EmbeddedResource Include="EditControls\UIColorPicker.resources" />
+    <EmbeddedResource Include="EditControls\UIComboBase.resources" />
+    <EmbeddedResource Include="EditControls\UIComboBox.bmp" />
+    <EmbeddedResource Include="EditControls\UIFontPicker.bmp" />
+    <EmbeddedResource Include="EditControls\UIFontPicker.resources" />
+    <EmbeddedResource Include="EditControls\UIGroupBox.bmp" />
+    <EmbeddedResource Include="EditControls\UIGroupBox.resources" />
+    <EmbeddedResource Include="EditControls\UIProgressBar.bmp" />
+    <EmbeddedResource Include="EditControls\UIProgressBar.resources" />
+    <EmbeddedResource Include="EditControls\UIRadioButton.bmp" />
+    <EmbeddedResource Include="EditControls\UIRadioButton.resources" />
+    <EmbeddedResource Include="EditControls\UITrackBar.bmp" />
+    <EmbeddedResource Include="EditControls\UITrackBar.resources" />
+    <EmbeddedResource Include="ResourceFile.resources" />
+    <EmbeddedResource Include="UI\CommandBars\CustomizeForm.resources" />
+    <EmbeddedResource Include="UI\CommandBars\CustomizeKeyboardForm.resources" />
+    <EmbeddedResource Include="UI\CommandBars\JNSAV.resources" />
+    <EmbeddedResource Include="UI\CommandBars\NameCommandBarForm.resources" />
+    <EmbeddedResource Include="UI\CommandBars\UICommandBar.resources" />
+    <EmbeddedResource Include="UI\CommandBars\UICommandManager.bmp" />
+    <EmbeddedResource Include="UI\CommandBars\UICommandManager.resources" />
+    <EmbeddedResource Include="UI\CommandBars\UIContextMenu.bmp" />
+    <EmbeddedResource Include="UI\CommandBars\UIContextMenu.resources" />
+    <EmbeddedResource Include="UI\CommandBars\UIRebar.resources" />
+    <EmbeddedResource Include="UI\Design\AddPanelWizard.resources" />
+    <EmbeddedResource Include="UI\Design\JNSAU.resources" />
+    <EmbeddedResource Include="UI\Design\JNSBB.resources" />
+    <EmbeddedResource Include="UI\Design\JNSBP.resources" />
+    <EmbeddedResource Include="UI\Design\JNSBT.resources" />
+    <EmbeddedResource Include="UI\Design\JNSCG.resources" />
+    <EmbeddedResource Include="UI\Design\JNSCS.resources" />
+    <EmbeddedResource Include="UI\Design\JNSDD.resources" />
+    <EmbeddedResource Include="UI\Design\JNSDE.resources" />
+    <EmbeddedResource Include="UI\Design\JNSDO.resources" />
+    <EmbeddedResource Include="UI\Design\JNSO.resources" />
+    <EmbeddedResource Include="UI\Design\JNSP.resources" />
+    <EmbeddedResource Include="UI\Design\JNSR.resources" />
+    <EmbeddedResource Include="UI\Design\JNSX.resources" />
+    <EmbeddedResource Include="UI\Design\ObjectTypeDialog.resources" />
+    <EmbeddedResource Include="UI\Dock\Internal\JNSBZ.resources" />
+    <EmbeddedResource Include="UI\Dock\JNSCL.resources" />
+    <EmbeddedResource Include="UI\Dock\JNSCM.resources" />
+    <EmbeddedResource Include="UI\Dock\UIAutoHideStrip.resources" />
+    <EmbeddedResource Include="UI\Dock\UIFloatingWindow.resources" />
+    <EmbeddedResource Include="UI\Dock\UIMdiTabGroup.resources" />
+    <EmbeddedResource Include="UI\Dock\UIPager.bmp" />
+    <EmbeddedResource Include="UI\Dock\UIPager.resources" />
+    <EmbeddedResource Include="UI\Dock\UIPanelInnerContainer.resources" />
+    <EmbeddedResource Include="UI\Dock\UIPanelManager.bmp" />
+    <EmbeddedResource Include="UI\Dock\UIPanelManager.resources" />
+    <EmbeddedResource Include="UI\Dock\UISplitterMdi.resources" />
+    <EmbeddedResource Include="UI\Internal\JNSCC.resources" />
+    <EmbeddedResource Include="UI\Internal\JNSCZ.resources" />
+    <EmbeddedResource Include="UI\JNSBC.resources" />
+    <EmbeddedResource Include="UI\StatusBar\UIStatusBar.bmp" />
+    <EmbeddedResource Include="UI\StatusBar\UIStatusBar.resources" />
+    <EmbeddedResource Include="UI\Tab\UITab.bmp" />
+    <EmbeddedResource Include="UI\Tab\UITab.resources" />
+    <EmbeddedResource Include="UI\Tab\UITabPage.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Janus.Windows.Common.v3\Janus.Windows.Common.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C949}</Project>
+      <Name>Janus.Windows.Common.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml\System.Xml.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A7}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

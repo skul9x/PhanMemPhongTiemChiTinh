@@ -1,0 +1,339 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C997}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>VNS.Libs</RootNamespace>
+    <AssemblyName>VNS.Libs</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.ServiceProcess" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Microsoft\Office\Interop\Excel\AppEvents.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\AppEvents_Event.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\Application.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\Border.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\Borders.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\DocEvents.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\DocEvents_Event.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\Font.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\Interior.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\PageSetup.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\Range.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\Sheets.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\Workbook.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\WorkbookEvents.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\WorkbookEvents_Event.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\Workbooks.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\Worksheet.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\XlBordersIndex.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\XlLineStyle.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\XlPageOrientation.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\XlPaperSize.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\XlSaveAsAccessMode.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\_Application.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\_Workbook.cs" />
+    <Compile Include="Microsoft\Office\Interop\Excel\_Worksheet.cs" />
+    <Compile Include="newLib\Class1.cs" />
+    <Compile Include="newLib\Properties\Resources.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="VNS\Libs\action.cs" />
+    <Compile Include="VNS\Libs\actionExamPres.cs" />
+    <Compile Include="VNS\Libs\actionHeathCare.cs" />
+    <Compile Include="VNS\Libs\actionPhieuChamSoc.cs" />
+    <Compile Include="VNS\Libs\ActionResult.cs" />
+    <Compile Include="VNS\Libs\AppLogger\LogAction.cs" />
+    <Compile Include="VNS\Libs\AppType\AppEnum.cs" />
+    <Compile Include="VNS\Libs\AppUI\UIAction.cs" />
+    <Compile Include="VNS\Libs\BaseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VNS\Libs\BaseForm.Designer.cs">
+      <DependentUpon>BaseForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VNS\Libs\CallAction.cs" />
+    <Compile Include="VNS\Libs\CallActionAssign.cs" />
+    <Compile Include="VNS\Libs\CallActionExamInfo.cs" />
+    <Compile Include="VNS\Libs\CallActionInDonThuoc.cs" />
+    <Compile Include="VNS\Libs\CallActionKieuKeDon.cs" />
+    <Compile Include="VNS\Libs\CallActionMauDichVu_Thuoc.cs" />
+    <Compile Include="VNS\Libs\CallActionPayment.cs" />
+    <Compile Include="VNS\Libs\CallActionTemp.cs" />
+    <Compile Include="VNS\Libs\CallActionThanhToan.cs" />
+    <Compile Include="VNS\Libs\CallBenhAn.cs" />
+    <Compile Include="VNS\Libs\CallInPhieuXN.cs" />
+    <Compile Include="VNS\Libs\CallNhapVien.cs" />
+    <Compile Include="VNS\Libs\CallNOITRU.cs" />
+    <Compile Include="VNS\Libs\CallObject_BN.cs" />
+    <Compile Include="VNS\Libs\CallPaymentType.cs" />
+    <Compile Include="VNS\Libs\cls_SignInfor.cs" />
+    <Compile Include="VNS\Libs\CodeGeneratorStatus.cs" />
+    <Compile Include="VNS\Libs\ConditionPhongGiuong.cs" />
+    <Compile Include="VNS\Libs\ConditionPhongKhoa.cs" />
+    <Compile Include="VNS\Libs\CustomSqlProvider.cs" />
+    <Compile Include="VNS\Libs\DataBinding.cs" />
+    <Compile Include="VNS\Libs\Dotuoi.cs" />
+    <Compile Include="VNS\Libs\DRUG_STATUS.cs" />
+    <Compile Include="VNS\Libs\enObjectType.cs" />
+    <Compile Include="VNS\Libs\ExcelUtlity.cs" />
+    <Compile Include="VNS\Libs\ExportExcel.cs" />
+    <Compile Include="VNS\Libs\FilterAssignStatff.cs" />
+    <Compile Include="VNS\Libs\FormExtensions.cs" />
+    <Compile Include="VNS\Libs\frmPrintPreview.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VNS\Libs\frmPrintPreview.Designer.cs">
+      <DependentUpon>frmPrintPreview.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VNS\Libs\frm_SignInfor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VNS\Libs\frm_SignInfor.Designer.cs">
+      <DependentUpon>frm_SignInfor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VNS\Libs\frm_SysUsers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VNS\Libs\frm_SysUsers.Designer.cs">
+      <DependentUpon>frm_SysUsers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VNS\Libs\FTPclient.cs" />
+    <Compile Include="VNS\Libs\FTPdirectory.cs" />
+    <Compile Include="VNS\Libs\FTPfileInfo.cs" />
+    <Compile Include="VNS\Libs\globalVariables.cs" />
+    <Compile Include="VNS\Libs\globalVariablesPrivate.cs" />
+    <Compile Include="VNS\Libs\HamDungChung.cs" />
+    <Compile Include="VNS\Libs\IDataBoundable.cs" />
+    <Compile Include="VNS\Libs\KieuLoaiThanhToan.cs" />
+    <Compile Include="VNS\Libs\KieuThanhToan.cs" />
+    <Compile Include="VNS\Libs\KyQuiHoanQui.cs" />
+    <Compile Include="VNS\Libs\LoaiBenhAn.cs" />
+    <Compile Include="VNS\Libs\LoaiBenhNhan.cs" />
+    <Compile Include="VNS\Libs\LoaiChanDoan.cs" />
+    <Compile Include="VNS\Libs\LoaiPhieu.cs" />
+    <Compile Include="VNS\Libs\LoaiThuocVT.cs" />
+    <Compile Include="VNS\Libs\ModifyRegistry.cs" />
+    <Compile Include="VNS\Libs\MoneyByLetter.cs" />
+    <Compile Include="VNS\Libs\NetResource.cs" />
+    <Compile Include="VNS\Libs\NetworkConnection.cs" />
+    <Compile Include="VNS\Libs\objHisLink.cs" />
+    <Compile Include="VNS\Libs\ParamsPaymentType.cs" />
+    <Compile Include="VNS\Libs\ProcessStatus.cs" />
+    <Compile Include="VNS\Libs\RegistryManager\RegManager.cs" />
+    <Compile Include="VNS\Libs\ReportTitle.cs" />
+    <Compile Include="VNS\Libs\ResourceDisplaytype.cs" />
+    <Compile Include="VNS\Libs\ResourceScope.cs" />
+    <Compile Include="VNS\Libs\ResourceType.cs" />
+    <Compile Include="VNS\Libs\TonghopStatus.cs" />
+    <Compile Include="VNS\Libs\TraceController.cs" />
+    <Compile Include="VNS\Libs\TraceInfor.cs" />
+    <Compile Include="VNS\Libs\TrangThaiCLS.cs" />
+    <Compile Include="VNS\Libs\TrangthaiNoitru.cs" />
+    <Compile Include="VNS\Libs\UnicodeConverter.cs" />
+    <Compile Include="VNS\Libs\Utility.cs" />
+    <Compile Include="VNS\Properties\AppProperties.cs" />
+    <Compile Include="VNS\Properties\BenhAnProperties.cs" />
+    <Compile Include="VNS\Properties\ChuyenkhoProperties.cs" />
+    <Compile Include="VNS\Properties\ConfigProperties.cs" />
+    <Compile Include="VNS\Properties\DisplayType.cs" />
+    <Compile Include="VNS\Properties\Doituongdung.cs" />
+    <Compile Include="VNS\Properties\DuocNoitruProperties.cs" />
+    <Compile Include="VNS\Properties\DynamicInputProperties.cs" />
+    <Compile Include="VNS\Properties\FileLocationEditor.cs" />
+    <Compile Include="VNS\Properties\frm_Properties.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VNS\Properties\frm_Properties.Designer.cs">
+      <DependentUpon>frm_Properties.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VNS\Properties\FTPProperties.cs" />
+    <Compile Include="VNS\Properties\HISBaoBenhAnProperties1.cs" />
+    <Compile Include="VNS\Properties\HISBaoCaoBHYTProperties1.cs" />
+    <Compile Include="VNS\Properties\HISBaoCaoProperties1.cs" />
+    <Compile Include="VNS\Properties\HISCauHinhPhanBuongGiuongProperties1.cs" />
+    <Compile Include="VNS\Properties\HISCLSProperties.cs" />
+    <Compile Include="VNS\Properties\HisDuocProperties.cs" />
+    <Compile Include="VNS\Properties\HISPrintProperties1.cs" />
+    <Compile Include="VNS\Properties\HISQMSProperties.cs" />
+    <Compile Include="VNS\Properties\HISThanhToanNoiTruProperties1.cs" />
+    <Compile Include="VNS\Properties\KCBProperties.cs" />
+    <Compile Include="VNS\Properties\KetNoiTienIchProperties1.cs" />
+    <Compile Include="VNS\Properties\Kieuhienthi.cs" />
+    <Compile Include="VNS\Properties\KieuIn.cs" />
+    <Compile Include="VNS\Properties\KieuView.cs" />
+    <Compile Include="VNS\Properties\KSKProperties.cs" />
+    <Compile Include="VNS\Properties\LoaiphieuIn.cs" />
+    <Compile Include="VNS\Properties\MayInProperties.cs" />
+    <Compile Include="VNS\Properties\NhapkhoProperties.cs" />
+    <Compile Include="VNS\Properties\NoitruProperties.cs" />
+    <Compile Include="VNS\Properties\Papersize.cs" />
+    <Compile Include="VNS\Properties\PropertyLib.cs" />
+    <Compile Include="VNS\Properties\QheGiaCLSProperties.cs" />
+    <Compile Include="VNS\Properties\QheGiaThuocProperties.cs" />
+    <Compile Include="VNS\Properties\QMSPrintProperties.cs" />
+    <Compile Include="VNS\Properties\QuaythuocProperties.cs" />
+    <Compile Include="VNS\Properties\ThamKhamProperties.cs" />
+    <Compile Include="VNS\Properties\ThanhtoanProperties.cs" />
+    <Compile Include="VNS\Properties\ThuocProperties.cs" />
+    <Compile Include="VNS\Properties\TrathuocthuaProperties.cs" />
+    <Compile Include="VNS\Properties\XMLProperties.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="newLib\Properties\Resources.resources" />
+    <EmbeddedResource Include="VNS\Libs\dll.licenses" />
+    <EmbeddedResource Include="VNS\Libs\frmPrintPreview.resources" />
+    <EmbeddedResource Include="VNS\Libs\frm_SignInfor.resources" />
+    <EmbeddedResource Include="VNS\Libs\frm_SysUsers.resources" />
+    <EmbeddedResource Include="VNS\Libs\ReportTitle.resources" />
+    <EmbeddedResource Include="VNS\Properties\frm_Properties.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BarcodeLibs\BarcodeLibs.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C922}</Project>
+      <Name>BarcodeLibs</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\C1.C1Excel.2\C1.C1Excel.2.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C923}</Project>
+      <Name>C1.C1Excel.2</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CrystalDecisions.CrystalReports.Engine\CrystalDecisions.CrystalReports.Engine.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C932}</Project>
+      <Name>CrystalDecisions.CrystalReports.Engine</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CrystalDecisions.Shared\CrystalDecisions.Shared.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C934}</Project>
+      <Name>CrystalDecisions.Shared</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CrystalDecisions.Windows.Forms\CrystalDecisions.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C937}</Project>
+      <Name>CrystalDecisions.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Data.v3\Janus.Data.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C946}</Project>
+      <Name>Janus.Data.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Windows.CalendarCombo.v3\Janus.Windows.CalendarCombo.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C948}</Project>
+      <Name>Janus.Windows.CalendarCombo.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Windows.GridEX.v3\Janus.Windows.GridEX.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C94C}</Project>
+      <Name>Janus.Windows.GridEX.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Windows.UI.v3\Janus.Windows.UI.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C950}</Project>
+      <Name>Janus.Windows.UI.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Leadtools.Barcode\Leadtools.Barcode.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C951}</Project>
+      <Name>Leadtools.Barcode</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Mabry.Barcode\Mabry.Barcode.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C95F}</Project>
+      <Name>Mabry.Barcode</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Microsoft.VisualBasic\Microsoft.VisualBasic.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C96B}</Project>
+      <Name>Microsoft.VisualBasic</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\NLog\NLog.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C970}</Project>
+      <Name>NLog</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\NPOI\NPOI.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C971}</Project>
+      <Name>NPOI</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\RicherTextBox\RicherTextBox.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C979}</Project>
+      <Name>RicherTextBox</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SubSonic\SubSonic.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C97B}</Project>
+      <Name>SubSonic</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml\System.Xml.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A7}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Dal.2\VNS.Dal.2.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C994}</Project>
+      <Name>VNS.Dal</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

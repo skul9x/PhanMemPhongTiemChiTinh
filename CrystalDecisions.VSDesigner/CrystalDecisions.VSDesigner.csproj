@@ -1,0 +1,245 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C935}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CrystalDecisions</RootNamespace>
+    <AssemblyName>CrystalDecisions.VSDesigner</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>4096</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CRVsPackageLib" />
+    <Reference Include="CrystalDecisions.CrystalReports.Design" />
+    <Reference Include="CrystalDecisions.Enterprise.Framework" />
+    <Reference Include="CrystalDecisions.Enterprise.InfoStore" />
+    <Reference Include="CrystalDecisions.ReportAppServer.ClientDoc" />
+    <Reference Include="CrystalDecisions.ReportAppServer.CommLayer" />
+    <Reference Include="CrystalDecisions.ReportAppServer.CommonObjectModel" />
+    <Reference Include="CrystalDecisions.ReportAppServer.Controllers" />
+    <Reference Include="CrystalDecisions.ReportAppServer.DataDefModel" />
+    <Reference Include="CrystalDecisions.ReportAppServer.ReportDefModel" />
+    <Reference Include="CrystalDecisions.ReportAppServer.XmlSerialize" />
+    <Reference Include="EnvDTE" />
+    <Reference Include="EnvDTE80" />
+    <Reference Include="Microsoft.VisualStudio.Designer.Interfaces" />
+    <Reference Include="Microsoft.VisualStudio.OLE.Interop" />
+    <Reference Include="Microsoft.VisualStudio.Shell" />
+    <Reference Include="Microsoft.VisualStudio.Shell.Interop" />
+    <Reference Include="Microsoft.VisualStudio.Shell.Interop.8.0" />
+    <Reference Include="Microsoft.VisualStudio.TemplateWizardInterface" />
+    <Reference Include="Microsoft.VSDesigner" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="VSLangProj" />
+    <Reference Include="VsWebSite.Interop" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="VSDesigner\CodeGen\BaseCodeGenerator.cs" />
+    <Compile Include="VSDesigner\CodeGen\BaseCodeGeneratorWithSite.cs" />
+    <Compile Include="VSDesigner\CodeGen\CachedReportClassWriter.cs" />
+    <Compile Include="VSDesigner\CodeGen\ReportClassWriter.cs" />
+    <Compile Include="VSDesigner\CodeGen\ReportClassWriterLanguage.cs" />
+    <Compile Include="VSDesigner\CodeGen\ReportCodeGenerator.cs" />
+    <Compile Include="VSDesigner\CodeGen\ServiceProvider.cs" />
+    <Compile Include="VSDesigner\CRPackage.cs" />
+    <Compile Include="VSDesigner\DesignerUtils.cs" />
+    <Compile Include="VSDesigner\DesignTimeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VSDesigner\DesignTimeForm.Designer.cs">
+      <DependentUpon>DesignTimeForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VSDesigner\EnumProjLang.cs" />
+    <Compile Include="VSDesigner\EromReportToolboxItem.cs" />
+    <Compile Include="VSDesigner\GenerateReportCodeHandler.cs" />
+    <Compile Include="VSDesigner\ReportComboBox.cs" />
+    <Compile Include="VSDesigner\ReportSourceDesignerBase.cs" />
+    <Compile Include="VSDesigner\ReportToolboxItem.cs" />
+    <Compile Include="VSDesigner\ReportToolboxItemDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VSDesigner\ReportToolboxItemDialog.Designer.cs">
+      <DependentUpon>ReportToolboxItemDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VSDesigner\ServerExplorer\CrystalEnterpriseNode.cs" />
+    <Compile Include="VSDesigner\ServerExplorer\CrystalServicesNode.cs" />
+    <Compile Include="VSDesigner\ServerExplorer\EnterpriseContainerNode.cs" />
+    <Compile Include="VSDesigner\ServerExplorer\EnterpriseNoConnectivityDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VSDesigner\ServerExplorer\EnterpriseNoConnectivityDialog.Designer.cs">
+      <DependentUpon>EnterpriseNoConnectivityDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VSDesigner\ServerExplorer\IEnterpriseNode.cs" />
+    <Compile Include="VSDesigner\ServerExplorer\IReportAppServerNodeBase.cs" />
+    <Compile Include="VSDesigner\ServerExplorer\ReportAppServerNodeBase.cs" />
+    <Compile Include="VSDesigner\TrackProjDocEvents\RptFileManager.cs" />
+    <Compile Include="VSDesigner\Util\FileNameValidator.cs" />
+    <Compile Include="VSDesigner\VSShellSys.cs" />
+    <Compile Include="VSDesigner\VSShellSysCategoryAttribute.cs" />
+    <Compile Include="VSDesigner\VSShellSysDescriptionAttribute.cs" />
+    <Compile Include="VSDesigner\VSShellSysDisplayNameAttribute.cs" />
+    <Compile Include="VSDesigner\Windows\Forms\BrowseReportSourceDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VSDesigner\Windows\Forms\BrowseReportSourceDialog.Designer.cs">
+      <DependentUpon>BrowseReportSourceDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VSDesigner\Windows\Forms\NewReportNameDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VSDesigner\Windows\Forms\NewReportNameDialog.Designer.cs">
+      <DependentUpon>NewReportNameDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VSDesigner\Windows\Forms\ReportViewerActionList.cs" />
+    <Compile Include="VSDesigner\Windows\Forms\ReportViewerDesigner.cs" />
+    <Compile Include="VSDesigner\Wizard\ReportProjectItemWizard.cs" />
+    <Compile Include="Web\Design\Microsoft\ConfigureReportSourceDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Web\Design\Microsoft\ConfigureReportSourceDialog.Designer.cs">
+      <DependentUpon>ConfigureReportSourceDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Web\Design\Microsoft\CreateReportSourceDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Web\Design\Microsoft\CreateReportSourceDialog.Designer.cs">
+      <DependentUpon>CreateReportSourceDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Web\Design\Microsoft\DataSourceCollectionEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Web\Design\Microsoft\DataSourceCollectionEditForm.Designer.cs">
+      <DependentUpon>DataSourceCollectionEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Web\Design\Microsoft\DataSourcesEditor.cs" />
+    <Compile Include="Web\Design\Microsoft\ParameterCollectionEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Web\Design\Microsoft\ParameterCollectionEditForm.Designer.cs">
+      <DependentUpon>ParameterCollectionEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Web\Design\Microsoft\ParametersEditor.cs" />
+    <Compile Include="Web\Design\Microsoft\ReportSourceActionList.cs" />
+    <Compile Include="Web\Design\Microsoft\ReportSourceBoundActionList.cs" />
+    <Compile Include="Web\Design\Microsoft\ReportSourceDesigner.cs" />
+    <Compile Include="Web\Design\Microsoft\ReportSourceIDConverter.cs" />
+    <Compile Include="Web\Design\Microsoft\ReportSourceIDEditor.cs" />
+    <Compile Include="Web\Design\Microsoft\ReportSourceIDListBox.cs" />
+    <Compile Include="Web\Design\Microsoft\ReportViewerActionList.cs" />
+    <Compile Include="Web\Design\Microsoft\VSReportPartsViewerDesignerHelper.cs" />
+    <Compile Include="Web\Design\Microsoft\VSReportSourceBoundDesignerHelper.cs" />
+    <Compile Include="Web\Design\Microsoft\VSReportViewerDesignerHelper.cs" />
+    <Compile Include="Web\Design\ReportSourceConverter.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="crvsshell.res" />
+    <EmbeddedResource Include="VSDesigner\report.ico" />
+    <EmbeddedResource Include="VSDesigner\ServerExplorer\container.ico" />
+    <EmbeddedResource Include="VSDesigner\ServerExplorer\crpe.ico" />
+    <EmbeddedResource Include="VSDesigner\ServerExplorer\crystalenterprise.ico" />
+    <EmbeddedResource Include="VSDesigner\ServerExplorer\ExcelPlugin.ico" />
+    <EmbeddedResource Include="VSDesigner\ServerExplorer\favoritesfolder.ico" />
+    <EmbeddedResource Include="VSDesigner\ServerExplorer\filefolder.ico" />
+    <EmbeddedResource Include="VSDesigner\ServerExplorer\MSWord.ico" />
+    <EmbeddedResource Include="VSDesigner\ServerExplorer\object.ico" />
+    <EmbeddedResource Include="VSDesigner\ServerExplorer\ObjectPackage.ico" />
+    <EmbeddedResource Include="VSDesigner\ServerExplorer\PdfPlugin.ico" />
+    <EmbeddedResource Include="VSDesigner\ServerExplorer\PowerpointPlugin.ico" />
+    <EmbeddedResource Include="VSDesigner\ServerExplorer\Program.ico" />
+    <EmbeddedResource Include="VSDesigner\ServerExplorer\report.ico" />
+    <EmbeddedResource Include="VSDesigner\ServerExplorer\reportdataview.ico" />
+    <EmbeddedResource Include="VSDesigner\ServerExplorer\rtfPlugin.ico" />
+    <EmbeddedResource Include="VSDesigner\ServerExplorer\ServerExplReport.ico" />
+    <EmbeddedResource Include="VSDesigner\ServerExplorer\ServerExplRptInst.ico" />
+    <EmbeddedResource Include="VSDesigner\ServerExplorer\serverfiles.ico" />
+    <EmbeddedResource Include="VSDesigner\ServerExplorer\txtPlugin.ico" />
+    <EmbeddedResource Include="VSDesigner\VSShellSys.resources" />
+    <EmbeddedResource Include="VSDesigner\Windows\Forms\close.bmp" />
+    <EmbeddedResource Include="VSDesigner\Windows\Forms\folder.bmp" />
+    <EmbeddedResource Include="VSDesigner\Windows\Forms\report.bmp" />
+    <EmbeddedResource Include="VSDesigner\Windows\Forms\WinFormControls.xml" />
+    <EmbeddedResource Include="Web\Design\Microsoft\report.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CrystalDecisions.CrystalReports.Engine\CrystalDecisions.CrystalReports.Engine.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C932}</Project>
+      <Name>CrystalDecisions.CrystalReports.Engine</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CrystalDecisions.ReportSource\CrystalDecisions.ReportSource.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C933}</Project>
+      <Name>CrystalDecisions.ReportSource</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CrystalDecisions.Shared\CrystalDecisions.Shared.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C934}</Project>
+      <Name>CrystalDecisions.Shared</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CrystalDecisions.Web\CrystalDecisions.Web.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C936}</Project>
+      <Name>CrystalDecisions.Web</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CrystalDecisions.Windows.Forms\CrystalDecisions.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C937}</Project>
+      <Name>CrystalDecisions.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Web\System.Web.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A4}</Project>
+      <Name>System.Web</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml\System.Xml.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A7}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,197 @@
+﻿using System;
+
+namespace Crownwood.Magic.Win32
+{
+	// Token: 0x02000095 RID: 149
+	public enum VirtualKeys
+	{
+		// Token: 0x0400040A RID: 1034
+		VK_LBUTTON = 1,
+		// Token: 0x0400040B RID: 1035
+		VK_CANCEL = 3,
+		// Token: 0x0400040C RID: 1036
+		VK_BACK = 8,
+		// Token: 0x0400040D RID: 1037
+		VK_TAB,
+		// Token: 0x0400040E RID: 1038
+		VK_CLEAR = 12,
+		// Token: 0x0400040F RID: 1039
+		VK_RETURN,
+		// Token: 0x04000410 RID: 1040
+		VK_SHIFT = 16,
+		// Token: 0x04000411 RID: 1041
+		VK_CONTROL,
+		// Token: 0x04000412 RID: 1042
+		VK_MENU,
+		// Token: 0x04000413 RID: 1043
+		VK_CAPITAL = 20,
+		// Token: 0x04000414 RID: 1044
+		VK_ESCAPE = 27,
+		// Token: 0x04000415 RID: 1045
+		VK_SPACE = 32,
+		// Token: 0x04000416 RID: 1046
+		VK_PRIOR,
+		// Token: 0x04000417 RID: 1047
+		VK_NEXT,
+		// Token: 0x04000418 RID: 1048
+		VK_END,
+		// Token: 0x04000419 RID: 1049
+		VK_HOME,
+		// Token: 0x0400041A RID: 1050
+		VK_LEFT,
+		// Token: 0x0400041B RID: 1051
+		VK_UP,
+		// Token: 0x0400041C RID: 1052
+		VK_RIGHT,
+		// Token: 0x0400041D RID: 1053
+		VK_DOWN,
+		// Token: 0x0400041E RID: 1054
+		VK_SELECT,
+		// Token: 0x0400041F RID: 1055
+		VK_EXECUTE = 43,
+		// Token: 0x04000420 RID: 1056
+		VK_SNAPSHOT,
+		// Token: 0x04000421 RID: 1057
+		VK_HELP = 47,
+		// Token: 0x04000422 RID: 1058
+		VK_0,
+		// Token: 0x04000423 RID: 1059
+		VK_1,
+		// Token: 0x04000424 RID: 1060
+		VK_2,
+		// Token: 0x04000425 RID: 1061
+		VK_3,
+		// Token: 0x04000426 RID: 1062
+		VK_4,
+		// Token: 0x04000427 RID: 1063
+		VK_5,
+		// Token: 0x04000428 RID: 1064
+		VK_6,
+		// Token: 0x04000429 RID: 1065
+		VK_7,
+		// Token: 0x0400042A RID: 1066
+		VK_8,
+		// Token: 0x0400042B RID: 1067
+		VK_9,
+		// Token: 0x0400042C RID: 1068
+		VK_A = 65,
+		// Token: 0x0400042D RID: 1069
+		VK_B,
+		// Token: 0x0400042E RID: 1070
+		VK_C,
+		// Token: 0x0400042F RID: 1071
+		VK_D,
+		// Token: 0x04000430 RID: 1072
+		VK_E,
+		// Token: 0x04000431 RID: 1073
+		VK_F,
+		// Token: 0x04000432 RID: 1074
+		VK_G,
+		// Token: 0x04000433 RID: 1075
+		VK_H,
+		// Token: 0x04000434 RID: 1076
+		VK_I,
+		// Token: 0x04000435 RID: 1077
+		VK_J,
+		// Token: 0x04000436 RID: 1078
+		VK_K,
+		// Token: 0x04000437 RID: 1079
+		VK_L,
+		// Token: 0x04000438 RID: 1080
+		VK_M,
+		// Token: 0x04000439 RID: 1081
+		VK_N,
+		// Token: 0x0400043A RID: 1082
+		VK_O,
+		// Token: 0x0400043B RID: 1083
+		VK_P,
+		// Token: 0x0400043C RID: 1084
+		VK_Q,
+		// Token: 0x0400043D RID: 1085
+		VK_R,
+		// Token: 0x0400043E RID: 1086
+		VK_S,
+		// Token: 0x0400043F RID: 1087
+		VK_T,
+		// Token: 0x04000440 RID: 1088
+		VK_U,
+		// Token: 0x04000441 RID: 1089
+		VK_V,
+		// Token: 0x04000442 RID: 1090
+		VK_W,
+		// Token: 0x04000443 RID: 1091
+		VK_X,
+		// Token: 0x04000444 RID: 1092
+		VK_Y,
+		// Token: 0x04000445 RID: 1093
+		VK_Z,
+		// Token: 0x04000446 RID: 1094
+		VK_NUMPAD0 = 96,
+		// Token: 0x04000447 RID: 1095
+		VK_NUMPAD1,
+		// Token: 0x04000448 RID: 1096
+		VK_NUMPAD2,
+		// Token: 0x04000449 RID: 1097
+		VK_NUMPAD3,
+		// Token: 0x0400044A RID: 1098
+		VK_NUMPAD4,
+		// Token: 0x0400044B RID: 1099
+		VK_NUMPAD5,
+		// Token: 0x0400044C RID: 1100
+		VK_NUMPAD6,
+		// Token: 0x0400044D RID: 1101
+		VK_NUMPAD7,
+		// Token: 0x0400044E RID: 1102
+		VK_NUMPAD8,
+		// Token: 0x0400044F RID: 1103
+		VK_NUMPAD9,
+		// Token: 0x04000450 RID: 1104
+		VK_MULTIPLY,
+		// Token: 0x04000451 RID: 1105
+		VK_ADD,
+		// Token: 0x04000452 RID: 1106
+		VK_SEPARATOR,
+		// Token: 0x04000453 RID: 1107
+		VK_SUBTRACT,
+		// Token: 0x04000454 RID: 1108
+		VK_DECIMAL,
+		// Token: 0x04000455 RID: 1109
+		VK_DIVIDE,
+		// Token: 0x04000456 RID: 1110
+		VK_ATTN = 246,
+		// Token: 0x04000457 RID: 1111
+		VK_CRSEL,
+		// Token: 0x04000458 RID: 1112
+		VK_EXSEL,
+		// Token: 0x04000459 RID: 1113
+		VK_EREOF,
+		// Token: 0x0400045A RID: 1114
+		VK_PLAY,
+		// Token: 0x0400045B RID: 1115
+		VK_ZOOM,
+		// Token: 0x0400045C RID: 1116
+		VK_NONAME,
+		// Token: 0x0400045D RID: 1117
+		VK_PA1,
+		// Token: 0x0400045E RID: 1118
+		VK_OEM_CLEAR,
+		// Token: 0x0400045F RID: 1119
+		VK_LWIN = 91,
+		// Token: 0x04000460 RID: 1120
+		VK_RWIN,
+		// Token: 0x04000461 RID: 1121
+		VK_APPS,
+		// Token: 0x04000462 RID: 1122
+		VK_LSHIFT = 160,
+		// Token: 0x04000463 RID: 1123
+		VK_RSHIFT,
+		// Token: 0x04000464 RID: 1124
+		VK_LCONTROL,
+		// Token: 0x04000465 RID: 1125
+		VK_RCONTROL,
+		// Token: 0x04000466 RID: 1126
+		VK_LMENU,
+		// Token: 0x04000467 RID: 1127
+		VK_RMENU
+	}
+}

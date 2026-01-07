@@ -1,0 +1,77 @@
+﻿using System;
+
+namespace Aspose.Words.NS011
+{
+	// Token: 0x02000129 RID: 297
+	internal enum enum00003a
+	{
+		// Token: 0x0400095E RID: 2398
+		f000063 = 61440,
+		// Token: 0x0400095F RID: 2399
+		f000064,
+		// Token: 0x04000960 RID: 2400
+		f000065,
+		// Token: 0x04000961 RID: 2401
+		f000066,
+		// Token: 0x04000962 RID: 2402
+		f000067,
+		// Token: 0x04000963 RID: 2403
+		f000068,
+		// Token: 0x04000964 RID: 2404
+		f000069,
+		// Token: 0x04000965 RID: 2405
+		f00006a,
+		// Token: 0x04000966 RID: 2406
+		f00006b,
+		// Token: 0x04000967 RID: 2407
+		f00006c,
+		// Token: 0x04000968 RID: 2408
+		f00006d,
+		// Token: 0x04000969 RID: 2409
+		f00006e,
+		// Token: 0x0400096A RID: 2410
+		f00006f = 61453,
+		// Token: 0x0400096B RID: 2411
+		f000070 = 61455,
+		// Token: 0x0400096C RID: 2412
+		f000071,
+		// Token: 0x0400096D RID: 2413
+		f000072,
+		// Token: 0x0400096E RID: 2414
+		f000073,
+		// Token: 0x0400096F RID: 2415
+		f000074,
+		// Token: 0x04000970 RID: 2416
+		f000075,
+		// Token: 0x04000971 RID: 2417
+		f000076,
+		// Token: 0x04000972 RID: 2418
+		f000077 = 61463,
+		// Token: 0x04000973 RID: 2419
+		f000078,
+		// Token: 0x04000974 RID: 2420
+		f000079 = 61466,
+		// Token: 0x04000975 RID: 2421
+		f00007a,
+		// Token: 0x04000976 RID: 2422
+		f00007b,
+		// Token: 0x04000977 RID: 2423
+		f00007c,
+		// Token: 0x04000978 RID: 2424
+		f00007d,
+		// Token: 0x04000979 RID: 2425
+		f00007e,
+		// Token: 0x0400097A RID: 2426
+		f00007f = 61482,
+		// Token: 0x0400097B RID: 2427
+		f000080 = 61720,
+		// Token: 0x0400097C RID: 2428
+		f000081 = 61722,
+		// Token: 0x0400097D RID: 2429
+		f000082 = 61726,
+		// Token: 0x0400097E RID: 2430
+		f000083 = 61725,
+		// Token: 0x0400097F RID: 2431
+		f000084 = 61730
+	}
+}

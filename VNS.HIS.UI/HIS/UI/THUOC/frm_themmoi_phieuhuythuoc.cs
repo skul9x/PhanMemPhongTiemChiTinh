@@ -1,0 +1,1013 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Windows.Forms;
+using Janus.Windows.EditControls;
+using Janus.Windows.GridEX;
+using Janus.Windows.GridEX.EditControls;
+using MaskedTextBox;
+using RicherTextBox;
+using SubSonic;
+using VNS.HIS.DAL;
+using VNS.HIS.NGHIEPVU.THUOC;
+using VNS.HIS.UCs;
+using VNS.HIS.UI.Baocao;
+using VNS.HIS.UI.DANHMUC;
+using VNS.Libs;
+
+namespace VNS.HIS.UI.THUOC
+{
+	// Token: 0x0200009B RID: 155
+	public partial class frm_themmoi_phieuhuythuoc : Form
+	{
+		// Token: 0x06000BAA RID: 2986 RVA: 0x001787E4 File Offset: 0x001769E4
+		public frm_themmoi_phieuhuythuoc()
+		{
+			this.InitializeComponent();
+			Utility.SetVisualStyle(this);
+			this.InitEvents();
+			this.dtNgayNhap.Value = globalVariables.SysDate;
+		}
+
+		// Token: 0x06000BAB RID: 2987 RVA: 0x00178888 File Offset: 0x00176A88
+		private void InitEvents()
+		{
+			this.txtthuoc._OnEnterMe += this.txtthuoc__OnEnterMe;
+			this.txtthuoc._OnSelectionChanged += this.txtthuoc__OnSelectionChanged;
+			this.txtMotathem.KeyDown += this.txtMotathem_KeyDown;
+			this.grdKhoXuat.UpdatingCell += this.grdKhoXuat_UpdatingCell;
+			this.cmdPrevius.Click += this.cmdPrevius_Click;
+			this.cmdNext.Click += this.cmdNext_Click;
+			this.cmdInPhieuNhap.Click += this.cmdInPhieuNhap_Click;
+			this.cmdSave.Click += this.cmdSave_Click;
+			base.Load += this.frm_themmoi_phieuhuythuoc_Load;
+			this.cmdExit.Click += this.cmdExit_Click;
+			this.grdKhoXuat.KeyDown += this.grdKhoXuat_KeyDown;
+			this.grdKhoXuat.SelectionChanged += this.grdKhoXuat_SelectionChanged;
+			base.KeyDown += this.frm_themmoi_phieuhuythuoc_KeyDown;
+			this.cboKhohuy.SelectedIndexChanged += this.cboKhohuy_SelectedIndexChanged;
+			this.txtLydohuy._OnShowData += this.txtLydohuy__OnShowData;
+			this.cmdAddDetail.Click += this.cmdAddDetail_Click;
+			this.txtLydohuy.KeyDown += this.txtLydohuy_KeyDown;
+		}
+
+		// Token: 0x06000BAC RID: 2988 RVA: 0x00178A24 File Offset: 0x00176C24
+		private void grdKhoXuat_SelectionChanged(object sender, EventArgs e)
+		{
+			if (this.AllowedChanged)
+			{
+				if (!Utility.isValidGrid(this.grdList))
+				{
+				}
+			}
+		}
+
+		// Token: 0x06000BAD RID: 2989 RVA: 0x00178A50 File Offset: 0x00176C50
+		private void txtLydohuy_KeyDown(object sender, KeyEventArgs e)
+		{
+			if (e.KeyCode == Keys.Return)
+			{
+				this.txtSoluongdutru.Clear();
+				this.txtLydohuy.ClearText();
+				this.txtthuoc.ClearText();
+				this.txtthuoc.Focus();
+			}
+		}
+
+		// Token: 0x06000BAE RID: 2990 RVA: 0x00178AA4 File Offset: 0x00176CA4
+		private void cmdAddDetail_Click(object sender, EventArgs e)
+		{
+			try
+			{
+				if (this.isValidDetailData())
+				{
+					if (Utility.isValidGrid(this.grdKhoXuat))
+					{
+						int value = Utility.Int32Dbnull(this.grdKhoXuat.CurrentRow.Cells["SO_LUONG"].Value, 0);
+						if (Utility.DecimaltoDbnull(this.txtSoluongdutru.Text, -1) > value)
+						{
+							Utility.SetMsg(this.lblMsg, string.Format("Số lượng hủy {0} phải <= Số lượng có {1}", this.txtSoluongdutru.Text, value.ToString()), true);
+							this.txtSoluongdutru.SelectAll();
+							this.txtSoluongdutru.Focus();
+						}
+						else
+						{
+							this.grdKhoXuat.CurrentRow.BeginEdit();
+							this.grdKhoXuat.CurrentRow.Cells["SO_LUONG_CHUYEN"].Value = Utility.DecimaltoDbnull(this.txtSoluongdutru.Text, -1);
+							this.AddDetailNext(this.grdKhoXuat.CurrentRow);
+							this.grdKhoXuat.CurrentRow.EndEdit();
+							this.txtSoluongdutru.Clear();
+							this.txtLydohuy.ClearText();
+							this.txtthuoc.ClearText();
+							this.txtthuoc.Focus();
+						}
+					}
+				}
+			}
+			catch (Exception ex)
+			{
+				Utility.CatchException(ex);
+			}
+			finally
+			{
+				this.ModifyCommand();
+			}
+		}
+
+		// Token: 0x06000BAF RID: 2991 RVA: 0x00178C64 File Offset: 0x00176E64
+		private bool isValidDetailData()
+		{
+			Utility.SetMsg(this.lblMsg, "", true);
+			bool result;
+			if (this.txtthuoc.MyID == this.txtthuoc.DefaultID)
+			{
+				Utility.SetMsg(this.lblMsg, "Bạn phải chọn thuốc hủy", true);
+				this.txtthuoc.Focus();
+				result = false;
+			}
+			else if (Utility.DecimaltoDbnull(this.txtSoluongdutru.Text, -1) <= 0m)
+			{
+				Utility.SetMsg(this.lblMsg, "Bạn phải nhập số lượng hủy", true);
+				this.txtSoluongdutru.Focus();
+				result = false;
+			}
+			else if (Utility.DoTrim(this.txtMotathem.Text) == "" && Utility.DoTrim(this.txtLydohuy.Text) == "")
+			{
+				Utility.SetMsg(this.lblMsg, "Bạn phải nhập lý do hủy)", true);
+				this.txtLydohuy.Focus();
+				result = false;
+			}
+			else
+			{
+				result = true;
+			}
+			return result;
+		}
+
+		// Token: 0x06000BB0 RID: 2992 RVA: 0x00178D80 File Offset: 0x00176F80
+		private void txtLydohuy__OnShowData()
+		{
+			DMUC_DCHUNG dmuc_DCHUNG = new DMUC_DCHUNG(this.txtLydohuy.LOAI_DANHMUC);
+			dmuc_DCHUNG.ShowDialog();
+			if (!dmuc_DCHUNG.m_blnCancel)
+			{
+				string myCode = this.txtLydohuy.myCode;
+				this.txtLydohuy.Init();
+				this.txtLydohuy.SetCode(myCode);
+				this.txtLydohuy.Focus();
+			}
+		}
+
+		// Token: 0x06000BB1 RID: 2993 RVA: 0x00178DE3 File Offset: 0x00176FE3
+		private void txtMotathem_KeyDown(object sender, KeyEventArgs e)
+		{
+		}
+
+		// Token: 0x06000BB2 RID: 2994 RVA: 0x00178E68 File Offset: 0x00177068
+		private void txtthuoc__OnSelectionChanged()
+		{
+			try
+			{
+				int _idthuoc = Utility.Int32Dbnull(this.txtthuoc.MyID, -1);
+				if (_idthuoc > 0)
+				{
+					IEnumerable<GridEXRow> source = from p in this.grdKhoXuat.GetDataRows()
+					where Utility.Int32Dbnull(p.Cells[DmucThuoc.Columns.IdThuoc].Value, 0) == _idthuoc
+					select p;
+					if (source.Count<GridEXRow>() > 0)
+					{
+						this.cmdAddDetail.Enabled = true;
+						this.grdKhoXuat.MoveTo(source.First<GridEXRow>());
+					}
+					else
+					{
+						this.cmdAddDetail.Enabled = false;
+					}
+					IEnumerable<GridEXRow> source2 = from p in this.grdPhieuXuatChiTiet.GetDataRows()
+					where Utility.Int32Dbnull(p.Cells[DmucThuoc.Columns.IdThuoc].Value, 0) == _idthuoc
+					select p;
+					if (source2.Count<GridEXRow>() > 0)
+					{
+						this.grdPhieuXuatChiTiet.MoveTo(source2.First<GridEXRow>());
+					}
+				}
+				else
+				{
+					this.cmdAddDetail.Enabled = false;
+					this.grdKhoXuat.MoveFirst();
+				}
+			}
+			catch
+			{
+			}
+		}
+
+		// Token: 0x06000BB3 RID: 2995 RVA: 0x00178FB0 File Offset: 0x001771B0
+		private void txtSoluongdutru_KeyDown(object sender, KeyEventArgs e)
+		{
+			try
+			{
+				if (e.KeyCode == Keys.Return && Utility.Int32Dbnull(this.txtthuoc.MyID, -1) > 0)
+				{
+				}
+			}
+			catch
+			{
+			}
+			finally
+			{
+				this.txtthuoc.ResetText();
+				this.txtthuoc.Focus();
+			}
+		}
+
+		// Token: 0x06000BB4 RID: 2996 RVA: 0x001790B4 File Offset: 0x001772B4
+		private void txtthuoc__OnEnterMe()
+		{
+			try
+			{
+				int _idthuoc = Utility.Int32Dbnull(this.txtthuoc.MyID, -1);
+				if (_idthuoc > 0)
+				{
+					IEnumerable<GridEXRow> source = from p in this.grdKhoXuat.GetDataRows()
+					where Utility.Int32Dbnull(p.Cells[DmucThuoc.Columns.IdThuoc].Value, 0) == _idthuoc
+					select p;
+					if (source.Count<GridEXRow>() > 0)
+					{
+						this.cmdAddDetail.Enabled = true;
+						this.grdKhoXuat.MoveTo(source.First<GridEXRow>());
+					}
+					else
+					{
+						this.cmdAddDetail.Enabled = false;
+					}
+					IEnumerable<GridEXRow> source2 = from p in this.grdPhieuXuatChiTiet.GetDataRows()
+					where Utility.Int32Dbnull(p.Cells[DmucThuoc.Columns.IdThuoc].Value, 0) == _idthuoc
+					select p;
+					if (source2.Count<GridEXRow>() > 0)
+					{
+						this.grdPhieuXuatChiTiet.MoveTo(source2.First<GridEXRow>());
+					}
+				}
+				else
+				{
+					this.cmdAddDetail.Enabled = false;
+					this.grdKhoXuat.MoveFirst();
+				}
+			}
+			catch
+			{
+			}
+		}
+
+		// Token: 0x06000BB5 RID: 2997 RVA: 0x001791FC File Offset: 0x001773FC
+		private void cmdLydohuy_Click(object sender, EventArgs e)
+		{
+		}
+
+		// Token: 0x06000BB6 RID: 2998 RVA: 0x00179200 File Offset: 0x00177400
+		private void frm_themmoi_phieuhuythuoc_KeyDown(object sender, KeyEventArgs e)
+		{
+			if (e.KeyCode == Keys.Escape)
+			{
+				this.cmdExit_Click(this.cmdExit, new EventArgs());
+			}
+			if (e.Control && e.KeyCode == Keys.S)
+			{
+				this.cmdSave_Click(this.cmdSave, new EventArgs());
+			}
+			if (e.KeyCode == Keys.F2)
+			{
+				this.grdKhoXuat.Focus();
+				this.grdKhoXuat.MoveFirst();
+				GridEXColumn gridEXColumn = this.grdKhoXuat.RootTable.Columns["SO_LUONG_CHUYEN"];
+				this.grdKhoXuat.Col = gridEXColumn.Position;
+			}
+			if (e.KeyCode == Keys.Return)
+			{
+				if (base.ActiveControl.Name == this.txtHoidong.Name)
+				{
+					return;
+				}
+				SendKeys.Send("{TAB}");
+			}
+			if (e.Control && e.Alt && e.Shift && e.KeyCode == Keys.Z)
+			{
+				this.Test();
+			}
+		}
+
+		// Token: 0x06000BB7 RID: 2999 RVA: 0x00179330 File Offset: 0x00177530
+		private void Test()
+		{
+			if (globalVariables.IsAdmin && this.m_enAction == action.Insert && Utility.isValidGrid(this.grdKhoXuat))
+			{
+				foreach (object obj in this.m_dtDataThuocKho.Rows)
+				{
+					DataRow dataRow = (DataRow)obj;
+					dataRow["SO_LUONG_CHUYEN"] = Utility.Int32Dbnull(dataRow["SO_LUONG"], 0) / 2;
+				}
+			}
+		}
+
+		// Token: 0x06000BB8 RID: 3000 RVA: 0x001793E4 File Offset: 0x001775E4
+		private void grdKhoXuat_KeyDown(object sender, KeyEventArgs e)
+		{
+			GridEXColumn gridEXColumn = this.grdKhoXuat.RootTable.Columns["SO_LUONG_CHUYEN"];
+			if (e.Control && e.KeyCode == Keys.Return)
+			{
+				this.txtthuoc.Focus();
+				this.grdKhoXuat.Focus();
+				this.cmdNext_Click(this.cmdNext, new EventArgs());
+				this.txtthuoc.ResetText();
+			}
+		}
+
+		// Token: 0x06000BB9 RID: 3001 RVA: 0x00179464 File Offset: 0x00177664
+		private void cmdXoaThongTin_Click(object sender, EventArgs e)
+		{
+			foreach (GridEXRow gridEXRow in this.grdPhieuXuatChiTiet.GetCheckedRows())
+			{
+				int num = Utility.Int32Dbnull(gridEXRow.Cells[TPhieuNhapxuatthuocChitiet.Columns.IdPhieuchitiet].Value);
+				ActiveRecord<TPhieuNhapxuatthuocChitiet>.Delete(num);
+				gridEXRow.Delete();
+				this.grdPhieuXuatChiTiet.UpdateData();
+				this.m_dtDataPhieuChiTiet.AcceptChanges();
+			}
+			this.ModifyCommand();
+		}
+
+		// Token: 0x06000BBA RID: 3002 RVA: 0x001794E8 File Offset: 0x001776E8
+		private void ModifyCommand()
+		{
+			try
+			{
+				this.cmdSave.Enabled = (this.grdPhieuXuatChiTiet.RowCount > 0);
+				this.cmdInPhieuNhap.Enabled = (this.grdPhieuXuatChiTiet.RowCount > 0);
+				this.cboKhohuy.Enabled = (this.grdPhieuXuatChiTiet.RowCount <= 0);
+			}
+			catch (Exception ex)
+			{
+			}
+		}
+
+		// Token: 0x06000BBB RID: 3003 RVA: 0x00179564 File Offset: 0x00177764
+		private void cmdExit_Click(object sender, EventArgs e)
+		{
+			base.Close();
+		}
+
+		// Token: 0x06000BBC RID: 3004 RVA: 0x00179570 File Offset: 0x00177770
+		private void cmdInPhieuNhap_Click(object sender, EventArgs e)
+		{
+			int num = Utility.Int32Dbnull(this.txtIDPhieuNhapKho.Text, -1);
+			TPhieuNhapxuatthuoc tphieuNhapxuatthuoc = ReadOnlyRecord<TPhieuNhapxuatthuoc>.FetchByID(num);
+			if (tphieuNhapxuatthuoc != null)
+			{
+				thuoc_phieuin_nhapxuat.InphieuHuythuoc(num, "BIÊN BẢN HỦY THUỐC", globalVariables.SysDate);
+			}
+		}
+
+		// Token: 0x06000BBD RID: 3005 RVA: 0x001795B8 File Offset: 0x001777B8
+		private void InitalData()
+		{
+			DataBinding.BindDataCombobox(this.cboNhanVien, CommonLoadDuoc.LAYTHONGTIN_NHANVIEN(), DmucNhanvien.Columns.IdNhanvien, DmucNhanvien.Columns.TenNhanvien, "---Nhân viên---", false);
+			this.cboNhanVien.Enabled = false;
+			if (this.KIEU_THUOC_VT == "THUOC")
+			{
+				this.m_dtKhohuy = CommonLoadDuoc.LAYTHONGTIN_KHOTHUOC_TATCA();
+			}
+			else
+			{
+				this.m_dtKhohuy = CommonLoadDuoc.LAYTHONGTIN_KHOVATTU_TATCA();
+			}
+			this.cboNhanVien.SelectedValue = globalVariables.gv_intIDNhanvien;
+			DataBinding.BindDataCombobox(this.cboKhohuy, this.m_dtKhohuy, TDmucKho.Columns.IdKho, TDmucKho.Columns.TenKho, "---Kho nhập---", false);
+		}
+
+		// Token: 0x06000BBE RID: 3006 RVA: 0x00179660 File Offset: 0x00177860
+		private void getData()
+		{
+			if (this.m_enAction == action.Update)
+			{
+				TPhieuNhapxuatthuoc tphieuNhapxuatthuoc = ReadOnlyRecord<TPhieuNhapxuatthuoc>.FetchByID(Utility.Int32Dbnull(this.txtIDPhieuNhapKho.Text));
+				if (tphieuNhapxuatthuoc != null)
+				{
+					this.txtIDPhieuNhapKho.Text = tphieuNhapxuatthuoc.IdPhieu.ToString();
+					this.dtNgayNhap.Value = tphieuNhapxuatthuoc.NgayHoadon;
+					this.txtMaPhieu.Text = Utility.sDbnull(tphieuNhapxuatthuoc.MaPhieu);
+					if (Utility.Int32Dbnull(tphieuNhapxuatthuoc.IdKhoxuat) > 0)
+					{
+						this.cboKhohuy.SelectedValue = Utility.sDbnull(tphieuNhapxuatthuoc.IdKhoxuat);
+					}
+					if (Utility.Int32Dbnull(tphieuNhapxuatthuoc.IdNhanvien) > 0)
+					{
+						this.cboNhanVien.SelectedValue = Utility.sDbnull(tphieuNhapxuatthuoc.IdNhanvien);
+					}
+					this.txtMotathem.Text = tphieuNhapxuatthuoc.MotaThem;
+					this.txtHoidong.Rtf = tphieuNhapxuatthuoc.HoidongThanhly;
+					this.m_dtDataPhieuChiTiet = new THUOC_NHAPKHO().LaythongtinChitietPhieunhapKho(new int?(Utility.Int32Dbnull(this.txtIDPhieuNhapKho.Text)));
+					Utility.SetDataSourceForDataGridEx_Basic(this.grdPhieuXuatChiTiet, this.m_dtDataPhieuChiTiet, true, true, "1=1", "");
+				}
+			}
+			if (this.m_enAction == action.Insert)
+			{
+				this.m_dtDataPhieuChiTiet = new THUOC_NHAPKHO().LaythongtinChitietPhieunhapKho(new int?(-100));
+				Utility.SetDataSourceForDataGridEx_Basic(this.grdPhieuXuatChiTiet, this.m_dtDataPhieuChiTiet, true, true, "SO_LUONG>0", "");
+			}
+			this.UpdateWhenChanged();
+		}
+
+		// Token: 0x06000BBF RID: 3007 RVA: 0x0017980A File Offset: 0x00177A0A
+		private void frm_themmoi_phieuhuythuoc_Load(object sender, EventArgs e)
+		{
+			this.txtLydohuy.Init();
+			this.InitalData();
+			this.getData();
+			this.AutocompleteThuoc();
+			this.ModifyCommand();
+		}
+
+		// Token: 0x06000BC0 RID: 3008 RVA: 0x00179838 File Offset: 0x00177A38
+		private void AutocompleteThuoc()
+		{
+			try
+			{
+				DataTable dataTable = SPs.ThuocLaythuoctrongkhoxuatAutocomplete(new int?(Utility.Int32Dbnull(this.cboKhohuy.SelectedValue, -1)), this.KIEU_THUOC_VT).GetDataSet().Tables[0];
+				if (dataTable == null)
+				{
+					this.txtthuoc.dtData = null;
+				}
+				else
+				{
+					this.txtthuoc.dtData = dataTable;
+					this.txtthuoc.ChangeDataSource();
+				}
+			}
+			catch
+			{
+			}
+		}
+
+		// Token: 0x06000BC1 RID: 3009 RVA: 0x001798CC File Offset: 0x00177ACC
+		private void cboKhohuy_SelectedIndexChanged(object sender, EventArgs e)
+		{
+			this.getThuocTrongKho();
+			this.AutocompleteThuoc();
+			this.ModifyCommand();
+		}
+
+		// Token: 0x06000BC2 RID: 3010 RVA: 0x001798E4 File Offset: 0x00177AE4
+		private void getThuocTrongKho()
+		{
+			try
+			{
+				this.m_dtDataThuocKho = SPs.ThuocLaythuoctrongkhoxuat(new int?(Utility.Int32Dbnull(this.cboKhohuy.SelectedValue)), new int?(-1), this.KIEU_THUOC_VT).GetDataSet().Tables[0];
+				Utility.AddColumToDataTable(ref this.m_dtDataThuocKho, "ShortName", typeof(string));
+				foreach (object obj in this.m_dtDataThuocKho.Rows)
+				{
+					DataRow dataRow = (DataRow)obj;
+					dataRow["ShortName"] = Utility.UnSignedCharacter(Utility.sDbnull(dataRow["Ten_Thuoc"]));
+				}
+				this.m_dtDataThuocKho.AcceptChanges();
+				Utility.SetDataSourceForDataGridEx_Basic(this.grdKhoXuat, this.m_dtDataThuocKho, true, true, "So_luong>0", "");
+			}
+			catch (Exception)
+			{
+			}
+		}
+
+		// Token: 0x06000BC3 RID: 3011 RVA: 0x00179A00 File Offset: 0x00177C00
+		private void cmdSave_Click(object sender, EventArgs e)
+		{
+			if (this.isValidData())
+			{
+				this.PerformAction();
+			}
+		}
+
+		// Token: 0x06000BC4 RID: 3012 RVA: 0x00179A24 File Offset: 0x00177C24
+		private void PerformAction()
+		{
+			try
+			{
+				switch (this.m_enAction)
+				{
+				case action.Insert:
+					this.ThemPhieuXuatKho();
+					break;
+				case action.Update:
+					this.UpdatePhieuXuatKho();
+					break;
+				}
+			}
+			catch (Exception ex)
+			{
+				Utility.ShowMsg(ex.Message);
+			}
+		}
+
+		// Token: 0x06000BC5 RID: 3013 RVA: 0x00179A84 File Offset: 0x00177C84
+		private TPhieuNhapxuatthuoc CreatePhieuNhapKho()
+		{
+			TPhieuNhapxuatthuoc tphieuNhapxuatthuoc = new TPhieuNhapxuatthuoc();
+			if (this.m_enAction == action.Update)
+			{
+				tphieuNhapxuatthuoc.MarkOld();
+				tphieuNhapxuatthuoc.IsLoaded = true;
+				tphieuNhapxuatthuoc.IdPhieu = (long)Utility.Int32Dbnull(this.txtIDPhieuNhapKho.Text, -1);
+			}
+			tphieuNhapxuatthuoc.Vat = new decimal?(0m);
+			tphieuNhapxuatthuoc.SoHoadon = string.Empty;
+			tphieuNhapxuatthuoc.IdKhoxuat = new short?(Utility.Int16Dbnull(this.cboKhohuy.SelectedValue, -1));
+			tphieuNhapxuatthuoc.MaNhacungcap = "";
+			tphieuNhapxuatthuoc.MotaThem = Utility.DoTrim(this.txtMotathem.Text);
+			tphieuNhapxuatthuoc.TrangThai = new byte?(0);
+			tphieuNhapxuatthuoc.KieuThuocvattu = this.KIEU_THUOC_VT;
+			tphieuNhapxuatthuoc.IdNhanvien = new short?(Utility.Int16Dbnull(this.cboNhanVien.SelectedValue, -1));
+			if (Utility.Int32Dbnull(tphieuNhapxuatthuoc.IdNhanvien, -1) <= 0)
+			{
+				tphieuNhapxuatthuoc.IdNhanvien = new short?(globalVariables.gv_intIDNhanvien);
+			}
+			tphieuNhapxuatthuoc.NgayHoadon = this.dtNgayNhap.Value;
+			tphieuNhapxuatthuoc.NgayTao = new DateTime?(globalVariables.SysDate);
+			tphieuNhapxuatthuoc.NguoiTao = globalVariables.UserName;
+			tphieuNhapxuatthuoc.NguoiGiao = globalVariables.UserName;
+			tphieuNhapxuatthuoc.HoidongThanhly = this.txtHoidong.Rtf;
+			tphieuNhapxuatthuoc.LoaiPhieu = new byte?(7);
+			tphieuNhapxuatthuoc.TenLoaiphieu = Utility.TenLoaiPhieu(LoaiPhieu.PhieuHuy);
+			tphieuNhapxuatthuoc.DuTru = new byte?(Utility.Bool2byte(false));
+			return tphieuNhapxuatthuoc;
+		}
+
+		// Token: 0x06000BC6 RID: 3014 RVA: 0x00179C24 File Offset: 0x00177E24
+		private TPhieuNhapxuatthuocChitiet[] CreateArrPhieuChiTiet()
+		{
+			List<TPhieuNhapxuatthuocChitiet> list = new List<TPhieuNhapxuatthuocChitiet>();
+			foreach (object obj in this.m_dtDataPhieuChiTiet.Rows)
+			{
+				DataRow dataRow = (DataRow)obj;
+				list.Add(new TPhieuNhapxuatthuocChitiet
+				{
+					IdThuoc = Utility.Int32Dbnull(dataRow[TPhieuNhapxuatthuocChitiet.Columns.IdThuoc]),
+					NgayHethan = Convert.ToDateTime(dataRow[TPhieuNhapxuatthuocChitiet.Columns.NgayHethan]).Date,
+					GiaBan = Utility.DecimaltoDbnull(dataRow[TPhieuNhapxuatthuocChitiet.Columns.GiaBan]),
+					GiaNhap = Utility.DecimaltoDbnull(dataRow[TPhieuNhapxuatthuocChitiet.Columns.GiaNhap]),
+					DonGia = new decimal?(Utility.DecimaltoDbnull(dataRow[TPhieuNhapxuatthuocChitiet.Columns.DonGia])),
+					SoLo = Utility.sDbnull(dataRow[TPhieuNhapxuatthuocChitiet.Columns.SoLo], ""),
+					SoDky = Utility.sDbnull(dataRow[TPhieuNhapxuatthuocChitiet.Columns.SoDky], ""),
+					SoQdinhthau = Utility.sDbnull(dataRow[TPhieuNhapxuatthuocChitiet.Columns.SoQdinhthau], ""),
+					SoLuong = new decimal?(Utility.DecimaltoDbnull(dataRow[TPhieuNhapxuatthuocChitiet.Columns.SoLuong], 0)),
+					ThanhTien = new decimal?(Utility.DecimaltoDbnull(dataRow[TPhieuNhapxuatthuocChitiet.Columns.GiaBan]) * Utility.DecimaltoDbnull(dataRow[TPhieuNhapxuatthuocChitiet.Columns.SoLuong])),
+					Vat = new decimal?(Utility.DecimaltoDbnull(dataRow[TPhieuNhapxuatthuocChitiet.Columns.Vat], 0)),
+					MotaThem = ((Utility.sDbnull(dataRow[TPhieuNhapxuatthuocChitiet.Columns.MotaThem]) == "") ? Utility.DoTrim(this.txtMotathem.Text) : Utility.sDbnull(dataRow[TPhieuNhapxuatthuocChitiet.Columns.MotaThem])),
+					IdPhieu = (long)Utility.Int32Dbnull(dataRow[TPhieuNhapxuatthuocChitiet.Columns.IdPhieu], -1),
+					NgayNhap = new DateTime?(Convert.ToDateTime(dataRow[TPhieuNhapxuatthuocChitiet.Columns.NgayNhap]).Date),
+					GiaBhyt = new decimal?(Utility.DecimaltoDbnull(dataRow[TPhieuNhapxuatthuocChitiet.Columns.GiaBhyt])),
+					GiaPhuthuDungtuyen = new decimal?(Utility.DecimaltoDbnull(dataRow[TPhieuNhapxuatthuocChitiet.Columns.GiaPhuthuDungtuyen])),
+					GiaPhuthuTraituyen = new decimal?(Utility.DecimaltoDbnull(dataRow[TPhieuNhapxuatthuocChitiet.Columns.GiaPhuthuTraituyen])),
+					SluongChia = new decimal?(1m),
+					IdThuockho = new long?(Utility.Int64Dbnull(dataRow[TPhieuNhapxuatthuocChitiet.Columns.IdThuockho], -1)),
+					IdChuyen = new long?(Utility.Int64Dbnull(dataRow[TPhieuNhapxuatthuocChitiet.Columns.IdChuyen], -1)),
+					MaNhacungcap = Utility.sDbnull(dataRow[TPhieuNhapxuatthuocChitiet.Columns.MaNhacungcap]),
+					KieuThuocvattu = this.KIEU_THUOC_VT,
+					ChietKhau = new decimal?(Utility.Int32Dbnull(dataRow[TPhieuNhapxuatthuocChitiet.Columns.ChietKhau], -1))
+				});
+			}
+			return list.ToArray();
+		}
+
+		// Token: 0x06000BC7 RID: 3015 RVA: 0x00179F8C File Offset: 0x0017818C
+		private void ThemPhieuXuatKho()
+		{
+			TPhieuNhapxuatthuoc tphieuNhapxuatthuoc = this.CreatePhieuNhapKho();
+			ActionResult actionResult = new XuatThuoc().ThemPhieuXuatKho(tphieuNhapxuatthuoc, this.CreateArrPhieuChiTiet());
+			ActionResult actionResult2 = actionResult;
+			if (actionResult2 != ActionResult.Error)
+			{
+				if (actionResult2 == ActionResult.Success)
+				{
+					this.txtIDPhieuNhapKho.Text = Utility.sDbnull(tphieuNhapxuatthuoc.IdPhieu);
+					this.txtMaPhieu.Text = Utility.sDbnull(tphieuNhapxuatthuoc.MaPhieu);
+					TPhieuNhapxuatthuoc obj = ReadOnlyRecord<TPhieuNhapxuatthuoc>.FetchByID(Utility.Int32Dbnull(this.txtIDPhieuNhapKho.Text));
+					DataRow dataRow = this.p_mDataPhieuNhapKho.NewRow();
+					Utility.FromObjectToDatarow(obj, ref dataRow);
+					TDmucKho tdmucKho = ReadOnlyRecord<TDmucKho>.FetchByID(Utility.Int32Dbnull(this.cboKhohuy.SelectedValue, -1));
+					if (tdmucKho != null)
+					{
+						dataRow["ten_khoxuat"] = Utility.sDbnull(tdmucKho.TenKho);
+					}
+					this.p_mDataPhieuNhapKho.Rows.Add(dataRow);
+					Utility.GonewRowJanus(this.grdList, TPhieuNhapxuatthuoc.Columns.IdPhieu, Utility.sDbnull(this.txtIDPhieuNhapKho.Text));
+					this.m_enAction = action.Insert;
+					this.b_Cancel = true;
+					base.Close();
+				}
+			}
+			else
+			{
+				Utility.ShowMsg("Lỗi trong quá trình thêm phiếu", "Thông báo lỗi", MessageBoxIcon.Hand);
+			}
+		}
+
+		// Token: 0x06000BC8 RID: 3016 RVA: 0x0017A0C4 File Offset: 0x001782C4
+		private void UpdatePhieuXuatKho()
+		{
+			TPhieuNhapxuatthuoc objPhieuNhap = this.CreatePhieuNhapKho();
+			ActionResult actionResult = new XuatThuoc().UpdatePhieuXuatKho(objPhieuNhap, this.CreateArrPhieuChiTiet());
+			ActionResult actionResult2 = actionResult;
+			if (actionResult2 != ActionResult.Error)
+			{
+				if (actionResult2 == ActionResult.Success)
+				{
+					TPhieuNhapxuatthuoc obj = ReadOnlyRecord<TPhieuNhapxuatthuoc>.FetchByID(Utility.Int32Dbnull(this.txtIDPhieuNhapKho.Text));
+					DataRow[] array = this.p_mDataPhieuNhapKho.Select(string.Format("{0}={1}", TPhieuNhapxuatthuoc.Columns.IdPhieu, Utility.Int32Dbnull(this.txtIDPhieuNhapKho.Text)));
+					if (array.GetLength(0) > 0)
+					{
+						array[0].Delete();
+					}
+					DataRow dataRow = this.p_mDataPhieuNhapKho.NewRow();
+					Utility.FromObjectToDatarow(obj, ref dataRow);
+					TDmucKho tdmucKho = ReadOnlyRecord<TDmucKho>.FetchByID(Utility.Int32Dbnull(this.cboKhohuy.SelectedValue, -1));
+					if (tdmucKho != null)
+					{
+						dataRow["ten_khoxuat"] = Utility.sDbnull(tdmucKho.TenKho);
+					}
+					this.p_mDataPhieuNhapKho.Rows.Add(dataRow);
+					Utility.GonewRowJanus(this.grdList, TPhieuNhapxuatthuoc.Columns.IdPhieu, Utility.sDbnull(this.txtIDPhieuNhapKho.Text));
+					this.m_enAction = action.Insert;
+					base.Close();
+					this.b_Cancel = true;
+				}
+			}
+			else
+			{
+				Utility.ShowMsg("Lỗi trong quá trình sửa phiếu", "Thông báo lỗi", MessageBoxIcon.Hand);
+			}
+		}
+
+		// Token: 0x06000BC9 RID: 3017 RVA: 0x0017A21C File Offset: 0x0017841C
+		private bool isValidData()
+		{
+			Utility.SetMsg(this.lblMsg, "", true);
+			bool result;
+			if (this.cboKhohuy.SelectedValue.ToString() == "-1")
+			{
+				Utility.SetMsg(this.lblMsg, "Bạn phải chọn kho hủy", true);
+				this.cboKhohuy.Focus();
+				result = false;
+			}
+			else if (Utility.DoTrim(this.txtHoidong.Text) == "")
+			{
+				Utility.SetMsg(this.lblMsg, "Bạn phải nhập nội dung biên bản", true);
+				this.txtHoidong.Focus();
+				result = false;
+			}
+			else if (Utility.DoTrim(this.txtMotathem.Text) == "")
+			{
+				Utility.SetMsg(this.lblMsg, "Bạn phải nhập ghi chú(lý do hủy chung)", true);
+				this.txtMotathem.Focus();
+				result = false;
+			}
+			else
+			{
+				result = true;
+			}
+			return result;
+		}
+
+		// Token: 0x06000BCA RID: 3018 RVA: 0x0017A310 File Offset: 0x00178510
+		private void cmdGetData_Click(object sender, EventArgs e)
+		{
+			this.getThuocTrongKho();
+		}
+
+		// Token: 0x06000BCB RID: 3019 RVA: 0x0017A31C File Offset: 0x0017851C
+		private void grdKhoXuat_UpdatingCell(object sender, UpdatingCellEventArgs e)
+		{
+			if (e.Column.Key == "SO_LUONG_CHUYEN")
+			{
+				int num = Utility.Int32Dbnull(e.Value);
+				int num2 = Utility.Int32Dbnull(e.InitialValue);
+				int num3 = Utility.Int32Dbnull(this.grdKhoXuat.GetValue("So_luong"));
+				if (num < 0)
+				{
+					Utility.ShowMsg("Số lượng thuốc cần hủy phải >=0", "Thông báo", MessageBoxIcon.Exclamation);
+					e.Cancel = true;
+				}
+				else if (num > num3)
+				{
+					Utility.ShowMsg("Số lượng thuốc cần hủy phải <= số lượng thuốc có trong kho", "Thông báo", MessageBoxIcon.Exclamation);
+					e.Value = num2;
+					e.Cancel = true;
+				}
+				else
+				{
+					this.grdKhoXuat.CurrentRow.IsChecked = (num > 0);
+				}
+			}
+		}
+
+		// Token: 0x06000BCC RID: 3020 RVA: 0x0017A3F1 File Offset: 0x001785F1
+		private void cmdNext_Click(object sender, EventArgs e)
+		{
+			this.AddDetailNext();
+		}
+
+		// Token: 0x06000BCD RID: 3021 RVA: 0x0017A3FC File Offset: 0x001785FC
+		private void AddDetailNext()
+		{
+			try
+			{
+				foreach (GridEXRow gridExRow in this.grdKhoXuat.GetDataRows())
+				{
+					this.AddDetailNext(gridExRow);
+				}
+				this.UpdateWhenChanged();
+				this.ResetValueInGridEx();
+				this.ModifyCommand();
+			}
+			catch (Exception ex)
+			{
+				Utility.ShowMsg("Lỗi khi chuyển thuốc:\n" + ex.Message);
+			}
+		}
+
+		// Token: 0x06000BCE RID: 3022 RVA: 0x0017A480 File Offset: 0x00178680
+		private void AddDetailNext(GridEXRow gridExRow)
+		{
+			try
+			{
+				DateTime dateTime = DateTime.Now;
+				decimal d = Utility.DecimaltoDbnull(gridExRow.Cells["SO_LUONG_THAT"].Value);
+				decimal num = Utility.DecimaltoDbnull(gridExRow.Cells["SO_LUONG_CHUYEN"].Value, 0);
+				if (num > 0m)
+				{
+					decimal num2 = Utility.DecimaltoDbnull(gridExRow.Cells[TThuockho.Columns.GiaBhyt].Value, 0);
+					dateTime = Convert.ToDateTime(gridExRow.Cells[TThuockho.Columns.NgayNhap].Value).Date;
+					string value = Utility.sDbnull(gridExRow.Cells["NGAY_HET_HAN"].Value);
+					string value2 = Utility.sDbnull(gridExRow.Cells[TPhieuNhapxuatthuocChitiet.Columns.SoLo].Value);
+					int num3 = Utility.Int32Dbnull(gridExRow.Cells[TThuockho.Columns.IdThuoc].Value, -1);
+					decimal num4 = Utility.DecimaltoDbnull(gridExRow.Cells[TThuockho.Columns.GiaNhap].Value, 0);
+					decimal num5 = Utility.DecimaltoDbnull(gridExRow.Cells[TThuockho.Columns.GiaBan].Value, 0);
+					decimal num6 = Utility.DecimaltoDbnull(gridExRow.Cells[TThuockho.Columns.Vat].Value, 0);
+					int num7 = Utility.Int32Dbnull(gridExRow.Cells["IsHetHan"].Value, 0);
+					string value3 = Utility.sDbnull(gridExRow.Cells[TThuockho.Columns.MaNhacungcap].Value, 0);
+					long num8 = (long)Utility.Int32Dbnull(gridExRow.Cells[TThuockho.Columns.IdThuockho].Value, -1);
+					DataRow[] array = this.m_dtDataPhieuChiTiet.Select(TPhieuNhapxuatthuocChitiet.Columns.IdThuockho + "=" + num8.ToString());
+					decimal d2;
+					if (array.Length <= 0)
+					{
+						DataRow dataRow = this.m_dtDataPhieuChiTiet.NewRow();
+						dataRow[TPhieuNhapxuatthuocChitiet.Columns.MotaThem] = string.Empty;
+						dataRow[TPhieuNhapxuatthuocChitiet.Columns.IdThuoc] = num3;
+						dataRow["ten_donvitinh"] = Utility.sDbnull(gridExRow.Cells["ten_donvitinh"].Value);
+						dataRow["IsHetHan"] = num7;
+						DmucThuoc dmucThuoc = ReadOnlyRecord<DmucThuoc>.FetchByID(num3);
+						if (dmucThuoc != null)
+						{
+							dataRow[DmucThuoc.Columns.TenThuoc] = Utility.sDbnull(dmucThuoc.TenThuoc);
+							dataRow[DmucThuoc.Columns.HamLuong] = Utility.sDbnull(dmucThuoc.HamLuong);
+							dataRow[DmucThuoc.Columns.HoatChat] = Utility.sDbnull(dmucThuoc.HoatChat);
+							dataRow[DmucThuoc.Columns.NuocSanxuat] = Utility.sDbnull(dmucThuoc.NuocSanxuat);
+							dataRow[DmucThuoc.Columns.HangSanxuat] = Utility.sDbnull(dmucThuoc.HangSanxuat);
+						}
+						dataRow[TPhieuNhapxuatthuocChitiet.Columns.NgayNhap] = dateTime;
+						dataRow[TPhieuNhapxuatthuocChitiet.Columns.GiaBhyt] = num2;
+						dataRow[TPhieuNhapxuatthuocChitiet.Columns.GiaPhuthuDungtuyen] = Utility.DecimaltoDbnull(gridExRow.Cells[TThuockho.Columns.PhuthuDungtuyen].Value, 0);
+						dataRow[TPhieuNhapxuatthuocChitiet.Columns.GiaPhuthuTraituyen] = Utility.DecimaltoDbnull(gridExRow.Cells[TThuockho.Columns.PhuthuTraituyen].Value, 0);
+						dataRow[TPhieuNhapxuatthuocChitiet.Columns.Vat] = num6;
+						dataRow[TPhieuNhapxuatthuocChitiet.Columns.MotaThem] = this.txtLydohuy.Text;
+						dataRow[TPhieuNhapxuatthuocChitiet.Columns.GiaNhap] = num4;
+						dataRow[TPhieuNhapxuatthuocChitiet.Columns.DonGia] = num4;
+						dataRow[TPhieuNhapxuatthuocChitiet.Columns.MaNhacungcap] = value3;
+						dataRow[TPhieuNhapxuatthuocChitiet.Columns.SoLo] = value2;
+						dataRow[TPhieuNhapxuatthuocChitiet.Columns.SoDky] = Utility.sDbnull(gridExRow.Cells[TPhieuNhapxuatthuocChitiet.Columns.SoDky].Value);
+						dataRow[TPhieuNhapxuatthuocChitiet.Columns.SoQdinhthau] = Utility.sDbnull(gridExRow.Cells[TPhieuNhapxuatthuocChitiet.Columns.SoQdinhthau].Value);
+						dataRow[TPhieuNhapxuatthuocChitiet.Columns.IdThuockho] = num8;
+						dataRow[TPhieuNhapxuatthuocChitiet.Columns.GiaBan] = num5;
+						dataRow[TPhieuNhapxuatthuocChitiet.Columns.IdChuyen] = num8;
+						dataRow[TPhieuNhapxuatthuocChitiet.Columns.SoLuong] = num;
+						dataRow[TPhieuNhapxuatthuocChitiet.Columns.ThanhTien] = num4 * num;
+						dataRow[TPhieuNhapxuatthuocChitiet.Columns.ChietKhau] = 0;
+						dataRow[TPhieuNhapxuatthuocChitiet.Columns.NgayHethan] = value;
+						dataRow[TPhieuNhapxuatthuocChitiet.Columns.IdPhieu] = -1;
+						d2 = num;
+						this.m_dtDataPhieuChiTiet.Rows.Add(dataRow);
+					}
+					else
+					{
+						array[0]["SO_LUONG"] = Utility.DecimaltoDbnull(array[0]["SO_LUONG"]) + num;
+						array[0][TPhieuNhapxuatthuocChitiet.Columns.ThanhTien] = num4 * Utility.DecimaltoDbnull(array[0]["SO_LUONG"], 0);
+						d2 = Utility.Int32Dbnull(array[0]["SO_LUONG"]);
+						this.m_dtDataPhieuChiTiet.AcceptChanges();
+					}
+					gridExRow.BeginEdit();
+					gridExRow.Cells["SO_LUONG"].Value = d - d2;
+					gridExRow.Cells["SO_LUONG_CHUYEN"].Value = 0;
+					gridExRow.IsChecked = false;
+					gridExRow.EndEdit();
+				}
+				this.grdKhoXuat.UpdateData();
+				this.m_dtDataThuocKho.AcceptChanges();
+			}
+			catch (Exception ex)
+			{
+				Utility.ShowMsg("Lỗi khi chuyển thuốc:\n" + ex.Message);
+			}
+		}
+
+		// Token: 0x06000BCF RID: 3023 RVA: 0x0017AB24 File Offset: 0x00178D24
+		private void RemoveDetails()
+		{
+			try
+			{
+				foreach (GridEXRow gridExRow in this.grdPhieuXuatChiTiet.GetCheckedRows())
+				{
+					this.RemoveDetails(gridExRow);
+				}
+				this.ModifyCommand();
+			}
+			catch (Exception ex)
+			{
+				Utility.ShowMsg("Lỗi khi hủy chuyển thuốc:\n" + ex.Message);
+			}
+		}
+
+		// Token: 0x06000BD0 RID: 3024 RVA: 0x0017AB98 File Offset: 0x00178D98
+		private void RemoveDetails(GridEXRow gridExRow)
+		{
+			string arg = "";
+			try
+			{
+				DateTime date = Convert.ToDateTime(gridExRow.Cells[TThuockho.Columns.NgayNhap].Value).Date;
+				decimal num = Utility.DecimaltoDbnull(gridExRow.Cells[TThuockho.Columns.GiaBhyt].Value, 0);
+				arg = Utility.sDbnull(gridExRow.Cells["TEN_THUOC"].Value);
+				string value = Utility.sDbnull(gridExRow.Cells["NGAY_HET_HAN"].Value);
+				string value2 = Utility.sDbnull(gridExRow.Cells[TPhieuNhapxuatthuocChitiet.Columns.SoLo].Value);
+				int num2 = Utility.Int32Dbnull(gridExRow.Cells[TThuockho.Columns.IdThuoc].Value, -1);
+				long num3 = (long)Utility.Int32Dbnull(gridExRow.Cells[TThuockho.Columns.IdThuockho].Value, -1);
+				decimal num4 = Utility.DecimaltoDbnull(gridExRow.Cells[TThuockho.Columns.GiaNhap].Value, 0);
+				decimal num5 = Utility.DecimaltoDbnull(gridExRow.Cells[TThuockho.Columns.GiaBan].Value, 0);
+				int num6 = Utility.Int32Dbnull(gridExRow.Cells["SO_LUONG"].Value, 0);
+				decimal num7 = Utility.DecimaltoDbnull(gridExRow.Cells[TThuockho.Columns.Vat].Value, 0);
+				int num8 = Utility.Int32Dbnull(gridExRow.Cells["IsHetHan"].Value, 0);
+				string value3 = Utility.sDbnull(gridExRow.Cells[TThuockho.Columns.MaNhacungcap].Value, 0);
+				DataRow[] array = this.m_dtDataThuocKho.Select(TPhieuNhapxuatthuocChitiet.Columns.IdThuockho + "=" + num3.ToString());
+				if (array.Length <= 0)
+				{
+					DataRow dataRow = this.m_dtDataThuocKho.NewRow();
+					dataRow[TPhieuNhapxuatthuocChitiet.Columns.IdThuoc] = num2;
+					dataRow["ten_donvitinh"] = Utility.sDbnull(gridExRow.Cells["ten_donvitinh"].Value);
+					dataRow["IsHetHan"] = num8;
+					DmucThuoc dmucThuoc = ReadOnlyRecord<DmucThuoc>.FetchByID(num2);
+					if (dmucThuoc != null)
+					{
+						dataRow[DmucThuoc.Columns.TenThuoc] = Utility.sDbnull(dmucThuoc.TenThuoc);
+						dataRow[DmucThuoc.Columns.HamLuong] = Utility.sDbnull(dmucThuoc.HamLuong);
+						dataRow[DmucThuoc.Columns.HoatChat] = Utility.sDbnull(dmucThuoc.HoatChat);
+						dataRow[DmucThuoc.Columns.NuocSanxuat] = Utility.sDbnull(dmucThuoc.NuocSanxuat);
+						dataRow[DmucThuoc.Columns.HangSanxuat] = Utility.sDbnull(dmucThuoc.HangSanxuat);
+					}
+					dataRow[TPhieuNhapxuatthuocChitiet.Columns.NgayNhap] = date;
+					dataRow[TPhieuNhapxuatthuocChitiet.Columns.GiaBhyt] = num;
+					dataRow[TPhieuNhapxuatthuocChitiet.Columns.Vat] = num7;
+					dataRow[TPhieuNhapxuatthuocChitiet.Columns.GiaNhap] = num4;
+					dataRow[TPhieuNhapxuatthuocChitiet.Columns.DonGia] = num4;
+					dataRow[TPhieuNhapxuatthuocChitiet.Columns.MaNhacungcap] = value3;
+					dataRow[TPhieuNhapxuatthuocChitiet.Columns.SoLo] = value2;
+					dataRow[TPhieuNhapxuatthuocChitiet.Columns.SoDky] = Utility.sDbnull(gridExRow.Cells[TPhieuNhapxuatthuocChitiet.Columns.SoDky].Value);
+					dataRow[TPhieuNhapxuatthuocChitiet.Columns.SoQdinhthau] = Utility.sDbnull(gridExRow.Cells[TPhieuNhapxuatthuocChitiet.Columns.SoQdinhthau].Value);
+					dataRow[TPhieuNhapxuatthuocChitiet.Columns.IdThuockho] = num3;
+					dataRow[TPhieuNhapxuatthuocChitiet.Columns.GiaBan] = num5;
+					dataRow[TPhieuNhapxuatthuocChitiet.Columns.SoLuong] = num6;
+					dataRow[TPhieuNhapxuatthuocChitiet.Columns.ThanhTien] = num4 * num6;
+					dataRow[TPhieuNhapxuatthuocChitiet.Columns.ChietKhau] = 0;
+					dataRow[TPhieuNhapxuatthuocChitiet.Columns.NgayHethan] = value;
+					dataRow[TPhieuNhapxuatthuocChitiet.Columns.IdPhieu] = -1;
+					this.m_dtDataThuocKho.Rows.Add(dataRow);
+				}
+				else
+				{
+					array[0]["SO_LUONG"] = Utility.Int32Dbnull(array[0]["SO_LUONG"]) + num6;
+					array[0]["SO_LUONG_THAT"] = array[0]["SO_LUONG"];
+					this.m_dtDataThuocKho.AcceptChanges();
+				}
+				gridExRow.Delete();
+				this.grdPhieuXuatChiTiet.UpdateData();
+				this.grdPhieuXuatChiTiet.Refresh();
+				this.m_dtDataPhieuChiTiet.AcceptChanges();
+				this.m_dtDataThuocKho.AcceptChanges();
+				this.ModifyCommand();
+			}
+			catch (Exception ex)
+			{
+				Utility.CatchException(string.Format("Lỗi khi hủy hủy thuốc {0}:\n", arg), ex);
+			}
+		}
+
+		// Token: 0x06000BD1 RID: 3025 RVA: 0x0017B0F0 File Offset: 0x001792F0
+		private void ResetValueInGridEx()
+		{
+			foreach (GridEXRow gridEXRow in this.grdKhoXuat.GetCheckedRows())
+			{
+				gridEXRow.BeginEdit();
+				gridEXRow.Cells["SO_LUONG_CHUYEN"].Value = 0;
+				gridEXRow.IsChecked = false;
+				gridEXRow.BeginEdit();
+			}
+			this.grdKhoXuat.UpdateData();
+			this.m_dtDataThuocKho.AcceptChanges();
+		}
+
+		// Token: 0x06000BD2 RID: 3026 RVA: 0x0017B238 File Offset: 0x00179438
+		private void UpdateWhenChanged()
+		{
+			GridEXRow[] dataRows = this.grdKhoXuat.GetDataRows();
+			for (int i = 0; i < dataRows.Length; i++)
+			{
+				GridEXRow gridExRow = dataRows[i];
+				if (gridExRow.RowType == RowType.Record)
+				{
+					IEnumerable<int> source = from thuoc in this.grdPhieuXuatChiTiet.GetDataRows()
+					let sl = Utility.Int32Dbnull(thuoc.Cells["SO_LUONG"].Value)
+					let IdThuockho = Utility.Int32Dbnull(thuoc.Cells[TPhieuNhapxuatthuocChitiet.Columns.IdThuockho].Value)
+					where IdThuockho == Utility.Int32Dbnull(gridExRow.Cells[TPhieuNhapxuatthuocChitiet.Columns.IdThuockho].Value)
+					select sl;
+					if (source.Any<int>())
+					{
+						int num = Utility.Int32Dbnull(source.FirstOrDefault<int>());
+						int num2 = Utility.Int32Dbnull(gridExRow.Cells["SO_LUONG_THAT"].Value);
+						gridExRow.BeginEdit();
+						gridExRow.Cells["SO_LUONG"].Value = num2 - num;
+						gridExRow.EndEdit();
+						this.grdKhoXuat.UpdateData();
+						this.m_dtDataThuocKho.AcceptChanges();
+					}
+				}
+			}
+		}
+
+		// Token: 0x06000BD3 RID: 3027 RVA: 0x0017B3D4 File Offset: 0x001795D4
+		private void cmdPrevius_Click(object sender, EventArgs e)
+		{
+			this.RemoveDetails();
+		}
+
+		// Token: 0x06000BD4 RID: 3028 RVA: 0x0017B3DE File Offset: 0x001795DE
+		private void cmdXoaThongTin_Click_1(object sender, EventArgs e)
+		{
+		}
+
+		// Token: 0x06000BD5 RID: 3029 RVA: 0x0017B3E1 File Offset: 0x001795E1
+		private void cboKhoNhap_SelectedIndexChanged(object sender, EventArgs e)
+		{
+			this.ModifyCommand();
+		}
+
+		// Token: 0x04001480 RID: 5248
+		private DataTable m_dtKhohuy = new DataTable();
+
+		// Token: 0x04001481 RID: 5249
+		private int statusHethan = 1;
+
+		// Token: 0x04001482 RID: 5250
+		public DataTable p_mDataPhieuNhapKho = new DataTable();
+
+		// Token: 0x04001483 RID: 5251
+		private DataTable m_dtDataPhieuChiTiet = new DataTable();
+
+		// Token: 0x04001484 RID: 5252
+		public action m_enAction = action.Insert;
+
+		// Token: 0x04001485 RID: 5253
+		public bool b_Cancel = false;
+
+		// Token: 0x04001486 RID: 5254
+		public string PerForm;
+
+		// Token: 0x04001487 RID: 5255
+		public GridEX grdList;
+
+		// Token: 0x04001488 RID: 5256
+		public string KIEU_THUOC_VT = "THUOC";
+
+		// Token: 0x04001489 RID: 5257
+		private DataTable m_PhieuDuTru = new DataTable();
+
+		// Token: 0x0400148A RID: 5258
+		public bool AllowedChanged = true;
+
+		// Token: 0x0400148B RID: 5259
+		private DataTable m_dtDataThuocKho = new DataTable();
+
+		// Token: 0x0400148E RID: 5262
+		private Label label2;
+
+		// Token: 0x04001491 RID: 5265
+		private Label label9;
+	}
+}

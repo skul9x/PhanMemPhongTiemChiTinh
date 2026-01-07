@@ -1,0 +1,43 @@
+﻿using System;
+
+namespace Aspose.Words.NS039
+{
+	// Token: 0x0200037E RID: 894
+	internal enum enum000196 : uint
+	{
+		// Token: 0x04001B49 RID: 6985
+		f00089d = 13369376U,
+		// Token: 0x04001B4A RID: 6986
+		f00089e = 15597702U,
+		// Token: 0x04001B4B RID: 6987
+		f00089f = 8913094U,
+		// Token: 0x04001B4C RID: 6988
+		f0008a0 = 6684742U,
+		// Token: 0x04001B4D RID: 6989
+		f0008a1 = 4457256U,
+		// Token: 0x04001B4E RID: 6990
+		f0008a2 = 3342344U,
+		// Token: 0x04001B4F RID: 6991
+		f0008a3 = 1114278U,
+		// Token: 0x04001B50 RID: 6992
+		f0008a4 = 12583114U,
+		// Token: 0x04001B51 RID: 6993
+		f0008a5 = 12255782U,
+		// Token: 0x04001B52 RID: 6994
+		f0008a6 = 15728673U,
+		// Token: 0x04001B53 RID: 6995
+		f0008a7 = 16452105U,
+		// Token: 0x04001B54 RID: 6996
+		f0008a8 = 5898313U,
+		// Token: 0x04001B55 RID: 6997
+		f0008a9 = 5570569U,
+		// Token: 0x04001B56 RID: 6998
+		f0008aa = 66U,
+		// Token: 0x04001B57 RID: 6999
+		f0008ab = 16711778U,
+		// Token: 0x04001B58 RID: 7000
+		f0008ac = 2147483648U,
+		// Token: 0x04001B59 RID: 7001
+		f0008ad = 1073741824U
+	}
+}

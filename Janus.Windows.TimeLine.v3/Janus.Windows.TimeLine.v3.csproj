@@ -1,0 +1,329 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C94F}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Janus.Windows.TimeLine</RootNamespace>
+    <AssemblyName>Janus.Windows.TimeLine.v3</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Design" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="a.cs" />
+    <Compile Include="AggregateFunction.cs" />
+    <Compile Include="AllowItemDrag.cs" />
+    <Compile Include="AlphaMode.cs" />
+    <Compile Include="Appearance.cs" />
+    <Compile Include="BackgroundGradientMode.cs" />
+    <Compile Include="BackgroundImageDrawMode.cs" />
+    <Compile Include="BorderStyle.cs" />
+    <Compile Include="Calendar.cs" />
+    <Compile Include="ConditionOperator.cs" />
+    <Compile Include="DailyRecurrenceMode.cs" />
+    <Compile Include="DataMemberMapping.cs" />
+    <Compile Include="Data\JNSAI.cs" />
+    <Compile Include="Data\JNSG.cs" />
+    <Compile Include="Data\JNSH.cs" />
+    <Compile Include="Data\JNSK.cs" />
+    <Compile Include="Data\JNSL.cs" />
+    <Compile Include="Data\JNSV.cs" />
+    <Compile Include="DateRange.cs" />
+    <Compile Include="DayOfWeek.cs" />
+    <Compile Include="DayOfWeekAbbreviation.cs" />
+    <Compile Include="Design\ColorSchemeConverter.cs" />
+    <Compile Include="Design\ColorSchemeEditor.cs" />
+    <Compile Include="Design\DataSourceFieldsConverter.cs" />
+    <Compile Include="Design\DataSourceFieldsEditor.cs" />
+    <Compile Include="Design\DateRangeConverter.cs" />
+    <Compile Include="Design\DateTimeConverter.cs" />
+    <Compile Include="Design\DateTimeEditor.cs" />
+    <Compile Include="Design\Designer\CollectionPage.cs" />
+    <Compile Include="Design\Designer\GeneralPage.cs" />
+    <Compile Include="Design\Designer\JNSAL.cs" />
+    <Compile Include="Design\Designer\JNSF.cs" />
+    <Compile Include="Design\Designer\JNSS.cs" />
+    <Compile Include="Design\Designer\ObjectDesigner.cs" />
+    <Compile Include="Design\Designer\TimeLineDesignerDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\Designer\TimeLineDesignerDialog.Designer.cs">
+      <DependentUpon>TimeLineDesignerDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\Designer\ToolbarOptions.cs" />
+    <Compile Include="Design\DropDownDesigner.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\DropDownDesigner.Designer.cs">
+      <DependentUpon>DropDownDesigner.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\DropDownEditor.cs" />
+    <Compile Include="Design\ExceptionConverter.cs" />
+    <Compile Include="Design\FieldConverter.cs" />
+    <Compile Include="Design\FieldEditor.cs" />
+    <Compile Include="Design\FilterConditionConverter.cs" />
+    <Compile Include="Design\FilterConditionEditor.cs" />
+    <Compile Include="Design\FlagsEnumConverter.cs" />
+    <Compile Include="Design\FlagsEnumEditor.cs" />
+    <Compile Include="Design\HourRangeConverter.cs" />
+    <Compile Include="Design\ImageEditor.cs" />
+    <Compile Include="Design\ImageIndexConverter.cs" />
+    <Compile Include="Design\ImageIndexEditor.cs" />
+    <Compile Include="Design\ImageKeyConverter.cs" />
+    <Compile Include="Design\ImageKeyEditor.cs" />
+    <Compile Include="Design\JNSAA.cs" />
+    <Compile Include="Design\JNSAD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\JNSAD.Designer.cs">
+      <DependentUpon>JNSAD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\JNSAH.cs" />
+    <Compile Include="Design\JNSAK.cs" />
+    <Compile Include="Design\JNSAR.cs" />
+    <Compile Include="Design\JNSAS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\JNSAS.Designer.cs">
+      <DependentUpon>JNSAS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\JNSJ.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\JNSJ.Designer.cs">
+      <DependentUpon>JNSJ.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\JNSR.cs" />
+    <Compile Include="Design\RecurrencePatternConverter.cs" />
+    <Compile Include="Design\RecurrencePatternEditor.cs" />
+    <Compile Include="Design\TimeLineDesigner.cs" />
+    <Compile Include="Design\TimeLineLayoutSerializer.cs" />
+    <Compile Include="DraggingItemEventArgs.cs" />
+    <Compile Include="DraggingItemEventHandler.cs" />
+    <Compile Include="DrawTimeLineAreaEventArgs.cs" />
+    <Compile Include="DrawTimeLineEventHandler.cs" />
+    <Compile Include="DroppingItemEventArgs.cs" />
+    <Compile Include="DroppingItemEventHandler.cs" />
+    <Compile Include="EditType.cs" />
+    <Compile Include="FieldCompareTarget.cs" />
+    <Compile Include="FocusZone.cs" />
+    <Compile Include="FormatMode.cs" />
+    <Compile Include="FormattingGroupRowEventArgs.cs" />
+    <Compile Include="FormattingGroupRowEventHandler.cs" />
+    <Compile Include="GetNewObjectEventArgs.cs" />
+    <Compile Include="GetNewObjectEventHandler.cs" />
+    <Compile Include="GridLines.cs" />
+    <Compile Include="GridLineStyle.cs" />
+    <Compile Include="GroupInterval.cs" />
+    <Compile Include="GroupMode.cs" />
+    <Compile Include="HideSelection.cs" />
+    <Compile Include="HorizontalScrollBar.cs" />
+    <Compile Include="IFilterCondition.cs" />
+    <Compile Include="ImageSource.cs" />
+    <Compile Include="Internal\JNSAG.cs" />
+    <Compile Include="Internal\JNSAT.cs" />
+    <Compile Include="Internal\JNSB.cs" />
+    <Compile Include="Internal\JNSI.cs" />
+    <Compile Include="Internal\JNSP.cs" />
+    <Compile Include="Internal\JNSZ.cs" />
+    <Compile Include="ItemCancelEventArgs.cs" />
+    <Compile Include="ItemCancelEventHandler.cs" />
+    <Compile Include="ItemChange.cs" />
+    <Compile Include="ItemChangeCancelEventArgs.cs" />
+    <Compile Include="ItemChangeCancelEventHandler.cs" />
+    <Compile Include="ItemChangeEventArgs.cs" />
+    <Compile Include="ItemChangeEventHandler.cs" />
+    <Compile Include="ItemDragEventArgs.cs" />
+    <Compile Include="ItemDragEventHandler.cs" />
+    <Compile Include="ItemDragType.cs" />
+    <Compile Include="ItemEventArgs.cs" />
+    <Compile Include="ItemEventHandler.cs" />
+    <Compile Include="ItemLayoutMode.cs" />
+    <Compile Include="ItemSizeMode.cs" />
+    <Compile Include="ItemsLineStyle.cs" />
+    <Compile Include="ItemToolTip.cs" />
+    <Compile Include="ItemType.cs" />
+    <Compile Include="ITimeLineObject.cs" />
+    <Compile Include="JNSA.cs" />
+    <Compile Include="JNSAB.cs" />
+    <Compile Include="JNSAC.cs" />
+    <Compile Include="JNSAE.cs" />
+    <Compile Include="JNSAF.cs" />
+    <Compile Include="JNSAJ.cs" />
+    <Compile Include="JNSAM.cs" />
+    <Compile Include="JNSAN.cs" />
+    <Compile Include="JNSAO.cs" />
+    <Compile Include="JNSAP.cs" />
+    <Compile Include="JNSC.cs" />
+    <Compile Include="JNSD.cs" />
+    <Compile Include="JNSE.cs" />
+    <Compile Include="JNSM.cs" />
+    <Compile Include="JNSN.cs" />
+    <Compile Include="JNSO.cs" />
+    <Compile Include="JNSQ.cs" />
+    <Compile Include="JNST.cs" />
+    <Compile Include="JNSU.cs" />
+    <Compile Include="JNSW.cs" />
+    <Compile Include="JNSX.cs" />
+    <Compile Include="JNSY.cs" />
+    <Compile Include="LogicalOperator.cs" />
+    <Compile Include="MouseWheelBehavior.cs" />
+    <Compile Include="ObjectName.cs" />
+    <Compile Include="OccurrenceInMonth.cs" />
+    <Compile Include="Office2007ColorScheme.cs" />
+    <Compile Include="OwnerDrawnArea.cs" />
+    <Compile Include="PersistenceMode.cs" />
+    <Compile Include="PredefinedStyle.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RecurrenceEndMode.cs" />
+    <Compile Include="RecurrenceForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RecurrenceForm.Designer.cs">
+      <DependentUpon>RecurrenceForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RecurrencePatternBase.cs" />
+    <Compile Include="RecurrenceType.cs" />
+    <Compile Include="ResourceFile.cs" />
+    <Compile Include="RowType.cs" />
+    <Compile Include="ScrollableBase.cs" />
+    <Compile Include="ScrollBars.cs" />
+    <Compile Include="ScrollBarStyle.cs" />
+    <Compile Include="ScrollBarType.cs" />
+    <Compile Include="SortOrder.cs" />
+    <Compile Include="ThemedArea.cs" />
+    <Compile Include="TimeFormat.cs" />
+    <Compile Include="TimeLine.cs" />
+    <Compile Include="TimeLineArea.cs" />
+    <Compile Include="TimeLineField.cs" />
+    <Compile Include="TimeLineFieldCollection.cs" />
+    <Compile Include="TimeLineFilterCondition.cs" />
+    <Compile Include="TimeLineFilterConditionCollection.cs" />
+    <Compile Include="TimeLineFormatCondition.cs" />
+    <Compile Include="TimeLineFormatConditionCollection.cs" />
+    <Compile Include="TimeLineFormatStyle.cs" />
+    <Compile Include="TimeLineGroup.cs" />
+    <Compile Include="TimeLineGroupCollection.cs" />
+    <Compile Include="TimeLineGroupHeaderTotal.cs" />
+    <Compile Include="TimeLineGroupHeaderTotalCollection.cs" />
+    <Compile Include="TimeLineGroupRow.cs" />
+    <Compile Include="TimeLineHourRange.cs" />
+    <Compile Include="TimeLineHourRangeCollection.cs" />
+    <Compile Include="TimeLineInterval.cs" />
+    <Compile Include="TimeLineItem.cs" />
+    <Compile Include="TimeLineItemCollection.cs" />
+    <Compile Include="TimeLineLayout.cs" />
+    <Compile Include="TimeLineLayoutCollection.cs" />
+    <Compile Include="TimeLineLayoutConverter.cs" />
+    <Compile Include="TimeLineLicenseProvider.cs" />
+    <Compile Include="TimeLinePrintDocument.cs" />
+    <Compile Include="TimeLineSelectedItemCollection.cs" />
+    <Compile Include="TimeLineStoredFilter.cs" />
+    <Compile Include="TimeLineStoredFilterCollection.cs" />
+    <Compile Include="TimeLineValueListItem.cs" />
+    <Compile Include="TimeLineValueListItemCollection.cs" />
+    <Compile Include="TimeLineVisualStyleAreas.cs" />
+    <Compile Include="TimeLineWatermarkImage.cs" />
+    <Compile Include="Timescale.cs" />
+    <Compile Include="TimescaleTiers.cs" />
+    <Compile Include="TriState.cs" />
+    <Compile Include="ValidatingItemTextEventArgs.cs" />
+    <Compile Include="ValidatingItemTextEventHandler.cs" />
+    <Compile Include="ValueListItemConverter.cs" />
+    <Compile Include="VerticalScrollBar.cs" />
+    <Compile Include="VisualStyle.cs" />
+    <Compile Include="WashMode.cs" />
+    <Compile Include="WorkingHourException.cs" />
+    <Compile Include="WorkingHourExceptionCollection.cs" />
+    <Compile Include="WorkingHourRecurrencePattern.cs" />
+    <Compile Include="WorkingHoursSchema.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Calendar.resources" />
+    <EmbeddedResource Include="Design\Designer\CollectionPage.resources" />
+    <EmbeddedResource Include="Design\Designer\GeneralPage.resources" />
+    <EmbeddedResource Include="Design\Designer\JNSAL.resources" />
+    <EmbeddedResource Include="Design\Designer\ObjectDesigner.resources" />
+    <EmbeddedResource Include="Design\Designer\TimeLineDesignerDialog.resources" />
+    <EmbeddedResource Include="Design\DropDownDesigner.resources" />
+    <EmbeddedResource Include="Design\JNSAA.resources" />
+    <EmbeddedResource Include="Design\JNSAD.resources" />
+    <EmbeddedResource Include="Design\JNSAK.resources" />
+    <EmbeddedResource Include="Design\JNSAR.resources" />
+    <EmbeddedResource Include="Design\JNSAS.resources" />
+    <EmbeddedResource Include="Design\JNSR.resources" />
+    <EmbeddedResource Include="JNSAB.resources" />
+    <EmbeddedResource Include="JNSU.resources" />
+    <EmbeddedResource Include="RecurrenceForm.resources" />
+    <EmbeddedResource Include="ResourceFile.resources" />
+    <EmbeddedResource Include="ScrollableBase.resources" />
+    <EmbeddedResource Include="TimeLine.bmp" />
+    <EmbeddedResource Include="TimeLinePrintDocument.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Janus.Data.v3\Janus.Data.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C946}</Project>
+      <Name>Janus.Data.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Windows.Common.v3\Janus.Windows.Common.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C949}</Project>
+      <Name>Janus.Windows.Common.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml\System.Xml.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A7}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

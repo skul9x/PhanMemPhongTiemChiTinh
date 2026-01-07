@@ -1,0 +1,473 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C934}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CrystalDecisions</RootNamespace>
+    <AssemblyName>CrystalDecisions.Shared</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>4096</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CrystalReports\Engine\DataSourceException.cs" />
+    <Compile Include="CrystalReports\Engine\EngineException.cs" />
+    <Compile Include="CrystalReports\Engine\EngineExceptionErrorID.cs" />
+    <Compile Include="CrystalReports\Engine\EngineExceptionUtils.cs" />
+    <Compile Include="CrystalReports\Engine\ExportException.cs" />
+    <Compile Include="CrystalReports\Engine\FormattingException.cs" />
+    <Compile Include="CrystalReports\Engine\FormulaException.cs" />
+    <Compile Include="CrystalReports\Engine\InternalException.cs" />
+    <Compile Include="CrystalReports\Engine\InvalidArgumentException.cs" />
+    <Compile Include="CrystalReports\Engine\InvalidGroupException.cs" />
+    <Compile Include="CrystalReports\Engine\LoadSaveReportException.cs" />
+    <Compile Include="CrystalReports\Engine\LogOnException.cs" />
+    <Compile Include="CrystalReports\Engine\NoReportPartsException.cs" />
+    <Compile Include="CrystalReports\Engine\OutOfLicenseException.cs" />
+    <Compile Include="CrystalReports\Engine\ParameterFieldCurrentValueException.cs" />
+    <Compile Include="CrystalReports\Engine\ParameterFieldException.cs" />
+    <Compile Include="CrystalReports\Engine\PrintException.cs" />
+    <Compile Include="CrystalReports\Engine\SubreportException.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\BITMAPFILEHEADER.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\BITMAPINFOHEADER.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFBlobFieldObjectInstance.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFBoxObjectInstance.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFChartObjectInstance.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFEmfImage.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFFieldInstanceInGridObject.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFFieldObjectInstance.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFGraphicInstance.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFGridLineInstance.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFGridLineInstances.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFGridObjectInstance.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFGridRowColumnArea.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFGridRowColumnAreas.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFGridRowColumnLabel.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFImage.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFImageObjectInstance.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFLineObjectInstance.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFMapObjectInstance.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFOlapGridSectionHeadInstance.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFOleObjectInstance.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFPageObject.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFPlaceHolderObjectInstance.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFPrinterInfo.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFReport.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFReportObjectInstance.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFReportObjectInstances.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFReportOptions.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFSectionInstance.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFSectionInstances.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFSectionObject.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFStyleSheetName.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFSubreportObjectInstance.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFTextInstanceInGridObject.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\EPFTextObjectInstance.cs" />
+    <Compile Include="CrystalReports\EPFPageObjectFactory\PageObjectFactory.cs" />
+    <Compile Include="CrystalReports\ETFTotallerTreeFactory\TotallerTreeFactory.cs" />
+    <Compile Include="CrystalReports\SCREventLog\SCREventLog.cs" />
+    <Compile Include="CrystalReports\SCREventLog\SCREventLogBase.cs" />
+    <Compile Include="CrystalReports\SCREventLog\SCREventLogDestination.cs" />
+    <Compile Include="CrystalReports\SCREventLog\SCREventSeverity.cs" />
+    <Compile Include="CrystalReports\SCREventLog\SCRJobStatus.cs" />
+    <Compile Include="CrystalReports\SCREventLog\SCRPrintEngineEventLog.cs" />
+    <Compile Include="CrystalReports\SCREventLog\SCRSepStyle.cs" />
+    <Compile Include="CrystalReports\TSLV\TSLVHeaderData.cs" />
+    <Compile Include="CrystalReports\TSLV\TSLVReader.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\Adornment.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\BlobFieldObject.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\BlobFieldObjectInstance.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\BoxObject.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\BoxObjectInstance.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\ChartObject.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\ChartObjectInstance.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\FieldFormat.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\FieldInstanceInGridObject.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\FieldObject.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\FieldObjectInstance.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\FontColor.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\GraphicObject.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\GridLine.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\GridObject.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\GridObjectInstance.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\GridRowColumnArea.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\GridRowColumnAreas.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\GridRowColumnLabel.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\ImageObjectInstance.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\LineObject.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\LineObjectInstance.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\LineObjectInstances.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\MapObject.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\MapObjectInstance.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\NumericFieldInstanceInGridObject.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\NumericFieldObjectInstance.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\ObjectFormat.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\OlapGridObjectInstance.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\OlapGridSectionHeadInstance.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\OlapSectHead.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\OleObject.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\OleObjectInstance.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\PageInfo.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\PageObject.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\PageObjects.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\Paragraph.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\ParagraphElement.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\ParagraphElements.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\Paragraphs.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\PlaceHolderObjectInstance.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\PrinterInfo.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\PropertyMapItem.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\ReportObject.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\ReportObjectInstance.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\ReportObjectInstances.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\ReportPartBookmark.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\SectionInstance.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\SectionInstances.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\SectionOptionsInstance.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\ServerErrorMessage.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\ServerGroupPathMessage.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\ServerLogonInfoHeaderMessage.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\ServerMessage.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\ServerPageNumberMessage.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\ServerPromptInfoHeaderMessage.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\ServerVersionMessage.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\StringFieldFormat.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\SubReportObject.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\SubreportObjectInstance.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\TabElement.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\TabStop.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\TabStops.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\TabUnit.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\TabUnits.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\TextElement.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\TextFieldInstanceInGridObject.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\TextFieldObjectInstance.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\TextInstanceInGridObject.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\TextLine.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\TextLines.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\TextObject.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\TextObjectInstance.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\TotallerTree.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\TotallerTreeNode.cs" />
+    <Compile Include="CrystalReports\ViewerObjectModel\TotallerTreeNodes.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Shared\AdornmentDrawingType.cs" />
+    <Compile Include="Shared\AdornmentProperty.cs" />
+    <Compile Include="Shared\AdornmentRender.cs" />
+    <Compile Include="Shared\Alignment.cs" />
+    <Compile Include="Shared\AMPMFormat.cs" />
+    <Compile Include="Shared\AreaSectionKind.cs" />
+    <Compile Include="Shared\BooleanOutputType.cs" />
+    <Compile Include="Shared\CacheKeyConstants.cs" />
+    <Compile Include="Shared\ChartDataType.cs" />
+    <Compile Include="Shared\ConnectionInfo.cs" />
+    <Compile Include="Shared\ConnectionInfoType.cs" />
+    <Compile Include="Shared\CrystalReportClientScriptManager.cs" />
+    <Compile Include="Shared\CrystalReportsException.cs" />
+    <Compile Include="Shared\CurrencySymbolFormat.cs" />
+    <Compile Include="Shared\DataSourceConnections.cs" />
+    <Compile Include="Shared\DateTimeCondition.cs" />
+    <Compile Include="Shared\DayFormat.cs" />
+    <Compile Include="Shared\DbConnectionAttributes.cs" />
+    <Compile Include="Shared\DefaultValueDisplayType.cs" />
+    <Compile Include="Shared\DefaultValueSortMethod.cs" />
+    <Compile Include="Shared\DefaultValueSortOrder.cs" />
+    <Compile Include="Shared\DiscreteOrRangeKind.cs" />
+    <Compile Include="Shared\DiskFileDestinationOptions.cs" />
+    <Compile Include="Shared\DrillDownRequestContext.cs" />
+    <Compile Include="Shared\DrillReportPartRequestContext.cs" />
+    <Compile Include="Shared\DummyPermissionAttribute.cs" />
+    <Compile Include="Shared\EncryptionManager2.cs" />
+    <Compile Include="Shared\EnterpriseReport.cs" />
+    <Compile Include="Shared\EnterpriseReportManagerProxy.cs" />
+    <Compile Include="Shared\EnumEnterpriseObjectType.cs" />
+    <Compile Include="Shared\EnumServerFileType.cs" />
+    <Compile Include="Shared\EventLogLevel.cs" />
+    <Compile Include="Shared\ExcelFormatOptions.cs" />
+    <Compile Include="Shared\ExceptionEventArgs.cs" />
+    <Compile Include="Shared\ExceptionEventHandler.cs" />
+    <Compile Include="Shared\ExchangeDestinationType.cs" />
+    <Compile Include="Shared\ExchangeFolderDestinationOptions.cs" />
+    <Compile Include="Shared\ExportDestinationOptions.cs" />
+    <Compile Include="Shared\ExportDestinationType.cs" />
+    <Compile Include="Shared\ExportFormatOptions.cs" />
+    <Compile Include="Shared\ExportFormatType.cs" />
+    <Compile Include="Shared\ExportOptions.cs" />
+    <Compile Include="Shared\ExportRequestContext.cs" />
+    <Compile Include="Shared\FieldDefinitionType.cs" />
+    <Compile Include="Shared\FieldKind.cs" />
+    <Compile Include="Shared\FieldValueType.cs" />
+    <Compile Include="Shared\FillStyle.cs" />
+    <Compile Include="Shared\FindGroupContext.cs" />
+    <Compile Include="Shared\FindTextRequestContext.cs" />
+    <Compile Include="Shared\FontColorProperty.cs" />
+    <Compile Include="Shared\GroupLevelDataRequest.cs" />
+    <Compile Include="Shared\GroupTreeStyle.cs" />
+    <Compile Include="Shared\HourFormat.cs" />
+    <Compile Include="Shared\HTMLFormatOptions.cs" />
+    <Compile Include="Shared\ICacheKeyBuilder.cs" />
+    <Compile Include="Shared\IConnectionInfo.cs" />
+    <Compile Include="Shared\ImageFormat.cs" />
+    <Compile Include="Shared\Interop\CrystalFileDialog.cs" />
+    <Compile Include="Shared\Interop\CrystalOpenFileDialog.cs" />
+    <Compile Include="Shared\Interop\ExternDll.cs" />
+    <Compile Include="Shared\Interop\NativeMethodsWindows.cs" />
+    <Compile Include="Shared\Interop\SafeNativeMethods.cs" />
+    <Compile Include="Shared\Interop\UnsafeNativeMethods.cs" />
+    <Compile Include="Shared\IParameter.cs" />
+    <Compile Include="Shared\IParameterDiscreteValue.cs" />
+    <Compile Include="Shared\IParameterField.cs" />
+    <Compile Include="Shared\IParameterRangeValue.cs" />
+    <Compile Include="Shared\IParameters.cs" />
+    <Compile Include="Shared\IParameterValue.cs" />
+    <Compile Include="Shared\IParameterValues.cs" />
+    <Compile Include="Shared\IReportComponent.cs" />
+    <Compile Include="Shared\IReportSource.cs" />
+    <Compile Include="Shared\LineSpacingType.cs" />
+    <Compile Include="Shared\LineStyle.cs" />
+    <Compile Include="Shared\LinkJoinType.cs" />
+    <Compile Include="Shared\MicrosoftMailDestinationOptions.cs" />
+    <Compile Include="Shared\MinuteFormat.cs" />
+    <Compile Include="Shared\MonthFormat.cs" />
+    <Compile Include="Shared\NameValuePair.cs" />
+    <Compile Include="Shared\NameValuePair2.cs" />
+    <Compile Include="Shared\NameValuePairs.cs" />
+    <Compile Include="Shared\NameValuePairs2.cs" />
+    <Compile Include="Shared\NegativeFormat.cs" />
+    <Compile Include="Shared\ObjectFormatProperty.cs" />
+    <Compile Include="Shared\ObjectScope.cs" />
+    <Compile Include="Shared\OpenReportMethod.cs" />
+    <Compile Include="Shared\OSVersion.cs" />
+    <Compile Include="Shared\PageMargins.cs" />
+    <Compile Include="Shared\PageRender.cs" />
+    <Compile Include="Shared\PageRequestContext.cs" />
+    <Compile Include="Shared\PaperOrientation.cs" />
+    <Compile Include="Shared\PaperSize.cs" />
+    <Compile Include="Shared\PaperSource.cs" />
+    <Compile Include="Shared\ParagraphElementKind.cs" />
+    <Compile Include="Shared\ParameterDiscreteValue.cs" />
+    <Compile Include="Shared\ParameterField.cs" />
+    <Compile Include="Shared\ParameterFields.cs" />
+    <Compile Include="Shared\ParameterFieldUsage.cs" />
+    <Compile Include="Shared\ParameterRangeValue.cs" />
+    <Compile Include="Shared\ParameterType.cs" />
+    <Compile Include="Shared\ParameterValue.cs" />
+    <Compile Include="Shared\ParameterValueKind.cs" />
+    <Compile Include="Shared\ParameterValues.cs" />
+    <Compile Include="Shared\PdfRtfWordFormatOptions.cs" />
+    <Compile Include="Shared\PlaceHolderType.cs" />
+    <Compile Include="Shared\PrinterDuplex.cs" />
+    <Compile Include="Shared\PromptingRequestInfo.cs" />
+    <Compile Include="Shared\RangeBoundType.cs" />
+    <Compile Include="Shared\RemoteReportProxy.cs" />
+    <Compile Include="Shared\RemoteReportProxyBase.cs" />
+    <Compile Include="Shared\ReportComponentBase.cs" />
+    <Compile Include="Shared\ReportComponentFactory.cs" />
+    <Compile Include="Shared\ReportFileFormat.cs" />
+    <Compile Include="Shared\ReportInfo.cs" />
+    <Compile Include="Shared\ReportManagerRequest.cs" />
+    <Compile Include="Shared\ReportManagerResponse.cs" />
+    <Compile Include="Shared\ReportMappingHandler.cs" />
+    <Compile Include="Shared\ReportObjectInstanceKind.cs" />
+    <Compile Include="Shared\ReportObjectKind.cs" />
+    <Compile Include="Shared\ReportPageRequestContext.cs" />
+    <Compile Include="Shared\ReportPartBookmarkType.cs" />
+    <Compile Include="Shared\ReportPartID.cs" />
+    <Compile Include="Shared\ReportPartIDs.cs" />
+    <Compile Include="Shared\ReportPartIDsHolder.cs" />
+    <Compile Include="Shared\ReportPartNavigationRequest.cs" />
+    <Compile Include="Shared\ReportPartNavigationResult.cs" />
+    <Compile Include="Shared\ReportPartNodeID.cs" />
+    <Compile Include="Shared\ReportPartRequestContext.cs" />
+    <Compile Include="Shared\ReportPartRequestContextBase.cs" />
+    <Compile Include="Shared\ReportServiceVersionHeader.cs" />
+    <Compile Include="Shared\ReportSourceBase.cs" />
+    <Compile Include="Shared\ReportSourceBinaryConverter.cs" />
+    <Compile Include="Shared\ReportStateInfo.cs" />
+    <Compile Include="Shared\RequestContext.cs" />
+    <Compile Include="Shared\RequestErrorInfo.cs" />
+    <Compile Include="Shared\ResponseContext.cs" />
+    <Compile Include="Shared\RoundingFormat.cs" />
+    <Compile Include="Shared\RunningTotalCondition.cs" />
+    <Compile Include="Shared\SearchDirection.cs" />
+    <Compile Include="Shared\SecondFormat.cs" />
+    <Compile Include="Shared\SectionOptionsProperty.cs" />
+    <Compile Include="Shared\ServerFileReport.cs" />
+    <Compile Include="Shared\ServerFileReportManagerProxy.cs" />
+    <Compile Include="Shared\ServerMessageKind.cs" />
+    <Compile Include="Shared\SharedSys.cs" />
+    <Compile Include="Shared\SharedSysCategoryAttribute.cs" />
+    <Compile Include="Shared\SharedSysDescriptionAttribute.cs" />
+    <Compile Include="Shared\SharedSysDisplayNameAttribute.cs" />
+    <Compile Include="Shared\SharedUtils.cs" />
+    <Compile Include="Shared\SimpleStyle.cs" />
+    <Compile Include="Shared\SortDirection.cs" />
+    <Compile Include="Shared\SortFieldType.cs" />
+    <Compile Include="Shared\SpecialVarType.cs" />
+    <Compile Include="Shared\SubreportContext.cs" />
+    <Compile Include="Shared\SummaryOperation.cs" />
+    <Compile Include="Shared\TableLogOnInfo.cs" />
+    <Compile Include="Shared\TableLogOnInfos.cs" />
+    <Compile Include="Shared\TimeBase.cs" />
+    <Compile Include="Shared\ToolbarStyle.cs" />
+    <Compile Include="Shared\TotallerNodeID.cs" />
+    <Compile Include="Shared\TotallerNodeIDs.cs" />
+    <Compile Include="Shared\TotallerRequestContext.cs" />
+    <Compile Include="Shared\TwipPoint.cs" />
+    <Compile Include="Shared\TwipRect.cs" />
+    <Compile Include="Shared\TwipSize.cs" />
+    <Compile Include="Shared\ValueOptions.cs" />
+    <Compile Include="Shared\YearFormat.cs" />
+    <Compile Include="Web\HtmlReportRender\AdornmentManager.cs" />
+    <Compile Include="Web\HtmlReportRender\AfterRenderContentEvent.cs" />
+    <Compile Include="Web\HtmlReportRender\AfterRenderContentEventHandler.cs" />
+    <Compile Include="Web\HtmlReportRender\AfterRenderEvent.cs" />
+    <Compile Include="Web\HtmlReportRender\AfterRenderEventHandler.cs" />
+    <Compile Include="Web\HtmlReportRender\AfterRenderObjectEvent.cs" />
+    <Compile Include="Web\HtmlReportRender\AfterRenderObjectEventHandler.cs" />
+    <Compile Include="Web\HtmlReportRender\AfterRenderReportObjectTagEventHandler.cs" />
+    <Compile Include="Web\HtmlReportRender\BeforeCloseReportObjectTagEventHandler.cs" />
+    <Compile Include="Web\HtmlReportRender\BeforeRenderContentEvent.cs" />
+    <Compile Include="Web\HtmlReportRender\BeforeRenderContentEventHandler.cs" />
+    <Compile Include="Web\HtmlReportRender\BeforeRenderDrilldownEvent.cs" />
+    <Compile Include="Web\HtmlReportRender\BeforeRenderDrilldownEventHandler.cs" />
+    <Compile Include="Web\HtmlReportRender\BeforeRenderEvent.cs" />
+    <Compile Include="Web\HtmlReportRender\BeforeRenderEventHandler.cs" />
+    <Compile Include="Web\HtmlReportRender\BeforeRenderObjectEvent.cs" />
+    <Compile Include="Web\HtmlReportRender\BeforeRenderObjectEventHandler.cs" />
+    <Compile Include="Web\HtmlReportRender\BeforeRenderObjectTagEvent.cs" />
+    <Compile Include="Web\HtmlReportRender\BeforeRenderObjectTagEventHandler.cs" />
+    <Compile Include="Web\HtmlReportRender\BeforeRenderReportObjectTagEventHandler.cs" />
+    <Compile Include="Web\HtmlReportRender\BeforeRenderReportPartBookmarkEvent.cs" />
+    <Compile Include="Web\HtmlReportRender\BeforeRenderReportPartBookmarkEventHandler.cs" />
+    <Compile Include="Web\HtmlReportRender\BoxObjectRender.cs" />
+    <Compile Include="Web\HtmlReportRender\ButtonType.cs" />
+    <Compile Include="Web\HtmlReportRender\CrystalHtml32TextWriter.cs" />
+    <Compile Include="Web\HtmlReportRender\CrystalHtml40TextWriter.cs" />
+    <Compile Include="Web\HtmlReportRender\CrystalHtmlTextWriter.cs" />
+    <Compile Include="Web\HtmlReportRender\DatabaseLogonRenderer.cs" />
+    <Compile Include="Web\HtmlReportRender\FieldObjectRender.cs" />
+    <Compile Include="Web\HtmlReportRender\FontColorManager.cs" />
+    <Compile Include="Web\HtmlReportRender\GraphObjectRender.cs" />
+    <Compile Include="Web\HtmlReportRender\GridObjectRender.cs" />
+    <Compile Include="Web\HtmlReportRender\GridObjectRender32.cs" />
+    <Compile Include="Web\HtmlReportRender\GridTableCell32.cs" />
+    <Compile Include="Web\HtmlReportRender\GroupTreeNodeRender.cs" />
+    <Compile Include="Web\HtmlReportRender\HtmlOutputSchema.cs" />
+    <Compile Include="Web\HtmlReportRender\ImageObjectRender.cs" />
+    <Compile Include="Web\HtmlReportRender\LineObjectRender.cs" />
+    <Compile Include="Web\HtmlReportRender\NotOnDisplayGroupTreeNodeRender.cs" />
+    <Compile Include="Web\HtmlReportRender\NumericFieldObjectRender.cs" />
+    <Compile Include="Web\HtmlReportRender\OlapGridObjectRender.cs" />
+    <Compile Include="Web\HtmlReportRender\OlapGridObjectRender32.cs" />
+    <Compile Include="Web\HtmlReportRender\OnDisplayGroupTreeNodeRender.cs" />
+    <Compile Include="Web\HtmlReportRender\OnRenderScriptEvent.cs" />
+    <Compile Include="Web\HtmlReportRender\OnRenderScriptEventHandler.cs" />
+    <Compile Include="Web\HtmlReportRender\OnRenderStyleEvent.cs" />
+    <Compile Include="Web\HtmlReportRender\OnRenderStyleEventHandler.cs" />
+    <Compile Include="Web\HtmlReportRender\PageGraphObjectRender.cs" />
+    <Compile Include="Web\HtmlReportRender\PageLayoutTable32.cs" />
+    <Compile Include="Web\HtmlReportRender\PageRender.cs" />
+    <Compile Include="Web\HtmlReportRender\PageRender32.cs" />
+    <Compile Include="Web\HtmlReportRender\PageSubreportObjectRender.cs" />
+    <Compile Include="Web\HtmlReportRender\PageTableCell32.cs" />
+    <Compile Include="Web\HtmlReportRender\PageTableCells32.cs" />
+    <Compile Include="Web\HtmlReportRender\PageTableColumn32.cs" />
+    <Compile Include="Web\HtmlReportRender\PageTableColumns32.cs" />
+    <Compile Include="Web\HtmlReportRender\PageTableElement32.cs" />
+    <Compile Include="Web\HtmlReportRender\PageTableElements32.cs" />
+    <Compile Include="Web\HtmlReportRender\PageTableRow32.cs" />
+    <Compile Include="Web\HtmlReportRender\PageTableRows32.cs" />
+    <Compile Include="Web\HtmlReportRender\ParameterFieldsRenderer.cs" />
+    <Compile Include="Web\HtmlReportRender\ParameterValueParser.cs" />
+    <Compile Include="Web\HtmlReportRender\PartGraphObjectRender.cs" />
+    <Compile Include="Web\HtmlReportRender\PartsRender.cs" />
+    <Compile Include="Web\HtmlReportRender\RenderDetailTagEvent.cs" />
+    <Compile Include="Web\HtmlReportRender\RenderDetailTagEventHandler.cs" />
+    <Compile Include="Web\HtmlReportRender\RenderEventArgsBase.cs" />
+    <Compile Include="Web\HtmlReportRender\ReportContentRender.cs" />
+    <Compile Include="Web\HtmlReportRender\ReportGroupTreeRender.cs" />
+    <Compile Include="Web\HtmlReportRender\ReportObjectRender.cs" />
+    <Compile Include="Web\HtmlReportRender\ReportPageRender.cs" />
+    <Compile Include="Web\HtmlReportRender\ReportPartsRender.cs" />
+    <Compile Include="Web\HtmlReportRender\ReportRenderBase.cs" />
+    <Compile Include="Web\HtmlReportRender\SectionRender.cs" />
+    <Compile Include="Web\HtmlReportRender\StyleKind.cs" />
+    <Compile Include="Web\HtmlReportRender\StyleManagerBase.cs" />
+    <Compile Include="Web\HtmlReportRender\StyleSheetManager.cs" />
+    <Compile Include="Web\HtmlReportRender\SubreportObjectRender.cs" />
+    <Compile Include="Web\HtmlReportRender\SubreportObjectRender32.cs" />
+    <Compile Include="Web\HtmlReportRender\SubreportPageRender.cs" />
+    <Compile Include="Web\HtmlReportRender\TableCell32.cs" />
+    <Compile Include="Web\HtmlReportRender\TextFieldObjectRender.cs" />
+    <Compile Include="Web\HtmlReportRender\TextObjectRender.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Shared\report.bmp" />
+    <EmbeddedResource Include="Shared\SharedSys.resources" />
+    <EmbeddedResource Include="ver.res" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Web\System.Web.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A4}</Project>
+      <Name>System.Web</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml\System.Xml.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A7}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

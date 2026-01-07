@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C95B}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Leadtools.Forms</RootNamespace>
+    <AssemblyName>Leadtools.Forms</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="-Module-.cs" />
+    <Compile Include="Common\Resources\Strings.cs" />
+    <Compile Include="DotfuscatorAttribute.cs" />
+    <Compile Include="ExpectedArea.cs" />
+    <Compile Include="FormProgressCallback.cs" />
+    <Compile Include="FormsPageType.cs" />
+    <Compile Include="FormsRecognitionMethod.cs" />
+    <Compile Include="FormsTradeoffMode.cs" />
+    <Compile Include="Internal\FormProgressCallbackHelper.cs" />
+    <Compile Include="Internal\FormsResources.cs" />
+    <Compile Include="Internal\LEADEnumDescConverter.cs" />
+    <Compile Include="Internal\LEADLogicalRectangleConverter.cs" />
+    <Compile Include="Internal\LEADPropertyOrderAttribute.cs" />
+    <Compile Include="Internal\LEADPropertyOrderPair.cs" />
+    <Compile Include="Internal\LEADPropertySorter.cs" />
+    <Compile Include="Internal\LEADRasterColorConverter.cs" />
+    <Compile Include="Internal\StringHelper.cs" />
+    <Compile Include="Internal\XmlHelper.cs" />
+    <Compile Include="LeadtoolsObfuscationClass.cs" />
+    <Compile Include="LineAlignmentEntity.cs" />
+    <Compile Include="LineAlignmentEntityList.cs" />
+    <Compile Include="LogicalLength.cs" />
+    <Compile Include="LogicalPoint.cs" />
+    <Compile Include="LogicalRectangle.cs" />
+    <Compile Include="LogicalSize.cs" />
+    <Compile Include="LogicalUnit.cs" />
+    <Compile Include="LogicalUnitConverter.cs" />
+    <Compile Include="LT_VersionNumber.cs" />
+    <Compile Include="OcrLineInfo.cs" />
+    <Compile Include="PageAlignment.cs" />
+    <Compile Include="PageProgressCallback.cs" />
+    <Compile Include="PageProgressCallbackData.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RegionShifts.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Common\Resources\Strings.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Leadtools\Leadtools.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C95A}</Project>
+      <Name>Leadtools</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml\System.Xml.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A7}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,67 @@
+﻿using System;
+
+namespace MySql.Data.MySqlClient
+{
+	// Token: 0x02000010 RID: 16
+	internal enum DBCmd : byte
+	{
+		// Token: 0x0400007C RID: 124
+		SLEEP,
+		// Token: 0x0400007D RID: 125
+		QUIT,
+		// Token: 0x0400007E RID: 126
+		INIT_DB,
+		// Token: 0x0400007F RID: 127
+		QUERY,
+		// Token: 0x04000080 RID: 128
+		FIELD_LIST,
+		// Token: 0x04000081 RID: 129
+		CREATE_DB,
+		// Token: 0x04000082 RID: 130
+		DROP_DB,
+		// Token: 0x04000083 RID: 131
+		RELOAD,
+		// Token: 0x04000084 RID: 132
+		SHUTDOWN,
+		// Token: 0x04000085 RID: 133
+		STATISTICS,
+		// Token: 0x04000086 RID: 134
+		PROCESS_INFO,
+		// Token: 0x04000087 RID: 135
+		CONNECT,
+		// Token: 0x04000088 RID: 136
+		PROCESS_KILL,
+		// Token: 0x04000089 RID: 137
+		DEBUG,
+		// Token: 0x0400008A RID: 138
+		PING,
+		// Token: 0x0400008B RID: 139
+		TIME,
+		// Token: 0x0400008C RID: 140
+		DELAYED_INSERT,
+		// Token: 0x0400008D RID: 141
+		CHANGE_USER,
+		// Token: 0x0400008E RID: 142
+		BINLOG_DUMP,
+		// Token: 0x0400008F RID: 143
+		TABLE_DUMP,
+		// Token: 0x04000090 RID: 144
+		CONNECT_OUT,
+		// Token: 0x04000091 RID: 145
+		REGISTER_SLAVE,
+		// Token: 0x04000092 RID: 146
+		PREPARE,
+		// Token: 0x04000093 RID: 147
+		EXECUTE,
+		// Token: 0x04000094 RID: 148
+		LONG_DATA,
+		// Token: 0x04000095 RID: 149
+		CLOSE_STMT,
+		// Token: 0x04000096 RID: 150
+		RESET_STMT,
+		// Token: 0x04000097 RID: 151
+		SET_OPTION,
+		// Token: 0x04000098 RID: 152
+		FETCH
+	}
+}

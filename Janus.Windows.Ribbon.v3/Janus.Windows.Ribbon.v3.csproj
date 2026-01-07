@@ -1,0 +1,356 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C94D}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Janus.Windows.Ribbon</RootNamespace>
+    <AssemblyName>Janus.Windows.Ribbon.v3</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Design" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="a.cs" />
+    <Compile Include="BoxStyle.cs" />
+    <Compile Include="BuiltInTextList.cs" />
+    <Compile Include="ButtonCommand.cs" />
+    <Compile Include="ButtonGroup.cs" />
+    <Compile Include="CheckBoxCommand.cs" />
+    <Compile Include="ComboBoxCommand.cs" />
+    <Compile Include="CommandBase.cs" />
+    <Compile Include="CommandBox.cs" />
+    <Compile Include="CommandCancelEventArgs.cs" />
+    <Compile Include="CommandCancelEventHandler.cs" />
+    <Compile Include="CommandCloseReason.cs" />
+    <Compile Include="CommandCollection.cs" />
+    <Compile Include="CommandEventArgs.cs" />
+    <Compile Include="CommandEventHandler.cs" />
+    <Compile Include="CommandMergeType.cs" />
+    <Compile Include="CommandSizeStyle.cs" />
+    <Compile Include="CommandStyle.cs" />
+    <Compile Include="CommandType.cs" />
+    <Compile Include="ContainerControlCommand.cs" />
+    <Compile Include="ControlBoxDoubleClickAction.cs" />
+    <Compile Include="ControlBoxMenu.cs" />
+    <Compile Include="ControlBoxPanelType.cs" />
+    <Compile Include="ControlCollection.cs" />
+    <Compile Include="CustomizeCommandButton.cs" />
+    <Compile Include="CustomizeCommandClickEventArgs.cs" />
+    <Compile Include="CustomizeCommandClickEventHandler.cs" />
+    <Compile Include="Design\ContextMenuConverter.cs" />
+    <Compile Include="Design\ControlEditor.cs" />
+    <Compile Include="Design\ControlsEditor.cs" />
+    <Compile Include="Design\ImageEditor.cs" />
+    <Compile Include="Design\ImageIndexConverter.cs" />
+    <Compile Include="Design\ImageIndexEditor.cs" />
+    <Compile Include="Design\ImageKeyConverter.cs" />
+    <Compile Include="Design\ImageKeyEditor.cs" />
+    <Compile Include="Design\JNSAA.cs" />
+    <Compile Include="Design\JNSAB.cs" />
+    <Compile Include="Design\JNSAC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\JNSAC.Designer.cs">
+      <DependentUpon>JNSAC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\JNSAJ.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\JNSAJ.Designer.cs">
+      <DependentUpon>JNSAJ.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\JNSAK.cs" />
+    <Compile Include="Design\JNSAQ.cs" />
+    <Compile Include="Design\JNSAR.cs" />
+    <Compile Include="Design\JNSAT.cs" />
+    <Compile Include="Design\JNSBF.cs" />
+    <Compile Include="Design\JNSBG.cs" />
+    <Compile Include="Design\JNSBM.cs" />
+    <Compile Include="Design\JNSBP.cs" />
+    <Compile Include="Design\JNSBQ.cs" />
+    <Compile Include="Design\JNSCJ.cs" />
+    <Compile Include="Design\JNSCK.cs" />
+    <Compile Include="Design\JNSCR.cs" />
+    <Compile Include="Design\JNSCZ.cs" />
+    <Compile Include="Design\JNSDA.cs" />
+    <Compile Include="Design\JNSDC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\JNSDC.Designer.cs">
+      <DependentUpon>JNSDC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\JNSDJ.cs" />
+    <Compile Include="Design\JNSDK.cs" />
+    <Compile Include="Design\JNSM.cs" />
+    <Compile Include="Design\JNSN.cs" />
+    <Compile Include="Design\JNSO.cs" />
+    <Compile Include="Design\JNSV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\JNSV.Designer.cs">
+      <DependentUpon>JNSV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\JNSY.cs" />
+    <Compile Include="Design\JNSZ.cs" />
+    <Compile Include="Design\LargeImageIndexEditor.cs" />
+    <Compile Include="Design\LargeImageKeyEditor.cs" />
+    <Compile Include="Design\ObjectTypeDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\ObjectTypeDialog.Designer.cs">
+      <DependentUpon>ObjectTypeDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\ObjectTypeEditor.cs" />
+    <Compile Include="Design\OfficeFormAdornerDesigner.cs" />
+    <Compile Include="Design\RibbonDesigner.cs" />
+    <Compile Include="Design\StatusBarDesigner.cs" />
+    <Compile Include="Design\ToolbarOptions.cs" />
+    <Compile Include="DropDownButtonStyle.cs" />
+    <Compile Include="DropDownClosingEventArgs.cs" />
+    <Compile Include="DropDownClosingEventHandler.cs" />
+    <Compile Include="DropDownCommand.cs" />
+    <Compile Include="DropDownResizeMode.cs" />
+    <Compile Include="Gallery.cs" />
+    <Compile Include="GalleryItem.cs" />
+    <Compile Include="GalleryItemCollection.cs" />
+    <Compile Include="GalleryItemType.cs" />
+    <Compile Include="HitTest.cs" />
+    <Compile Include="JNSA.cs" />
+    <Compile Include="JNSAD.cs" />
+    <Compile Include="JNSAE.cs" />
+    <Compile Include="JNSAF.cs" />
+    <Compile Include="JNSAG.cs" />
+    <Compile Include="JNSAH.cs" />
+    <Compile Include="JNSAL.cs" />
+    <Compile Include="JNSAM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="JNSAM.Designer.cs">
+      <DependentUpon>JNSAM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="JNSAN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="JNSAN.Designer.cs">
+      <DependentUpon>JNSAN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="JNSAO.cs" />
+    <Compile Include="JNSAP.cs" />
+    <Compile Include="JNSAS.cs" />
+    <Compile Include="JNSAU.cs" />
+    <Compile Include="JNSAV.cs" />
+    <Compile Include="JNSAW.cs" />
+    <Compile Include="JNSAX.cs" />
+    <Compile Include="JNSAY.cs" />
+    <Compile Include="JNSAZ.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="JNSAZ.Designer.cs">
+      <DependentUpon>JNSAZ.cs</DependentUpon>
+    </Compile>
+    <Compile Include="JNSB.cs" />
+    <Compile Include="JNSBA.cs" />
+    <Compile Include="JNSBB.cs" />
+    <Compile Include="JNSBC.cs" />
+    <Compile Include="JNSBD.cs" />
+    <Compile Include="JNSBE.cs" />
+    <Compile Include="JNSBH.cs" />
+    <Compile Include="JNSBI.cs" />
+    <Compile Include="JNSBJ.cs" />
+    <Compile Include="JNSBK.cs" />
+    <Compile Include="JNSBL.cs" />
+    <Compile Include="JNSBN.cs" />
+    <Compile Include="JNSBO.cs" />
+    <Compile Include="JNSBR.cs" />
+    <Compile Include="JNSBS.cs" />
+    <Compile Include="JNSBT.cs" />
+    <Compile Include="JNSBU.cs" />
+    <Compile Include="JNSBV.cs" />
+    <Compile Include="JNSBW.cs" />
+    <Compile Include="JNSBX.cs" />
+    <Compile Include="JNSBY.cs" />
+    <Compile Include="JNSBZ.cs" />
+    <Compile Include="JNSC.cs" />
+    <Compile Include="JNSCA.cs" />
+    <Compile Include="JNSCB.cs" />
+    <Compile Include="JNSCC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="JNSCC.Designer.cs">
+      <DependentUpon>JNSCC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="JNSCD.cs" />
+    <Compile Include="JNSCE.cs" />
+    <Compile Include="JNSCF.cs" />
+    <Compile Include="JNSCG.cs" />
+    <Compile Include="JNSCH.cs" />
+    <Compile Include="JNSCI.cs" />
+    <Compile Include="JNSCL.cs" />
+    <Compile Include="JNSCM.cs" />
+    <Compile Include="JNSCN.cs" />
+    <Compile Include="JNSCO.cs" />
+    <Compile Include="JNSCP.cs" />
+    <Compile Include="JNSCQ.cs" />
+    <Compile Include="JNSCS.cs" />
+    <Compile Include="JNSCT.cs" />
+    <Compile Include="JNSCU.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="JNSCU.Designer.cs">
+      <DependentUpon>JNSCU.cs</DependentUpon>
+    </Compile>
+    <Compile Include="JNSCV.cs" />
+    <Compile Include="JNSCW.cs" />
+    <Compile Include="JNSCX.cs" />
+    <Compile Include="JNSCY.cs" />
+    <Compile Include="JNSD.cs" />
+    <Compile Include="JNSDB.cs" />
+    <Compile Include="JNSDD.cs" />
+    <Compile Include="JNSDE.cs" />
+    <Compile Include="JNSDF.cs" />
+    <Compile Include="JNSDG.cs" />
+    <Compile Include="JNSDH.cs" />
+    <Compile Include="JNSDI.cs" />
+    <Compile Include="JNSDL.cs" />
+    <Compile Include="JNSDM.cs" />
+    <Compile Include="JNSDN.cs" />
+    <Compile Include="JNSDO.cs" />
+    <Compile Include="JNSE.cs" />
+    <Compile Include="JNSF.cs" />
+    <Compile Include="JNSG.cs" />
+    <Compile Include="JNSH.cs" />
+    <Compile Include="JNSI.cs" />
+    <Compile Include="JNSJ.cs" />
+    <Compile Include="JNSK.cs" />
+    <Compile Include="JNSL.cs" />
+    <Compile Include="JNSP.cs" />
+    <Compile Include="JNSQ.cs" />
+    <Compile Include="JNSR.cs" />
+    <Compile Include="JNSS.cs" />
+    <Compile Include="JNST.cs" />
+    <Compile Include="JNSU.cs" />
+    <Compile Include="JNSW.cs" />
+    <Compile Include="JNSX.cs" />
+    <Compile Include="LabelCommand.cs" />
+    <Compile Include="MdiListCommand.cs" />
+    <Compile Include="Office2007ColorScheme.cs" />
+    <Compile Include="OfficeFormAdorner.cs" />
+    <Compile Include="PanelBehavior.cs" />
+    <Compile Include="PopupMenuType.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="QuickAccessPosition.cs" />
+    <Compile Include="QuickAccessVisibility.cs" />
+    <Compile Include="ResourceFile.cs" />
+    <Compile Include="Ribbon.cs" />
+    <Compile Include="RibbonBuiltInText.cs" />
+    <Compile Include="RibbonContextMenu.cs" />
+    <Compile Include="RibbonContextualTab.cs" />
+    <Compile Include="RibbonContextualTabCollection.cs" />
+    <Compile Include="RibbonForegroundStyle.cs" />
+    <Compile Include="RibbonGroup.cs" />
+    <Compile Include="RibbonGroupCollection.cs" />
+    <Compile Include="RibbonLayout.cs" />
+    <Compile Include="RibbonLayoutCollection.cs" />
+    <Compile Include="RibbonLayoutConverter.cs" />
+    <Compile Include="RibbonLayoutSerializer.cs" />
+    <Compile Include="RibbonLicenseProvider.cs" />
+    <Compile Include="RibbonStatusBar.cs" />
+    <Compile Include="RibbonTab.cs" />
+    <Compile Include="RibbonTabCollection.cs" />
+    <Compile Include="ScrollBarType.cs" />
+    <Compile Include="SeparatorCommand.cs" />
+    <Compile Include="StatusBarPanel.cs" />
+    <Compile Include="StatusBarPanelType.cs" />
+    <Compile Include="TabCancelEventArgs.cs" />
+    <Compile Include="TabCancelEventHandler.cs" />
+    <Compile Include="TabEventArgs.cs" />
+    <Compile Include="TabEventHandler.cs" />
+    <Compile Include="TextBoxCommand.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Design\JNSAA.resources" />
+    <EmbeddedResource Include="Design\JNSAC.resources" />
+    <EmbeddedResource Include="Design\JNSAJ.resources" />
+    <EmbeddedResource Include="Design\JNSAK.resources" />
+    <EmbeddedResource Include="Design\JNSAT.resources" />
+    <EmbeddedResource Include="Design\JNSBF.resources" />
+    <EmbeddedResource Include="Design\JNSBQ.resources" />
+    <EmbeddedResource Include="Design\JNSCR.resources" />
+    <EmbeddedResource Include="Design\JNSDC.resources" />
+    <EmbeddedResource Include="Design\JNSO.resources" />
+    <EmbeddedResource Include="Design\JNSV.resources" />
+    <EmbeddedResource Include="Design\ObjectTypeDialog.resources" />
+    <EmbeddedResource Include="JNSG.resources" />
+    <EmbeddedResource Include="OfficeFormAdorner.bmp" />
+    <EmbeddedResource Include="ResourceFile.resources" />
+    <EmbeddedResource Include="Ribbon.bmp" />
+    <EmbeddedResource Include="Ribbon.resources" />
+    <EmbeddedResource Include="RibbonContextMenu.bmp" />
+    <EmbeddedResource Include="RibbonStatusBar.bmp" />
+    <EmbeddedResource Include="RibbonStatusBar.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Janus.Windows.Common.v3\Janus.Windows.Common.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C949}</Project>
+      <Name>Janus.Windows.Common.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Windows.UI.v3\Janus.Windows.UI.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C950}</Project>
+      <Name>Janus.Windows.UI.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml\System.Xml.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A7}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

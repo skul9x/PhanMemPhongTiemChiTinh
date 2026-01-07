@@ -1,0 +1,392 @@
+﻿namespace VNS.HIS.UI.Baocao
+{
+	// Token: 0x02000016 RID: 22
+	public partial class frm_baocaodoanhthutiencls : global::System.Windows.Forms.Form
+	{
+		// Token: 0x0600013B RID: 315 RVA: 0x00022014 File Offset: 0x00020214
+		protected override void Dispose(bool disposing)
+		{
+			if (disposing && this.components != null)
+			{
+				this.components.Dispose();
+			}
+			base.Dispose(disposing);
+		}
+
+		// Token: 0x0600013C RID: 316 RVA: 0x0002204C File Offset: 0x0002024C
+		private void InitializeComponent()
+		{
+			this.components = new global::System.ComponentModel.Container();
+			global::System.ComponentModel.ComponentResourceManager componentResourceManager = new global::System.ComponentModel.ComponentResourceManager(typeof(global::VNS.HIS.UI.Baocao.frm_baocaodoanhthutiencls));
+			global::Janus.Windows.EditControls.UIComboBoxItem uicomboBoxItem = new global::Janus.Windows.EditControls.UIComboBoxItem();
+			global::Janus.Windows.EditControls.UIComboBoxItem uicomboBoxItem2 = new global::Janus.Windows.EditControls.UIComboBoxItem();
+			global::Janus.Windows.EditControls.UIComboBoxItem uicomboBoxItem3 = new global::Janus.Windows.EditControls.UIComboBoxItem();
+			global::Janus.Windows.GridEX.GridEXLayout gridEXLayout = new global::Janus.Windows.GridEX.GridEXLayout();
+			global::Janus.Windows.GridEX.GridEXLayout gridEXLayout2 = new global::Janus.Windows.GridEX.GridEXLayout();
+			this.cmdExportToExcel = new global::Janus.Windows.EditControls.UIButton();
+			this.dtNgayInPhieu = new global::Janus.Windows.CalendarCombo.CalendarCombo();
+			this.label3 = new global::System.Windows.Forms.Label();
+			this.cmdInPhieuXN = new global::Janus.Windows.EditControls.UIButton();
+			this.cmdExit = new global::Janus.Windows.EditControls.UIButton();
+			this.saveFileDialog1 = new global::System.Windows.Forms.SaveFileDialog();
+			this.gridEXExporter1 = new global::Janus.Windows.GridEX.Export.GridEXExporter(this.components);
+			this.printDialog1 = new global::System.Windows.Forms.PrintDialog();
+			this.baocaO_TIEUDE1 = new global::VNS.HIS.UI.FORMs.BAOCAO.BHYT.UserControls.BAOCAO_TIEUDE();
+			this.uiGroupBox2 = new global::Janus.Windows.EditControls.UIGroupBox();
+			this.cboLoaidichvu = new global::Janus.Windows.EditControls.UIComboBox();
+			this.label2 = new global::System.Windows.Forms.Label();
+			this.chkChitiet = new global::Janus.Windows.EditControls.UICheckBox();
+			this.panel1 = new global::System.Windows.Forms.Panel();
+			this.grdChitiet = new global::Janus.Windows.GridEX.GridEX();
+			this.grdList = new global::Janus.Windows.GridEX.GridEX();
+			this.cboKhoa = new global::Janus.Windows.EditControls.UIComboBox();
+			this.label4 = new global::System.Windows.Forms.Label();
+			this.cboNhanvien = new global::Janus.Windows.EditControls.UIComboBox();
+			this.label8 = new global::System.Windows.Forms.Label();
+			this.cboDoituongKCB = new global::Janus.Windows.EditControls.UIComboBox();
+			this.label1 = new global::System.Windows.Forms.Label();
+			this.dtToDate = new global::Janus.Windows.CalendarCombo.CalendarCombo();
+			this.dtFromDate = new global::Janus.Windows.CalendarCombo.CalendarCombo();
+			this.chkByDate = new global::Janus.Windows.EditControls.UICheckBox();
+			((global::System.ComponentModel.ISupportInitialize)this.uiGroupBox2).BeginInit();
+			this.uiGroupBox2.SuspendLayout();
+			this.panel1.SuspendLayout();
+			((global::System.ComponentModel.ISupportInitialize)this.grdChitiet).BeginInit();
+			((global::System.ComponentModel.ISupportInitialize)this.grdList).BeginInit();
+			base.SuspendLayout();
+			this.cmdExportToExcel.Anchor = (global::System.Windows.Forms.AnchorStyles.Bottom | global::System.Windows.Forms.AnchorStyles.Left);
+			this.cmdExportToExcel.Font = new global::System.Drawing.Font("Arial", 9f);
+			this.cmdExportToExcel.Image = (global::System.Drawing.Image)componentResourceManager.GetObject("cmdExportToExcel.Image");
+			this.cmdExportToExcel.ImageSize = new global::System.Drawing.Size(24, 24);
+			this.cmdExportToExcel.Location = new global::System.Drawing.Point(364, 530);
+			this.cmdExportToExcel.Name = "cmdExportToExcel";
+			this.cmdExportToExcel.Size = new global::System.Drawing.Size(133, 30);
+			this.cmdExportToExcel.TabIndex = 91;
+			this.cmdExportToExcel.Text = "Xuất Excel";
+			this.cmdExportToExcel.ToolTipText = "Bạn nhấn nút in phiếu để thực hiện in phiếu xét nghiệm cho bệnh nhân";
+			this.cmdExportToExcel.Click += new global::System.EventHandler(this.cmdExportToExcel_Click);
+			this.dtNgayInPhieu.Anchor = (global::System.Windows.Forms.AnchorStyles.Bottom | global::System.Windows.Forms.AnchorStyles.Left);
+			this.dtNgayInPhieu.CustomFormat = "dd/MM/yyyy";
+			this.dtNgayInPhieu.DateFormat = global::Janus.Windows.CalendarCombo.DateFormat.Custom;
+			this.dtNgayInPhieu.DropDownCalendar.Name = "";
+			this.dtNgayInPhieu.Font = new global::System.Drawing.Font("Arial", 9f);
+			this.dtNgayInPhieu.Location = new global::System.Drawing.Point(81, 530);
+			this.dtNgayInPhieu.Name = "dtNgayInPhieu";
+			this.dtNgayInPhieu.ShowUpDown = true;
+			this.dtNgayInPhieu.Size = new global::System.Drawing.Size(200, 21);
+			this.dtNgayInPhieu.TabIndex = 89;
+			this.dtNgayInPhieu.Value = new global::System.DateTime(2014, 9, 28, 0, 0, 0, 0);
+			this.label3.Anchor = (global::System.Windows.Forms.AnchorStyles.Bottom | global::System.Windows.Forms.AnchorStyles.Left);
+			this.label3.AutoSize = true;
+			this.label3.Font = new global::System.Drawing.Font("Arial", 9f);
+			this.label3.Location = new global::System.Drawing.Point(3, 534);
+			this.label3.Name = "label3";
+			this.label3.Size = new global::System.Drawing.Size(48, 15);
+			this.label3.TabIndex = 88;
+			this.label3.Text = "Ngày in";
+			this.cmdInPhieuXN.Anchor = (global::System.Windows.Forms.AnchorStyles.Bottom | global::System.Windows.Forms.AnchorStyles.Left);
+			this.cmdInPhieuXN.Font = new global::System.Drawing.Font("Arial", 9f);
+			this.cmdInPhieuXN.Image = (global::System.Drawing.Image)componentResourceManager.GetObject("cmdInPhieuXN.Image");
+			this.cmdInPhieuXN.ImageSize = new global::System.Drawing.Size(24, 24);
+			this.cmdInPhieuXN.Location = new global::System.Drawing.Point(503, 530);
+			this.cmdInPhieuXN.Name = "cmdInPhieuXN";
+			this.cmdInPhieuXN.Size = new global::System.Drawing.Size(133, 30);
+			this.cmdInPhieuXN.TabIndex = 87;
+			this.cmdInPhieuXN.Text = "In báo cáo";
+			this.cmdInPhieuXN.ToolTipText = "Bạn nhấn nút in phiếu để thực hiện in phiếu xét nghiệm cho bệnh nhân";
+			this.cmdInPhieuXN.Click += new global::System.EventHandler(this.cmdInPhieuXN_Click);
+			this.cmdExit.Anchor = (global::System.Windows.Forms.AnchorStyles.Bottom | global::System.Windows.Forms.AnchorStyles.Left);
+			this.cmdExit.Font = new global::System.Drawing.Font("Arial", 9f);
+			this.cmdExit.Image = (global::System.Drawing.Image)componentResourceManager.GetObject("cmdExit.Image");
+			this.cmdExit.ImageSize = new global::System.Drawing.Size(24, 24);
+			this.cmdExit.Location = new global::System.Drawing.Point(642, 530);
+			this.cmdExit.Name = "cmdExit";
+			this.cmdExit.Size = new global::System.Drawing.Size(133, 30);
+			this.cmdExit.TabIndex = 86;
+			this.cmdExit.Text = "Thoát (Esc)";
+			this.printDialog1.UseEXDialog = true;
+			this.baocaO_TIEUDE1.BackColor = global::System.Drawing.SystemColors.Control;
+			this.baocaO_TIEUDE1.Dock = global::System.Windows.Forms.DockStyle.Top;
+			this.baocaO_TIEUDE1.Location = new global::System.Drawing.Point(0, 0);
+			this.baocaO_TIEUDE1.MA_BAOCAO = "";
+			this.baocaO_TIEUDE1.Name = "baocaO_TIEUDE1";
+			this.baocaO_TIEUDE1.Phimtat = "Bạn có thể sử dụng phím tắt";
+			this.baocaO_TIEUDE1.PicImg = (global::System.Drawing.Image)componentResourceManager.GetObject("baocaO_TIEUDE1.PicImg");
+			this.baocaO_TIEUDE1.ShortcutAlignment = global::System.Drawing.ContentAlignment.MiddleCenter;
+			this.baocaO_TIEUDE1.ShortcutFont = new global::System.Drawing.Font("Arial", 9f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.baocaO_TIEUDE1.showHelp = false;
+			this.baocaO_TIEUDE1.Size = new global::System.Drawing.Size(784, 53);
+			this.baocaO_TIEUDE1.TabIndex = 115;
+			this.baocaO_TIEUDE1.TIEUDE = "BÁO CÁO THU TIỀN DỊCH VỤ KCB";
+			this.baocaO_TIEUDE1.TitleFont = new global::System.Drawing.Font("Arial", 12f, global::System.Drawing.FontStyle.Bold, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.uiGroupBox2.Anchor = (global::System.Windows.Forms.AnchorStyles.Top | global::System.Windows.Forms.AnchorStyles.Bottom | global::System.Windows.Forms.AnchorStyles.Left | global::System.Windows.Forms.AnchorStyles.Right);
+			this.uiGroupBox2.Controls.Add(this.cboLoaidichvu);
+			this.uiGroupBox2.Controls.Add(this.label2);
+			this.uiGroupBox2.Controls.Add(this.chkChitiet);
+			this.uiGroupBox2.Controls.Add(this.panel1);
+			this.uiGroupBox2.Controls.Add(this.cboKhoa);
+			this.uiGroupBox2.Controls.Add(this.label4);
+			this.uiGroupBox2.Controls.Add(this.cboNhanvien);
+			this.uiGroupBox2.Controls.Add(this.label8);
+			this.uiGroupBox2.Controls.Add(this.cboDoituongKCB);
+			this.uiGroupBox2.Controls.Add(this.label1);
+			this.uiGroupBox2.Controls.Add(this.dtToDate);
+			this.uiGroupBox2.Controls.Add(this.dtFromDate);
+			this.uiGroupBox2.Controls.Add(this.chkByDate);
+			this.uiGroupBox2.Font = new global::System.Drawing.Font("Arial", 9f);
+			this.uiGroupBox2.Image = (global::System.Drawing.Image)componentResourceManager.GetObject("uiGroupBox2.Image");
+			this.uiGroupBox2.Location = new global::System.Drawing.Point(0, 59);
+			this.uiGroupBox2.Name = "uiGroupBox2";
+			this.uiGroupBox2.Size = new global::System.Drawing.Size(784, 465);
+			this.uiGroupBox2.TabIndex = 116;
+			this.uiGroupBox2.Text = "Thông tin tìm kiếm";
+			this.cboLoaidichvu.Font = new global::System.Drawing.Font("Arial", 9f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			uicomboBoxItem.FormatStyle.Alpha = 0;
+			uicomboBoxItem.IsSeparator = false;
+			uicomboBoxItem.Text = "Tất cả";
+			uicomboBoxItem.Value = -1;
+			uicomboBoxItem2.FormatStyle.Alpha = 0;
+			uicomboBoxItem2.IsSeparator = false;
+			uicomboBoxItem2.Text = "Phí khám chữa bệnh";
+			uicomboBoxItem2.Value = 1;
+			uicomboBoxItem3.FormatStyle.Alpha = 0;
+			uicomboBoxItem3.IsSeparator = false;
+			uicomboBoxItem3.Text = "Chi phí dịch vụ Cận lâm sàng(XN,CĐHA...)";
+			uicomboBoxItem3.Value = 2;
+			this.cboLoaidichvu.Items.AddRange(new global::Janus.Windows.EditControls.UIComboBoxItem[]
+			{
+				uicomboBoxItem,
+				uicomboBoxItem2,
+				uicomboBoxItem3
+			});
+			this.cboLoaidichvu.ItemsFormatStyle.FontBold = global::Janus.Windows.UI.TriState.True;
+			this.cboLoaidichvu.Location = new global::System.Drawing.Point(419, 55);
+			this.cboLoaidichvu.Name = "cboLoaidichvu";
+			this.cboLoaidichvu.SelectInDataSource = true;
+			this.cboLoaidichvu.Size = new global::System.Drawing.Size(336, 21);
+			this.cboLoaidichvu.TabIndex = 60;
+			this.cboLoaidichvu.Text = "Chọn loại chi phí";
+			this.label2.Location = new global::System.Drawing.Point(329, 57);
+			this.label2.Name = "label2";
+			this.label2.Size = new global::System.Drawing.Size(84, 15);
+			this.label2.TabIndex = 61;
+			this.label2.Text = "Loại chi phí:";
+			this.label2.TextAlign = global::System.Drawing.ContentAlignment.MiddleRight;
+			this.chkChitiet.Checked = true;
+			this.chkChitiet.CheckState = global::System.Windows.Forms.CheckState.Checked;
+			this.chkChitiet.Location = new global::System.Drawing.Point(546, 108);
+			this.chkChitiet.Name = "chkChitiet";
+			this.chkChitiet.Size = new global::System.Drawing.Size(209, 23);
+			this.chkChitiet.TabIndex = 58;
+			this.chkChitiet.Text = "Chi tiết theo từng Bệnh nhân?";
+			this.panel1.Anchor = (global::System.Windows.Forms.AnchorStyles.Top | global::System.Windows.Forms.AnchorStyles.Bottom | global::System.Windows.Forms.AnchorStyles.Left | global::System.Windows.Forms.AnchorStyles.Right);
+			this.panel1.Controls.Add(this.grdChitiet);
+			this.panel1.Controls.Add(this.grdList);
+			this.panel1.Location = new global::System.Drawing.Point(6, 146);
+			this.panel1.Name = "panel1";
+			this.panel1.Size = new global::System.Drawing.Size(772, 313);
+			this.panel1.TabIndex = 46;
+			this.grdChitiet.AllowEdit = global::Janus.Windows.GridEX.InheritableBoolean.False;
+			gridEXLayout.LayoutString = componentResourceManager.GetString("grdChitiet_DesignTimeLayout.LayoutString");
+			this.grdChitiet.DesignTimeLayout = gridEXLayout;
+			this.grdChitiet.Dock = global::System.Windows.Forms.DockStyle.Fill;
+			this.grdChitiet.GroupByBoxVisible = false;
+			this.grdChitiet.HideSelection = global::Janus.Windows.GridEX.HideSelection.Highlight;
+			this.grdChitiet.Location = new global::System.Drawing.Point(0, 0);
+			this.grdChitiet.Name = "grdChitiet";
+			this.grdChitiet.RowHeaders = global::Janus.Windows.GridEX.InheritableBoolean.True;
+			this.grdChitiet.Size = new global::System.Drawing.Size(772, 313);
+			this.grdChitiet.TabIndex = 21;
+			this.grdChitiet.TotalRow = global::Janus.Windows.GridEX.InheritableBoolean.True;
+			this.grdChitiet.TotalRowPosition = global::Janus.Windows.GridEX.TotalRowPosition.BottomFixed;
+			this.grdChitiet.VisualStyle = global::Janus.Windows.GridEX.VisualStyle.VS2005;
+			this.grdList.ColumnAutoResize = true;
+			gridEXLayout2.LayoutString = componentResourceManager.GetString("grdList_DesignTimeLayout.LayoutString");
+			this.grdList.DesignTimeLayout = gridEXLayout2;
+			this.grdList.Dock = global::System.Windows.Forms.DockStyle.Fill;
+			this.grdList.GroupByBoxVisible = false;
+			this.grdList.HideSelection = global::Janus.Windows.GridEX.HideSelection.Highlight;
+			this.grdList.Location = new global::System.Drawing.Point(0, 0);
+			this.grdList.Name = "grdList";
+			this.grdList.RowHeaders = global::Janus.Windows.GridEX.InheritableBoolean.True;
+			this.grdList.Size = new global::System.Drawing.Size(772, 313);
+			this.grdList.TabIndex = 20;
+			this.grdList.TotalRow = global::Janus.Windows.GridEX.InheritableBoolean.True;
+			this.grdList.TotalRowPosition = global::Janus.Windows.GridEX.TotalRowPosition.BottomFixed;
+			this.grdList.VisualStyle = global::Janus.Windows.GridEX.VisualStyle.VS2005;
+			this.cboKhoa.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 9f, global::System.Drawing.FontStyle.Bold, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.cboKhoa.ItemsFormatStyle.FontBold = global::Janus.Windows.UI.TriState.True;
+			this.cboKhoa.Location = new global::System.Drawing.Point(123, 27);
+			this.cboKhoa.Name = "cboKhoa";
+			this.cboKhoa.SelectInDataSource = true;
+			this.cboKhoa.Size = new global::System.Drawing.Size(632, 21);
+			this.cboKhoa.TabIndex = 45;
+			this.cboKhoa.Text = "Khoa thực hiện";
+			this.label4.Location = new global::System.Drawing.Point(13, 29);
+			this.label4.Name = "label4";
+			this.label4.Size = new global::System.Drawing.Size(104, 15);
+			this.label4.TabIndex = 44;
+			this.label4.Text = "Khoa KCB";
+			this.label4.TextAlign = global::System.Drawing.ContentAlignment.MiddleRight;
+			this.cboNhanvien.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 9f, global::System.Drawing.FontStyle.Bold, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.cboNhanvien.ItemsFormatStyle.FontBold = global::Janus.Windows.UI.TriState.True;
+			this.cboNhanvien.Location = new global::System.Drawing.Point(123, 81);
+			this.cboNhanvien.Name = "cboNhanvien";
+			this.cboNhanvien.SelectInDataSource = true;
+			this.cboNhanvien.Size = new global::System.Drawing.Size(408, 21);
+			this.cboNhanvien.TabIndex = 31;
+			this.cboNhanvien.Text = "Nhân viên";
+			this.label8.Location = new global::System.Drawing.Point(13, 82);
+			this.label8.Name = "label8";
+			this.label8.Size = new global::System.Drawing.Size(104, 15);
+			this.label8.TabIndex = 30;
+			this.label8.Text = "Thu ngân viên:";
+			this.label8.TextAlign = global::System.Drawing.ContentAlignment.MiddleRight;
+			this.cboDoituongKCB.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 9f, global::System.Drawing.FontStyle.Bold, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.cboDoituongKCB.ItemsFormatStyle.FontBold = global::Janus.Windows.UI.TriState.True;
+			this.cboDoituongKCB.Location = new global::System.Drawing.Point(123, 54);
+			this.cboDoituongKCB.Name = "cboDoituongKCB";
+			this.cboDoituongKCB.SelectInDataSource = true;
+			this.cboDoituongKCB.Size = new global::System.Drawing.Size(200, 21);
+			this.cboDoituongKCB.TabIndex = 27;
+			this.cboDoituongKCB.Text = "Đối tượng";
+			this.label1.Location = new global::System.Drawing.Point(13, 55);
+			this.label1.Name = "label1";
+			this.label1.Size = new global::System.Drawing.Size(104, 15);
+			this.label1.TabIndex = 16;
+			this.label1.Text = "Đối tượng KCB:";
+			this.label1.TextAlign = global::System.Drawing.ContentAlignment.MiddleRight;
+			this.dtToDate.CustomFormat = "dd/MM/yyyy";
+			this.dtToDate.DateFormat = global::Janus.Windows.CalendarCombo.DateFormat.Custom;
+			this.dtToDate.DropDownCalendar.Name = "";
+			this.dtToDate.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 9f, global::System.Drawing.FontStyle.Bold, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.dtToDate.Location = new global::System.Drawing.Point(331, 108);
+			this.dtToDate.Name = "dtToDate";
+			this.dtToDate.ShowUpDown = true;
+			this.dtToDate.Size = new global::System.Drawing.Size(200, 21);
+			this.dtToDate.TabIndex = 15;
+			this.dtToDate.Value = new global::System.DateTime(2014, 9, 28, 0, 0, 0, 0);
+			this.dtFromDate.CustomFormat = "dd/MM/yyyy";
+			this.dtFromDate.DateFormat = global::Janus.Windows.CalendarCombo.DateFormat.Custom;
+			this.dtFromDate.DropDownCalendar.Name = "";
+			this.dtFromDate.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 9f, global::System.Drawing.FontStyle.Bold, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.dtFromDate.Location = new global::System.Drawing.Point(123, 108);
+			this.dtFromDate.Name = "dtFromDate";
+			this.dtFromDate.ShowUpDown = true;
+			this.dtFromDate.Size = new global::System.Drawing.Size(200, 21);
+			this.dtFromDate.TabIndex = 14;
+			this.dtFromDate.Value = new global::System.DateTime(2014, 9, 28, 0, 0, 0, 0);
+			this.chkByDate.Checked = true;
+			this.chkByDate.CheckState = global::System.Windows.Forms.CheckState.Checked;
+			this.chkByDate.Location = new global::System.Drawing.Point(48, 109);
+			this.chkByDate.Name = "chkByDate";
+			this.chkByDate.Size = new global::System.Drawing.Size(69, 23);
+			this.chkByDate.TabIndex = 13;
+			this.chkByDate.Text = "Từ ngày";
+			base.AutoScaleDimensions = new global::System.Drawing.SizeF(6f, 13f);
+			base.AutoScaleMode = global::System.Windows.Forms.AutoScaleMode.Font;
+			base.ClientSize = new global::System.Drawing.Size(784, 562);
+			base.Controls.Add(this.uiGroupBox2);
+			base.Controls.Add(this.baocaO_TIEUDE1);
+			base.Controls.Add(this.cmdExportToExcel);
+			base.Controls.Add(this.dtNgayInPhieu);
+			base.Controls.Add(this.label3);
+			base.Controls.Add(this.cmdInPhieuXN);
+			base.Controls.Add(this.cmdExit);
+			base.KeyPreview = true;
+			base.MaximizeBox = false;
+			base.MinimizeBox = false;
+			base.Name = "frm_baocaodoanhthutiencls";
+			base.ShowIcon = false;
+			base.StartPosition = global::System.Windows.Forms.FormStartPosition.CenterScreen;
+			this.Text = "BÁO CÁO THU TIỀN CẬN LÂM SÀNG";
+			base.Load += new global::System.EventHandler(this.frm_BAOCAO_TONGHOP_TAI_KKB_DTUONG_THUPHI_Load);
+			((global::System.ComponentModel.ISupportInitialize)this.uiGroupBox2).EndInit();
+			this.uiGroupBox2.ResumeLayout(false);
+			this.uiGroupBox2.PerformLayout();
+			this.panel1.ResumeLayout(false);
+			((global::System.ComponentModel.ISupportInitialize)this.grdChitiet).EndInit();
+			((global::System.ComponentModel.ISupportInitialize)this.grdList).EndInit();
+			base.ResumeLayout(false);
+			base.PerformLayout();
+		}
+
+		// Token: 0x04000191 RID: 401
+		private global::System.ComponentModel.IContainer components = null;
+
+		// Token: 0x04000192 RID: 402
+		private global::Janus.Windows.EditControls.UIButton cmdExportToExcel;
+
+		// Token: 0x04000193 RID: 403
+		private global::Janus.Windows.CalendarCombo.CalendarCombo dtNgayInPhieu;
+
+		// Token: 0x04000194 RID: 404
+		private global::System.Windows.Forms.Label label3;
+
+		// Token: 0x04000195 RID: 405
+		private global::Janus.Windows.EditControls.UIButton cmdInPhieuXN;
+
+		// Token: 0x04000196 RID: 406
+		private global::Janus.Windows.EditControls.UIButton cmdExit;
+
+		// Token: 0x04000197 RID: 407
+		private global::System.Windows.Forms.SaveFileDialog saveFileDialog1;
+
+		// Token: 0x04000198 RID: 408
+		private global::Janus.Windows.GridEX.Export.GridEXExporter gridEXExporter1;
+
+		// Token: 0x04000199 RID: 409
+		private global::System.Windows.Forms.PrintDialog printDialog1;
+
+		// Token: 0x0400019A RID: 410
+		private global::VNS.HIS.UI.FORMs.BAOCAO.BHYT.UserControls.BAOCAO_TIEUDE baocaO_TIEUDE1;
+
+		// Token: 0x0400019B RID: 411
+		private global::Janus.Windows.EditControls.UIGroupBox uiGroupBox2;
+
+		// Token: 0x0400019C RID: 412
+		private global::System.Windows.Forms.Panel panel1;
+
+		// Token: 0x0400019D RID: 413
+		private global::Janus.Windows.GridEX.GridEX grdList;
+
+		// Token: 0x0400019E RID: 414
+		private global::Janus.Windows.EditControls.UIComboBox cboKhoa;
+
+		// Token: 0x0400019F RID: 415
+		private global::System.Windows.Forms.Label label4;
+
+		// Token: 0x040001A0 RID: 416
+		private global::Janus.Windows.EditControls.UIComboBox cboNhanvien;
+
+		// Token: 0x040001A1 RID: 417
+		private global::System.Windows.Forms.Label label8;
+
+		// Token: 0x040001A2 RID: 418
+		private global::Janus.Windows.EditControls.UIComboBox cboDoituongKCB;
+
+		// Token: 0x040001A3 RID: 419
+		private global::System.Windows.Forms.Label label1;
+
+		// Token: 0x040001A4 RID: 420
+		private global::Janus.Windows.CalendarCombo.CalendarCombo dtToDate;
+
+		// Token: 0x040001A5 RID: 421
+		private global::Janus.Windows.CalendarCombo.CalendarCombo dtFromDate;
+
+		// Token: 0x040001A6 RID: 422
+		private global::Janus.Windows.EditControls.UICheckBox chkByDate;
+
+		// Token: 0x040001A7 RID: 423
+		private global::Janus.Windows.GridEX.GridEX grdChitiet;
+
+		// Token: 0x040001A8 RID: 424
+		private global::Janus.Windows.EditControls.UICheckBox chkChitiet;
+
+		// Token: 0x040001A9 RID: 425
+		private global::Janus.Windows.EditControls.UIComboBox cboLoaidichvu;
+
+		// Token: 0x040001AA RID: 426
+		private global::System.Windows.Forms.Label label2;
+	}
+}

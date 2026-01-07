@@ -1,0 +1,41 @@
+﻿using System;
+
+namespace Crownwood.Magic.Win32
+{
+	// Token: 0x02000097 RID: 151
+	public enum Cursors : uint
+	{
+		// Token: 0x04000535 RID: 1333
+		IDC_ARROW = 32512U,
+		// Token: 0x04000536 RID: 1334
+		IDC_IBEAM,
+		// Token: 0x04000537 RID: 1335
+		IDC_WAIT,
+		// Token: 0x04000538 RID: 1336
+		IDC_CROSS,
+		// Token: 0x04000539 RID: 1337
+		IDC_UPARROW,
+		// Token: 0x0400053A RID: 1338
+		IDC_SIZE = 32640U,
+		// Token: 0x0400053B RID: 1339
+		IDC_ICON,
+		// Token: 0x0400053C RID: 1340
+		IDC_SIZENWSE,
+		// Token: 0x0400053D RID: 1341
+		IDC_SIZENESW,
+		// Token: 0x0400053E RID: 1342
+		IDC_SIZEWE,
+		// Token: 0x0400053F RID: 1343
+		IDC_SIZENS,
+		// Token: 0x04000540 RID: 1344
+		IDC_SIZEALL,
+		// Token: 0x04000541 RID: 1345
+		IDC_NO = 32648U,
+		// Token: 0x04000542 RID: 1346
+		IDC_HAND,
+		// Token: 0x04000543 RID: 1347
+		IDC_APPSTARTING,
+		// Token: 0x04000544 RID: 1348
+		IDC_HELP
+	}
+}

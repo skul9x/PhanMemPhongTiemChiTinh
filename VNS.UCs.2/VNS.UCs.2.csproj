@@ -1,0 +1,170 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C999}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>VNS.UCs</RootNamespace>
+    <AssemblyName>VNS.UCs</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="MaskedTextBox\Mask.cs" />
+    <Compile Include="MaskedTextBox\MaskedTextBox.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ucs\Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ucs\Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucs\Program.cs" />
+    <Compile Include="UCs\UserControl1.cs" />
+    <Compile Include="VNS\HIS\UCs\AutoCompleteTextbox.cs" />
+    <Compile Include="VNS\HIS\UCs\AutoCompleteTextbox_Danhmucchung.cs" />
+    <Compile Include="VNS\HIS\UCs\AutoCompleteTextbox_Diachi.cs" />
+    <Compile Include="VNS\HIS\UCs\AutoCompleteTextbox_Nhanvien.cs" />
+    <Compile Include="VNS\HIS\UCs\AutoCompleteTextbox_Thuoc.cs" />
+    <Compile Include="VNS\HIS\UCs\Libs.cs" />
+    <Compile Include="VNS\HIS\UCs\UCError.cs" />
+    <Compile Include="VNS\HIS\UCs\ucGrid.cs" />
+    <Compile Include="VNS\HIS\UI\FORMs\BAOCAO\BHYT\UserControls\BAOCAO_TIEUDE.cs" />
+    <Compile Include="VNS\Libs\UserControls\MessageControl.cs" />
+    <Compile Include="VNS\Libs\Utilities\UserControls\Banner.cs" />
+    <Compile Include="VNS\UCs\Properties\Resources.cs" />
+    <Compile Include="VNS\UCs\Properties\Settings.Designer.cs">
+      <DependentUpon>Settings.settings</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="VNS\UCs\ucCheckedSysParam.cs" />
+    <Compile Include="VNS\UCs\ucDynamicParam.cs" />
+    <Compile Include="VNS\UCs\ucTextSysparam.cs" />
+    <Compile Include="VNS\UCs\VBLine.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="MaskedTextBox\MaskedTextBox.resources" />
+    <EmbeddedResource Include="VNS\HIS\UCs\AutoCompleteTextbox_Danhmucchung.resources" />
+    <EmbeddedResource Include="VNS\HIS\UCs\AutoCompleteTextbox_Nhanvien.resources" />
+    <EmbeddedResource Include="VNS\HIS\UCs\AutoCompleteTextbox_Thuoc.resources" />
+    <EmbeddedResource Include="VNS\HIS\UCs\UCError.resources" />
+    <EmbeddedResource Include="VNS\HIS\UCs\ucGrid.resources" />
+    <EmbeddedResource Include="VNS\HIS\UI\FORMs\BAOCAO\BHYT\UserControls\BAOCAO_TIEUDE.resources" />
+    <EmbeddedResource Include="VNS\Libs\UserControls\MessageControl.resources" />
+    <EmbeddedResource Include="VNS\Libs\Utilities\UserControls\Banner.resources" />
+    <EmbeddedResource Include="VNS\UCs\dll.licenses" />
+    <EmbeddedResource Include="VNS\UCs\Properties\Resources.resources" />
+    <EmbeddedResource Include="VNS\UCs\ucCheckedSysParam.resources" />
+    <EmbeddedResource Include="VNS\UCs\ucDynamicParam.resources" />
+    <EmbeddedResource Include="VNS\UCs\ucTextSysparam.resources" />
+    <EmbeddedResource Include="VNS\UCs\VBLine.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Janus.Windows.GridEX.v3\Janus.Windows.GridEX.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C94C}</Project>
+      <Name>Janus.Windows.GridEX.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Windows.UI.v3\Janus.Windows.UI.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C950}</Project>
+      <Name>Janus.Windows.UI.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\RicherTextBox\RicherTextBox.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C979}</Project>
+      <Name>RicherTextBox</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SubSonic\SubSonic.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C97B}</Project>
+      <Name>SubSonic</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Bus\VNS.Bus.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C992}</Project>
+      <Name>VNS.Bus</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Dal.2\VNS.Dal.2.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C994}</Project>
+      <Name>VNS.Dal</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Libs\VNS.Libs.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C996}</Project>
+      <Name>VNS.Libs</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Libs\VNS.Libs.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C996}</Project>
+      <Name>VNS.Libs</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="VNS\UCs\Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

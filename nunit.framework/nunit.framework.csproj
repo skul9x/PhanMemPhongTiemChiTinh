@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C972}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>NUnit.Framework</RootNamespace>
+    <AssemblyName>nunit.framework</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>4096</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AbstractAsserter.cs" />
+    <Compile Include="Assert.cs" />
+    <Compile Include="Assertion.cs" />
+    <Compile Include="AssertionException.cs" />
+    <Compile Include="AssertionFailureMessage.cs" />
+    <Compile Include="AssignableFromAsserter.cs" />
+    <Compile Include="CategoryAttribute.cs" />
+    <Compile Include="ComparisonAsserter.cs" />
+    <Compile Include="ConditionAsserter.cs" />
+    <Compile Include="ContainsAsserter.cs" />
+    <Compile Include="EmptyAsserter.cs" />
+    <Compile Include="EndsWithAsserter.cs" />
+    <Compile Include="EqualAsserter.cs" />
+    <Compile Include="EqualIgnoringCaseAsserter.cs" />
+    <Compile Include="EqualityAsserter.cs" />
+    <Compile Include="ExpectedExceptionAttribute.cs" />
+    <Compile Include="ExplicitAttribute.cs" />
+    <Compile Include="FalseAsserter.cs" />
+    <Compile Include="GreaterAsserter.cs" />
+    <Compile Include="IAsserter.cs" />
+    <Compile Include="IgnoreAttribute.cs" />
+    <Compile Include="IgnoreException.cs" />
+    <Compile Include="InstanceOfTypeAsserter.cs" />
+    <Compile Include="LessAsserter.cs" />
+    <Compile Include="ListContentsAsserter.cs" />
+    <Compile Include="NaNAsserter.cs" />
+    <Compile Include="NotAssignableFromAsserter.cs" />
+    <Compile Include="NotEmptyAsserter.cs" />
+    <Compile Include="NotEqualAsserter.cs" />
+    <Compile Include="NotInstanceOfTypeAsserter.cs" />
+    <Compile Include="NotNullAsserter.cs" />
+    <Compile Include="NotSameAsserter.cs" />
+    <Compile Include="NullAsserter.cs" />
+    <Compile Include="PlatformAttribute.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SameAsserter.cs" />
+    <Compile Include="SetUpAttribute.cs" />
+    <Compile Include="SetUpFixtureAttribute.cs" />
+    <Compile Include="StartsWithAsserter.cs" />
+    <Compile Include="StringAssert.cs" />
+    <Compile Include="StringAsserter.cs" />
+    <Compile Include="SuiteAttribute.cs" />
+    <Compile Include="TearDownAttribute.cs" />
+    <Compile Include="TestAttribute.cs" />
+    <Compile Include="TestCase.cs" />
+    <Compile Include="TestFixtureAttribute.cs" />
+    <Compile Include="TestFixtureSetUpAttribute.cs" />
+    <Compile Include="TestFixtureTearDownAttribute.cs" />
+    <Compile Include="TrueAsserter.cs" />
+    <Compile Include="TypeAsserter.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

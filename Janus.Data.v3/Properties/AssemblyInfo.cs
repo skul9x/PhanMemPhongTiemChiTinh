@@ -1,0 +1,19 @@
+﻿using System;
+using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+using System.Security;
+
+[assembly: AssemblyVersion("3.5.0.0")]
+[assembly: AssemblyCompany("")]
+[assembly: AssemblyProduct("")]
+[assembly: AssemblyCopyright("")]
+[assembly: Guid("E263F5AC-9D2B-4259-ADA3-3DFB9A533D41")]
+[assembly: ComVisible(true)]
+[assembly: AssemblyFileVersion("3.5.0.37")]
+[assembly: AllowPartiallyTrustedCallers]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyTitle("")]
+[assembly: CLSCompliant(true)]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyTrademark("")]

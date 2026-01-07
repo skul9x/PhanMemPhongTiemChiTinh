@@ -1,0 +1,255 @@
+﻿using System;
+
+namespace Excel.Core.BinaryFormat
+{
+	// Token: 0x02000006 RID: 6
+	internal enum BIFFRECORDTYPE : ushort
+	{
+		// Token: 0x04000018 RID: 24
+		INTERFACEHDR = 225,
+		// Token: 0x04000019 RID: 25
+		MMS = 193,
+		// Token: 0x0400001A RID: 26
+		INTERFACEEND = 226,
+		// Token: 0x0400001B RID: 27
+		WRITEACCESS = 92,
+		// Token: 0x0400001C RID: 28
+		CODEPAGE = 66,
+		// Token: 0x0400001D RID: 29
+		DSF = 353,
+		// Token: 0x0400001E RID: 30
+		TABID = 317,
+		// Token: 0x0400001F RID: 31
+		FNGROUPCOUNT = 156,
+		// Token: 0x04000020 RID: 32
+		WINDOWPROTECT = 25,
+		// Token: 0x04000021 RID: 33
+		PROTECT = 18,
+		// Token: 0x04000022 RID: 34
+		PASSWORD,
+		// Token: 0x04000023 RID: 35
+		PROT4REV = 431,
+		// Token: 0x04000024 RID: 36
+		PROT4REVPASSWORD = 444,
+		// Token: 0x04000025 RID: 37
+		WINDOW1 = 61,
+		// Token: 0x04000026 RID: 38
+		BACKUP = 64,
+		// Token: 0x04000027 RID: 39
+		HIDEOBJ = 141,
+		// Token: 0x04000028 RID: 40
+		RECORD1904 = 34,
+		// Token: 0x04000029 RID: 41
+		REFRESHALL = 439,
+		// Token: 0x0400002A RID: 42
+		BOOKBOOL = 218,
+		// Token: 0x0400002B RID: 43
+		FONT = 49,
+		// Token: 0x0400002C RID: 44
+		FONT_V34 = 561,
+		// Token: 0x0400002D RID: 45
+		FORMAT = 1054,
+		// Token: 0x0400002E RID: 46
+		FORMAT_V23 = 30,
+		// Token: 0x0400002F RID: 47
+		XF = 224,
+		// Token: 0x04000030 RID: 48
+		XF_V4 = 1091,
+		// Token: 0x04000031 RID: 49
+		XF_V3 = 579,
+		// Token: 0x04000032 RID: 50
+		XF_V2 = 67,
+		// Token: 0x04000033 RID: 51
+		STYLE = 659,
+		// Token: 0x04000034 RID: 52
+		BOUNDSHEET = 133,
+		// Token: 0x04000035 RID: 53
+		COUNTRY = 140,
+		// Token: 0x04000036 RID: 54
+		SST = 252,
+		// Token: 0x04000037 RID: 55
+		CONTINUE = 60,
+		// Token: 0x04000038 RID: 56
+		EXTSST = 255,
+		// Token: 0x04000039 RID: 57
+		BOF = 2057,
+		// Token: 0x0400003A RID: 58
+		BOF_V2 = 9,
+		// Token: 0x0400003B RID: 59
+		BOF_V3 = 521,
+		// Token: 0x0400003C RID: 60
+		BOF_V4 = 1033,
+		// Token: 0x0400003D RID: 61
+		EOF = 10,
+		// Token: 0x0400003E RID: 62
+		CALCCOUNT = 12,
+		// Token: 0x0400003F RID: 63
+		CALCMODE,
+		// Token: 0x04000040 RID: 64
+		PRECISION,
+		// Token: 0x04000041 RID: 65
+		REFMODE,
+		// Token: 0x04000042 RID: 66
+		DELTA,
+		// Token: 0x04000043 RID: 67
+		ITERATION,
+		// Token: 0x04000044 RID: 68
+		SAVERECALC = 95,
+		// Token: 0x04000045 RID: 69
+		PRINTHEADERS = 42,
+		// Token: 0x04000046 RID: 70
+		PRINTGRIDLINES,
+		// Token: 0x04000047 RID: 71
+		GUTS = 128,
+		// Token: 0x04000048 RID: 72
+		WSBOOL,
+		// Token: 0x04000049 RID: 73
+		GRIDSET,
+		// Token: 0x0400004A RID: 74
+		DEFAULTROWHEIGHT = 549,
+		// Token: 0x0400004B RID: 75
+		HEADER = 20,
+		// Token: 0x0400004C RID: 76
+		FOOTER,
+		// Token: 0x0400004D RID: 77
+		HCENTER = 131,
+		// Token: 0x0400004E RID: 78
+		VCENTER,
+		// Token: 0x0400004F RID: 79
+		PRINTSETUP = 161,
+		// Token: 0x04000050 RID: 80
+		DFAULTCOLWIDTH = 85,
+		// Token: 0x04000051 RID: 81
+		DIMENSIONS = 512,
+		// Token: 0x04000052 RID: 82
+		ROW = 520,
+		// Token: 0x04000053 RID: 83
+		WINDOW2 = 574,
+		// Token: 0x04000054 RID: 84
+		SELECTION = 29,
+		// Token: 0x04000055 RID: 85
+		INDEX = 523,
+		// Token: 0x04000056 RID: 86
+		DBCELL = 215,
+		// Token: 0x04000057 RID: 87
+		BLANK = 513,
+		// Token: 0x04000058 RID: 88
+		BLANK_OLD = 1,
+		// Token: 0x04000059 RID: 89
+		MULBLANK = 190,
+		// Token: 0x0400005A RID: 90
+		INTEGER = 514,
+		// Token: 0x0400005B RID: 91
+		INTEGER_OLD = 2,
+		// Token: 0x0400005C RID: 92
+		NUMBER = 515,
+		// Token: 0x0400005D RID: 93
+		NUMBER_OLD = 3,
+		// Token: 0x0400005E RID: 94
+		LABEL = 516,
+		// Token: 0x0400005F RID: 95
+		LABEL_OLD = 4,
+		// Token: 0x04000060 RID: 96
+		LABELSST = 253,
+		// Token: 0x04000061 RID: 97
+		FORMULA = 1030,
+		// Token: 0x04000062 RID: 98
+		FORMULA_OLD = 6,
+		// Token: 0x04000063 RID: 99
+		BOOLERR = 517,
+		// Token: 0x04000064 RID: 100
+		BOOLERR_OLD = 5,
+		// Token: 0x04000065 RID: 101
+		ARRAY = 545,
+		// Token: 0x04000066 RID: 102
+		RK = 638,
+		// Token: 0x04000067 RID: 103
+		MULRK = 189,
+		// Token: 0x04000068 RID: 104
+		RSTRING = 214,
+		// Token: 0x04000069 RID: 105
+		SHRFMLA = 1212,
+		// Token: 0x0400006A RID: 106
+		SHRFMLA_OLD = 188,
+		// Token: 0x0400006B RID: 107
+		STRING = 519,
+		// Token: 0x0400006C RID: 108
+		CF = 433,
+		// Token: 0x0400006D RID: 109
+		CODENAME = 442,
+		// Token: 0x0400006E RID: 110
+		CONDFMT = 432,
+		// Token: 0x0400006F RID: 111
+		DCONBIN = 437,
+		// Token: 0x04000070 RID: 112
+		DV = 446,
+		// Token: 0x04000071 RID: 113
+		DVAL = 434,
+		// Token: 0x04000072 RID: 114
+		HLINK = 440,
+		// Token: 0x04000073 RID: 115
+		MSODRAWINGGROUP = 235,
+		// Token: 0x04000074 RID: 116
+		MSODRAWING,
+		// Token: 0x04000075 RID: 117
+		MSODRAWINGSELECTION,
+		// Token: 0x04000076 RID: 118
+		PARAMQRY = 220,
+		// Token: 0x04000077 RID: 119
+		QSI = 429,
+		// Token: 0x04000078 RID: 120
+		SUPBOOK,
+		// Token: 0x04000079 RID: 121
+		SXDB = 198,
+		// Token: 0x0400007A RID: 122
+		SXDBEX = 290,
+		// Token: 0x0400007B RID: 123
+		SXFDBTYPE = 443,
+		// Token: 0x0400007C RID: 124
+		SXRULE = 240,
+		// Token: 0x0400007D RID: 125
+		SXEX,
+		// Token: 0x0400007E RID: 126
+		SXFILT,
+		// Token: 0x0400007F RID: 127
+		SXNAME = 246,
+		// Token: 0x04000080 RID: 128
+		SXSELECT,
+		// Token: 0x04000081 RID: 129
+		SXPAIR,
+		// Token: 0x04000082 RID: 130
+		SXFMLA,
+		// Token: 0x04000083 RID: 131
+		SXFORMAT = 251,
+		// Token: 0x04000084 RID: 132
+		SXFORMULA = 259,
+		// Token: 0x04000085 RID: 133
+		SXVDEX = 256,
+		// Token: 0x04000086 RID: 134
+		TXO = 438,
+		// Token: 0x04000087 RID: 135
+		USERBVIEW = 425,
+		// Token: 0x04000088 RID: 136
+		USERSVIEWBEGIN,
+		// Token: 0x04000089 RID: 137
+		USERSVIEWEND,
+		// Token: 0x0400008A RID: 138
+		USESELFS = 352,
+		// Token: 0x0400008B RID: 139
+		XL5MODIFY = 354,
+		// Token: 0x0400008C RID: 140
+		OBJ = 93,
+		// Token: 0x0400008D RID: 141
+		NOTE = 28,
+		// Token: 0x0400008E RID: 142
+		SXEXT = 220,
+		// Token: 0x0400008F RID: 143
+		VERTICALPAGEBREAKS = 26,
+		// Token: 0x04000090 RID: 144
+		XCT = 89,
+		// Token: 0x04000091 RID: 145
+		UNCALCED = 94,
+		// Token: 0x04000092 RID: 146
+		QUICKTIP = 2048
+	}
+}

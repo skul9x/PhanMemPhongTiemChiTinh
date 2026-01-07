@@ -1,0 +1,21 @@
+﻿<xml xmlns:v="urn:schemas-microsoft-com:vml"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel">
+ <v:shape id="GemComId" type="#GemComType" style='position:absolute;
+  margin-left:155.25pt;margin-top:50.25pt;width:96pt;height:64.5pt;z-index:1;
+  visibility:hidden' fillcolor="#ffffe1" o:insetmode="auto">
+    <v:fill color2="#ffffe1"/>
+    <v:shadow on="t" color="black" obscured="t"/>
+    <v:path o:connecttype="none"/>
+    <v:textbox style='mso-direction-alt:auto'>
+      <div style='text-align:left'></div>
+    </v:textbox>
+    <x:ClientData ObjectType="Note">
+      <x:MoveWithCells/>
+      <x:SizeWithCells/>
+      <x:AutoFill>False</x:AutoFill>
+      <x:Row>0</x:Row>
+      <x:Column>0</x:Column>
+    </x:ClientData>
+</v:shape>
+</xml>

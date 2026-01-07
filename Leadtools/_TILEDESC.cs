@@ -1,0 +1,11 @@
+﻿using System;
+using System.Runtime.CompilerServices;
+using Microsoft.VisualC;
+
+// Token: 0x020003F8 RID: 1016
+[DebugInfoInPDB]
+[NativeCppClass]
+[MiscellaneousBits(65)]
+internal struct _TILEDESC
+{
+}

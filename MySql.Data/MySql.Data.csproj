@@ -1,0 +1,178 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C96D}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>MySql.Data</RootNamespace>
+    <AssemblyName>MySql.Data</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>4096</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Configuration.Install" />
+    <Reference Include="System.Transactions" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Common\Cache.cs" />
+    <Compile Include="Common\ContextString.cs" />
+    <Compile Include="Common\DBVersion.cs" />
+    <Compile Include="Common\NamedPipeStream.cs" />
+    <Compile Include="Common\NativeMethods.cs" />
+    <Compile Include="Common\Platform.cs" />
+    <Compile Include="Common\SHA1Hash.cs" />
+    <Compile Include="Common\SharedMemoryStream.cs" />
+    <Compile Include="Common\SqlTokenizer.cs" />
+    <Compile Include="Common\StreamCreator.cs" />
+    <Compile Include="MySqlClient\CharacterSet.cs" />
+    <Compile Include="MySqlClient\CharSetMap.cs" />
+    <Compile Include="MySqlClient\ClientFlags.cs" />
+    <Compile Include="MySqlClient\ColumnFlags.cs" />
+    <Compile Include="MySqlClient\CompressedStream.cs" />
+    <Compile Include="MySqlClient\ConnectionProtocolDescriptor.cs" />
+    <Compile Include="MySqlClient\Crypt.cs" />
+    <Compile Include="MySqlClient\CustomInstaller.cs" />
+    <Compile Include="MySqlClient\DBCmd.cs" />
+    <Compile Include="MySqlClient\Driver.cs" />
+    <Compile Include="MySqlClient\DriverTransactionManager.cs" />
+    <Compile Include="MySqlClient\Field_Type.cs" />
+    <Compile Include="MySqlClient\ISSchemaProvider.cs" />
+    <Compile Include="MySqlClient\Keyword.cs" />
+    <Compile Include="MySqlClient\Logger.cs" />
+    <Compile Include="MySqlClient\MySqlBulkLoader.cs" />
+    <Compile Include="MySqlClient\MySqlBulkLoaderConflictOption.cs" />
+    <Compile Include="MySqlClient\MySqlBulkLoaderPriority.cs" />
+    <Compile Include="MySqlClient\MySqlClientFactory.cs" />
+    <Compile Include="MySqlClient\MySqlCommand.cs" />
+    <Compile Include="MySqlClient\MySqlCommandBuilder.cs" />
+    <Compile Include="MySqlClient\MySqlConnection.cs" />
+    <Compile Include="MySqlClient\MySqlConnectionProtocol.cs" />
+    <Compile Include="MySqlClient\MySqlConnectionStringBuilder.cs" />
+    <Compile Include="MySqlClient\MySqlDataAdapter.cs" />
+    <Compile Include="MySqlClient\MySqlDataReader.cs" />
+    <Compile Include="MySqlClient\MySqlDbType.cs" />
+    <Compile Include="MySqlClient\MySqlDriverType.cs" />
+    <Compile Include="MySqlClient\MySqlError.cs" />
+    <Compile Include="MySqlClient\MySqlErrorCode.cs" />
+    <Compile Include="MySqlClient\MySqlException.cs" />
+    <Compile Include="MySqlClient\MySqlField.cs" />
+    <Compile Include="MySqlClient\MySqlHelper.cs" />
+    <Compile Include="MySqlClient\MySqlInfoMessageEventArgs.cs" />
+    <Compile Include="MySqlClient\MySqlInfoMessageEventHandler.cs" />
+    <Compile Include="MySqlClient\MySqlParameter.cs" />
+    <Compile Include="MySqlClient\MySqlParameterCollection.cs" />
+    <Compile Include="MySqlClient\MySqlParameterConverter.cs" />
+    <Compile Include="MySqlClient\MySqlPool.cs" />
+    <Compile Include="MySqlClient\MySqlPoolManager.cs" />
+    <Compile Include="MySqlClient\MySqlPromotableTransaction.cs" />
+    <Compile Include="MySqlClient\MySqlRowUpdatedEventArgs.cs" />
+    <Compile Include="MySqlClient\MySqlRowUpdatedEventHandler.cs" />
+    <Compile Include="MySqlClient\MySqlRowUpdatingEventArgs.cs" />
+    <Compile Include="MySqlClient\MySqlRowUpdatingEventHandler.cs" />
+    <Compile Include="MySqlClient\MySqlScript.cs" />
+    <Compile Include="MySqlClient\MySqlScriptErrorEventArgs.cs" />
+    <Compile Include="MySqlClient\MySqlScriptErrorEventHandler.cs" />
+    <Compile Include="MySqlClient\MySqlScriptEventArgs.cs" />
+    <Compile Include="MySqlClient\MySqlStatementExecutedEventHandler.cs" />
+    <Compile Include="MySqlClient\MySqlStream.cs" />
+    <Compile Include="MySqlClient\MySqlTransaction.cs" />
+    <Compile Include="MySqlClient\NativeDriver.cs" />
+    <Compile Include="MySqlClient\PerformanceMonitor.cs" />
+    <Compile Include="MySqlClient\PreparableStatement.cs" />
+    <Compile Include="MySqlClient\ProcedureCache.cs" />
+    <Compile Include="MySqlClient\Properties\Resources.cs" />
+    <Compile Include="MySqlClient\SchemaProvider.cs" />
+    <Compile Include="MySqlClient\ScriptStatement.cs" />
+    <Compile Include="MySqlClient\ServerStatusFlags.cs" />
+    <Compile Include="MySqlClient\Statement.cs" />
+    <Compile Include="MySqlClient\StoredProcedure.cs" />
+    <Compile Include="MySqlClient\UsageAdvisor.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Types\IMySqlValue.cs" />
+    <Compile Include="Types\MetaData.cs" />
+    <Compile Include="Types\MySqlBinary.cs" />
+    <Compile Include="Types\MySqlBit.cs" />
+    <Compile Include="Types\MySqlByte.cs" />
+    <Compile Include="Types\MySqlConversionException.cs" />
+    <Compile Include="Types\MySqlDateTime.cs" />
+    <Compile Include="Types\MySqlDecimal.cs" />
+    <Compile Include="Types\MySqlDouble.cs" />
+    <Compile Include="Types\MySqlInt16.cs" />
+    <Compile Include="Types\MySqlInt32.cs" />
+    <Compile Include="Types\MySqlInt64.cs" />
+    <Compile Include="Types\MySqlSingle.cs" />
+    <Compile Include="Types\MySqlString.cs" />
+    <Compile Include="Types\MySqlTimeSpan.cs" />
+    <Compile Include="Types\MySqlUByte.cs" />
+    <Compile Include="Types\MySqlUInt16.cs" />
+    <Compile Include="Types\MySqlUInt32.cs" />
+    <Compile Include="Types\MySqlUInt64.cs" />
+    <Compile Include="zlib\Adler32.cs" />
+    <Compile Include="zlib\Deflate.cs" />
+    <Compile Include="zlib\InfBlocks.cs" />
+    <Compile Include="zlib\InfCodes.cs" />
+    <Compile Include="zlib\Inflate.cs" />
+    <Compile Include="zlib\InfTree.cs" />
+    <Compile Include="zlib\StaticTree.cs" />
+    <Compile Include="zlib\SupportClass.cs" />
+    <Compile Include="zlib\Tree.cs" />
+    <Compile Include="zlib\ZInputStream.cs" />
+    <Compile Include="zlib\zlibConst.cs" />
+    <Compile Include="zlib\ZOutputStream.cs" />
+    <Compile Include="zlib\ZStream.cs" />
+    <Compile Include="zlib\ZStreamException.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="MySqlClient\Properties\ReservedWords.txt" />
+    <EmbeddedResource Include="MySqlClient\Properties\Resources.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml\System.Xml.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A7}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

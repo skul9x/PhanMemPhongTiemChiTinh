@@ -1,0 +1,172 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A1}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>ComponentAce</RootNamespace>
+    <AssemblyName>ZipForge</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>4096</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Management" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="a.cs" />
+    <Compile Include="a0.cs" />
+    <Compile Include="a5.cs" />
+    <Compile Include="a6.cs" />
+    <Compile Include="ab.cs" />
+    <Compile Include="ai.cs" />
+    <Compile Include="aj.cs" />
+    <Compile Include="am.cs" />
+    <Compile Include="ao.cs" />
+    <Compile Include="aq.cs" />
+    <Compile Include="ar.cs" />
+    <Compile Include="at.cs" />
+    <Compile Include="au.cs" />
+    <Compile Include="ax.cs" />
+    <Compile Include="ay.cs" />
+    <Compile Include="az.cs" />
+    <Compile Include="b2.cs" />
+    <Compile Include="b3.cs" />
+    <Compile Include="b4.cs" />
+    <Compile Include="b5.cs" />
+    <Compile Include="b6.cs" />
+    <Compile Include="b7.cs" />
+    <Compile Include="b8.cs" />
+    <Compile Include="b9.cs" />
+    <Compile Include="ba.cs" />
+    <Compile Include="bb.cs" />
+    <Compile Include="bc.cs" />
+    <Compile Include="bd.cs" />
+    <Compile Include="bf.cs" />
+    <Compile Include="bg.cs" />
+    <Compile Include="bj.cs" />
+    <Compile Include="bk.cs" />
+    <Compile Include="bm.cs" />
+    <Compile Include="bn.cs" />
+    <Compile Include="bp.cs" />
+    <Compile Include="bt.cs" />
+    <Compile Include="bu.cs" />
+    <Compile Include="bx.cs" />
+    <Compile Include="by.cs" />
+    <Compile Include="bz.cs" />
+    <Compile Include="ce.cs" />
+    <Compile Include="cf.cs" />
+    <Compile Include="cg.cs" />
+    <Compile Include="ck.cs" />
+    <Compile Include="cn.cs" />
+    <Compile Include="co.cs" />
+    <Compile Include="Compression\Archiver\ArchiveItem.cs" />
+    <Compile Include="Compression\Archiver\ArchiverException.cs" />
+    <Compile Include="Compression\Archiver\ArchiverOptions.cs" />
+    <Compile Include="Compression\Archiver\BaseArchiver.cs" />
+    <Compile Include="Compression\Archiver\Compression.cs" />
+    <Compile Include="Compression\Archiver\CompressionLevel.cs" />
+    <Compile Include="Compression\Archiver\CompressionMethod.cs" />
+    <Compile Include="Compression\Archiver\EncryptionAlgorithm.cs" />
+    <Compile Include="Compression\Archiver\FailureAction.cs" />
+    <Compile Include="Compression\Archiver\InputPasswordForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Compression\Archiver\InputPasswordForm.Designer.cs">
+      <DependentUpon>InputPasswordForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Compression\Archiver\OverwriteMode.cs" />
+    <Compile Include="Compression\Archiver\ProcessOperation.cs" />
+    <Compile Include="Compression\Archiver\ProgressPhase.cs" />
+    <Compile Include="Compression\Archiver\SpanningMode.cs" />
+    <Compile Include="Compression\Archiver\SpanningOptions.cs" />
+    <Compile Include="Compression\Archiver\StorePathMode.cs" />
+    <Compile Include="Compression\Archiver\VolumeSize.cs" />
+    <Compile Include="Compression\Archiver\Zip64Mode.cs" />
+    <Compile Include="Compression\Libs\bzip2\BZip2Constants_Fields.cs" />
+    <Compile Include="Compression\Libs\PPMd\Coder.cs" />
+    <Compile Include="Compression\Libs\zlib\Deflate.cs" />
+    <Compile Include="Compression\Libs\zlib\SupportClass.cs" />
+    <Compile Include="Compression\Libs\zlib\ZInputStream.cs" />
+    <Compile Include="Compression\Libs\zlib\zlibConst.cs" />
+    <Compile Include="Compression\Libs\zlib\ZOutputStream.cs" />
+    <Compile Include="Compression\Libs\zlib\ZStream.cs" />
+    <Compile Include="Compression\Libs\zlib\ZStreamException.cs" />
+    <Compile Include="Compression\ZipForge\ZipForge.cs" />
+    <Compile Include="cq.cs" />
+    <Compile Include="cr.cs" />
+    <Compile Include="ct.cs" />
+    <Compile Include="cv.cs" />
+    <Compile Include="d.cs" />
+    <Compile Include="DotfuscatorAttribute.cs" />
+    <Compile Include="e.cs" />
+    <Compile Include="Encryption\CipherBlockMode.cs" />
+    <Compile Include="Encryption\CipherUtil.cs" />
+    <Compile Include="Encryption\DecConst.cs" />
+    <Compile Include="Encryption\DecUtil.cs" />
+    <Compile Include="Encryption\EProtection.cs" />
+    <Compile Include="Encryption\EStringFormat.cs" />
+    <Compile Include="Encryption\TLongRec.cs" />
+    <Compile Include="Encryption\TPAction.cs" />
+    <Compile Include="Encryption\TProtection.cs" />
+    <Compile Include="g.cs" />
+    <Compile Include="j.cs" />
+    <Compile Include="k.cs" />
+    <Compile Include="m.cs" />
+    <Compile Include="n.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="r.cs" />
+    <Compile Include="t.cs" />
+    <Compile Include="w.cs" />
+    <Compile Include="x.cs" />
+    <Compile Include="z.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Compression\Archiver\InputPasswordForm.resources" />
+    <EmbeddedResource Include="Compression\ZipForge\ZipForge.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,169 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C928}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CheckHoSoThongTuyen</RootNamespace>
+    <AssemblyName>CheckHoSoThongTuyen</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ApiContent.cs" />
+    <Compile Include="ApiKey.cs" />
+    <Compile Include="ApiThe.cs" />
+    <Compile Include="ApiTheBHYT.cs" />
+    <Compile Include="ApiTheGuiHSCT.cs" />
+    <Compile Include="ApiTheNhanHSCT.cs" />
+    <Compile Include="ApiToken.cs" />
+    <Compile Include="CheckCard.cs" />
+    <Compile Include="ChiTietDotGD.cs" />
+    <Compile Include="ChiTietLoiHS.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmListError.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmListError.Designer.cs">
+      <DependentUpon>FrmListError.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GDDanhMuc.cs" />
+    <Compile Include="HoSoKCBChiTiet.cs" />
+    <Compile Include="KQChiTietThe.cs" />
+    <Compile Include="KQGuiHoSoChuyenTuyen.cs" />
+    <Compile Include="KQGuiHoSoDanhMuc.cs" />
+    <Compile Include="KQGuiHoSoGiamDinh.cs" />
+    <Compile Include="KQGuiHosoNgay.cs" />
+    <Compile Include="KQGuiHoSoTongHop.cs" />
+    <Compile Include="KQNhanChiTietHSLoiNgay.cs" />
+    <Compile Include="KQNhanChiTietLoiHS.cs" />
+    <Compile Include="KQNhanDSDotGDThang.cs" />
+    <Compile Include="KQNhanDSGDDanhMucThang.cs" />
+    <Compile Include="KQNhanHoSoChuyenTuyen.cs" />
+    <Compile Include="KQNhanHoSoKCBChiTiet.cs" />
+    <Compile Include="KQNhanKQGDDanhMuc.cs" />
+    <Compile Include="KQNhanKQGDHoSo.cs" />
+    <Compile Include="KQNhanKQTiepNhanHS.cs" />
+    <Compile Include="KQNhanLichSuKCB.cs" />
+    <Compile Include="KQNhanQuyetToanThangQuy.cs" />
+    <Compile Include="KQPhienLamViec.cs" />
+    <Compile Include="LichSuKCB.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <DependentUpon>Settings.settings</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="ThongTinHSLoi.cs" />
+    <Compile Include="Xml19324.cs" />
+    <Compile Include="Xml29324.cs" />
+    <Compile Include="Xml39324.cs" />
+    <Compile Include="Xml49324.cs" />
+    <Compile Include="Xml59324.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="dll.licenses" />
+    <EmbeddedResource Include="Form1.resources" />
+    <EmbeddedResource Include="FrmListError.resources" />
+    <EmbeddedResource Include="Properties\Resources.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Janus.Windows.GridEX.v3\Janus.Windows.GridEX.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C94C}</Project>
+      <Name>Janus.Windows.GridEX.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Windows.UI.v3\Janus.Windows.UI.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C950}</Project>
+      <Name>Janus.Windows.UI.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Newtonsoft.Json\Newtonsoft.Json.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C96F}</Project>
+      <Name>Newtonsoft.Json</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SolrNet\SolrNet.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C97A}</Project>
+      <Name>SolrNet</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Net.Http.Formatting\System.Net.Http.Formatting.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C97F}</Project>
+      <Name>System.Net.Http.Formatting</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Net.Http\System.Net.Http.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C97E}</Project>
+      <Name>System.Net.Http</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

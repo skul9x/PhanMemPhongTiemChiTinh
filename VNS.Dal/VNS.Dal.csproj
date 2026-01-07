@@ -1,0 +1,501 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C993}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>VNS.Dal</RootNamespace>
+    <AssemblyName>VNS.Dal</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Configuration" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Databases.cs" />
+    <Compile Include="newdal\Class1.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="VNS\HIS\DAL\CustomSqlProvider.cs" />
+    <Compile Include="VNS\HIS\DAL\DB.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucBenh.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucBenhCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucBenhController.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucBenhvien.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucBenhvienCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucBenhvienController.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucBhytChitraDacbiet.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucBhytChitraDacbietCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucBhytChitraDacbietController.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucCanhbao.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucCanhbaoCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucCanhbaoController.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucChidanKedonthuoc.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucChidanKedonthuocCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucChidanKedonthuocController.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucChung.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucChungCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucChungController.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucDiachinh.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucDiachinhCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucDiachinhController.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucDichvucl.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucDichvuclCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucDichvuclController.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucDichvuclsChitiet.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucDichvuclsChitietCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucDichvuclsChitietController.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucDichvukcb.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucDichvukcbCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucDichvukcbController.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucDoituongbhyt.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucDoituongbhytCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucDoituongbhytController.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucDoituongkcb.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucDoituongkcbCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucDoituongkcbController.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucGoikham.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucGoikhamChitiet.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucGoikhamChitietCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucGoikhamChitietController.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucGoikhamCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucGoikhamController.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucKhoaphong.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucKhoaphongCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucKhoaphongController.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucKieudmuc.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucKieudmucCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucKieudmucController.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucKieukham.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucKieukhamCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucKieukhamController.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucLoaithuoc.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucLoaithuocCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucLoaithuocController.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucNhanvien.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucNhanvienCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucNhanvienController.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucNhomcanlamsang.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucNhomcanlamsangChitiet.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucNhomcanlamsangChitietCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucNhomcanlamsangChitietController.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucNhomcanlamsangCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucNhomcanlamsangController.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucNoiKCBBD.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucNoiKCBBDCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucNoiKCBBDController.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucPhikemtheo.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucPhikemtheoCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucPhikemtheoController.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucThuoc.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucThuocCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DmucThuocController.cs" />
+    <Compile Include="VNS\HIS\DAL\DynamicField.cs" />
+    <Compile Include="VNS\HIS\DAL\DynamicFieldCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DynamicFieldController.cs" />
+    <Compile Include="VNS\HIS\DAL\DynamicFieldUserCustomSize.cs" />
+    <Compile Include="VNS\HIS\DAL\DynamicFieldUserCustomSizeCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DynamicFieldUserCustomSizeController.cs" />
+    <Compile Include="VNS\HIS\DAL\DynamicValue.cs" />
+    <Compile Include="VNS\HIS\DAL\DynamicValueCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\DynamicValueController.cs" />
+    <Compile Include="VNS\HIS\DAL\HoadonCapphat.cs" />
+    <Compile Include="VNS\HIS\DAL\HoadonCapphatCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\HoadonCapphatController.cs" />
+    <Compile Include="VNS\HIS\DAL\HoadonLog.cs" />
+    <Compile Include="VNS\HIS\DAL\HoadonLogCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\HoadonLogController.cs" />
+    <Compile Include="VNS\HIS\DAL\HoadonMau.cs" />
+    <Compile Include="VNS\HIS\DAL\HoadonMauCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\HoadonMauController.cs" />
+    <Compile Include="VNS\HIS\DAL\HoadonTrangthai.cs" />
+    <Compile Include="VNS\HIS\DAL\HoadonTrangthaiCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\HoadonTrangthaiController.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbBenhAn.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbBenhAnCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbBenhAnController.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbChandoanKetluan.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbChandoanKetluanCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbChandoanKetluanController.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbChidinhcl.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbChidinhclCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbChidinhclController.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbChidinhclsChitiet.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbChidinhclsChitietCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbChidinhclsChitietController.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbDangkyKcb.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbDangkyKcbCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbDangkyKcbController.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbDangkySokham.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbDangkySokhamCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbDangkySokhamController.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbDanhsachBenhnhan.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbDanhsachBenhnhanCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbDanhsachBenhnhanController.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbDmucLuotkham.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbDmucLuotkhamCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbDmucLuotkhamController.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbDonthuoc.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbDonthuocChitiet.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbDonthuocChitietCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbDonthuocChitietController.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbDonthuocCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbDonthuocController.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbKetquaCl.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbKetquaClCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbKetquaClController.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbLichsuDoituongKcb.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbLichsuDoituongKcbCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbLichsuDoituongKcbController.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbLichsuInphoiBhyt.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbLichsuInphoiBhytCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbLichsuInphoiBhytController.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbLoghuy.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbLoghuyCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbLoghuyController.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbLuotkham.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbLuotkhamCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbLuotkhamController.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbPhieuchuyenvien.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbPhieuchuyenvienCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbPhieuchuyenvienController.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbPhieuDct.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbPhieuDctCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbPhieuDctController.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbPhieuhenTiemchung.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbPhieuhenTiemchungChitiet.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbPhieuhenTiemchungChitietCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbPhieuhenTiemchungChitietController.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbPhieuhenTiemchungCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbPhieuhenTiemchungController.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbPhieuthu.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbPhieuthuCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbPhieuthuController.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbQm.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbQmCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbQmController.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbThanhtoan.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbThanhtoanChitiet.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbThanhtoanChitietCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbThanhtoanChitietController.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbThanhtoanCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbThanhtoanController.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbThanhtoanPhanbotheoPTTT.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbThanhtoanPhanbotheoPTTTCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\KcbThanhtoanPhanbotheoPTTTController.cs" />
+    <Compile Include="VNS\HIS\DAL\LDulieuDk.cs" />
+    <Compile Include="VNS\HIS\DAL\LDulieuDkCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\LDulieuDkController.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruChiphithem.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruChiphithemCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruChiphithemController.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruDmucBuong.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruDmucBuongCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruDmucBuongController.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruDmucGiuongbenh.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruDmucGiuongbenhCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruDmucGiuongbenhController.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruGiabuonggiuong.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruGiabuonggiuongCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruGiabuonggiuongController.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruGoinhapvien.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruGoinhapvienCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruGoinhapvienController.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruPhanbuonggiuong.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruPhanbuonggiuongCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruPhanbuonggiuongController.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruPhieudieutri.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruPhieudieutriCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruPhieudieutriController.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruPhieudinhduong.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruPhieudinhduongCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruPhieudinhduongController.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruPhieuravien.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruPhieuravienCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruPhieuravienController.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruQheDoituongBuonggiuong.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruQheDoituongBuonggiuongCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruQheDoituongBuonggiuongController.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruTamung.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruTamungCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\NoitruTamungController.cs" />
+    <Compile Include="VNS\HIS\DAL\QheBacsiKhoaphong.cs" />
+    <Compile Include="VNS\HIS\DAL\QheBacsiKhoaphongCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\QheBacsiKhoaphongController.cs" />
+    <Compile Include="VNS\HIS\DAL\QheCamchidinhChungphieu.cs" />
+    <Compile Include="VNS\HIS\DAL\QheCamchidinhChungphieuCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\QheCamchidinhChungphieuController.cs" />
+    <Compile Include="VNS\HIS\DAL\QheDautheQloiBhyt.cs" />
+    <Compile Include="VNS\HIS\DAL\QheDautheQloiBhytCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\QheDautheQloiBhytController.cs" />
+    <Compile Include="VNS\HIS\DAL\QheDichvuMauketqua.cs" />
+    <Compile Include="VNS\HIS\DAL\QheDichvuMauketquaCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\QheDichvuMauketquaController.cs" />
+    <Compile Include="VNS\HIS\DAL\QheDoituongDichvucl.cs" />
+    <Compile Include="VNS\HIS\DAL\QheDoituongDichvuclCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\QheDoituongDichvuclController.cs" />
+    <Compile Include="VNS\HIS\DAL\QheDoituongGoidichvu.cs" />
+    <Compile Include="VNS\HIS\DAL\QheDoituongGoidichvuCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\QheDoituongGoidichvuController.cs" />
+    <Compile Include="VNS\HIS\DAL\QheDoituongKho.cs" />
+    <Compile Include="VNS\HIS\DAL\QheDoituongKhoCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\QheDoituongKhoController.cs" />
+    <Compile Include="VNS\HIS\DAL\QheDoituongThuoc.cs" />
+    <Compile Include="VNS\HIS\DAL\QheDoituongThuocCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\QheDoituongThuocController.cs" />
+    <Compile Include="VNS\HIS\DAL\QheNhanvienDanhmuc.cs" />
+    <Compile Include="VNS\HIS\DAL\QheNhanvienDanhmucCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\QheNhanvienDanhmucController.cs" />
+    <Compile Include="VNS\HIS\DAL\QheNhanvienKho.cs" />
+    <Compile Include="VNS\HIS\DAL\QheNhanvienKhoCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\QheNhanvienKhoController.cs" />
+    <Compile Include="VNS\HIS\DAL\QheNhanvienQuyensudung.cs" />
+    <Compile Include="VNS\HIS\DAL\QheNhanvienQuyensudungCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\QheNhanvienQuyensudungController.cs" />
+    <Compile Include="VNS\HIS\DAL\QheNhomnhanvienQuyensudung.cs" />
+    <Compile Include="VNS\HIS\DAL\QheNhomnhanvienQuyensudungCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\QheNhomnhanvienQuyensudungController.cs" />
+    <Compile Include="VNS\HIS\DAL\QheThuoctuongduong.cs" />
+    <Compile Include="VNS\HIS\DAL\QheThuoctuongduongCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\QheThuoctuongduongController.cs" />
+    <Compile Include="VNS\HIS\DAL\Schemas.cs" />
+    <Compile Include="VNS\HIS\DAL\SPs.cs" />
+    <Compile Include="VNS\HIS\DAL\SubSonicHelper.cs" />
+    <Compile Include="VNS\HIS\DAL\SysAdministrator.cs" />
+    <Compile Include="VNS\HIS\DAL\SysAdministratorCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\SysAdministratorController.cs" />
+    <Compile Include="VNS\HIS\DAL\SysConfigRadio.cs" />
+    <Compile Include="VNS\HIS\DAL\SysConfigRadioCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\SysConfigRadioController.cs" />
+    <Compile Include="VNS\HIS\DAL\SysDelegateUser.cs" />
+    <Compile Include="VNS\HIS\DAL\SysDelegateUserCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\SysDelegateUserController.cs" />
+    <Compile Include="VNS\HIS\DAL\SysFunction.cs" />
+    <Compile Include="VNS\HIS\DAL\SysFunctionCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\SysFunctionController.cs" />
+    <Compile Include="VNS\HIS\DAL\SysGroup.cs" />
+    <Compile Include="VNS\HIS\DAL\SysGroupCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\SysGroupController.cs" />
+    <Compile Include="VNS\HIS\DAL\SysGroupRole.cs" />
+    <Compile Include="VNS\HIS\DAL\SysGroupRoleCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\SysGroupRoleController.cs" />
+    <Compile Include="VNS\HIS\DAL\SysGroupUser.cs" />
+    <Compile Include="VNS\HIS\DAL\SysGroupUserCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\SysGroupUserController.cs" />
+    <Compile Include="VNS\HIS\DAL\SysImgAndIcon.cs" />
+    <Compile Include="VNS\HIS\DAL\SysImgAndIconCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\SysImgAndIconController.cs" />
+    <Compile Include="VNS\HIS\DAL\SysLockObject.cs" />
+    <Compile Include="VNS\HIS\DAL\SysLockObjectCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\SysLockObjectController.cs" />
+    <Compile Include="VNS\HIS\DAL\SysManagementUnit.cs" />
+    <Compile Include="VNS\HIS\DAL\SysManagementUnitCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\SysManagementUnitController.cs" />
+    <Compile Include="VNS\HIS\DAL\SysMessage.cs" />
+    <Compile Include="VNS\HIS\DAL\SysMessageCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\SysMessageController.cs" />
+    <Compile Include="VNS\HIS\DAL\SysReport.cs" />
+    <Compile Include="VNS\HIS\DAL\SysReportCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\SysReportController.cs" />
+    <Compile Include="VNS\HIS\DAL\SysRole.cs" />
+    <Compile Include="VNS\HIS\DAL\SysRoleCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\SysRoleController.cs" />
+    <Compile Include="VNS\HIS\DAL\SysRolesForUser.cs" />
+    <Compile Include="VNS\HIS\DAL\SysRolesForUserCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\SysRolesForUserController.cs" />
+    <Compile Include="VNS\HIS\DAL\SysScreen.cs" />
+    <Compile Include="VNS\HIS\DAL\SysScreenCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\SysScreenController.cs" />
+    <Compile Include="VNS\HIS\DAL\SysSequence.cs" />
+    <Compile Include="VNS\HIS\DAL\SysSequenceCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\SysSequenceController.cs" />
+    <Compile Include="VNS\HIS\DAL\SysSystemParameter.cs" />
+    <Compile Include="VNS\HIS\DAL\SysSystemParameterCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\SysSystemParameterController.cs" />
+    <Compile Include="VNS\HIS\DAL\SysTieude.cs" />
+    <Compile Include="VNS\HIS\DAL\SysTieudeCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\SysTieudeController.cs" />
+    <Compile Include="VNS\HIS\DAL\SysTrace.cs" />
+    <Compile Include="VNS\HIS\DAL\SysTraceCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\SysTraceController.cs" />
+    <Compile Include="VNS\HIS\DAL\SysTrinhky.cs" />
+    <Compile Include="VNS\HIS\DAL\SysTrinhkyCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\SysTrinhkyController.cs" />
+    <Compile Include="VNS\HIS\DAL\SysUser.cs" />
+    <Compile Include="VNS\HIS\DAL\SysUserCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\SysUserController.cs" />
+    <Compile Include="VNS\HIS\DAL\SysUserPrinter.cs" />
+    <Compile Include="VNS\HIS\DAL\SysUserPrinterCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\SysUserPrinterController.cs" />
+    <Compile Include="VNS\HIS\DAL\SysVersion.cs" />
+    <Compile Include="VNS\HIS\DAL\SysVersionCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\SysVersionController.cs" />
+    <Compile Include="VNS\HIS\DAL\Tables.cs" />
+    <Compile Include="VNS\HIS\DAL\TBiendongThuoc.cs" />
+    <Compile Include="VNS\HIS\DAL\TBiendongThuocCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\TBiendongThuocController.cs" />
+    <Compile Include="VNS\HIS\DAL\TblKedonthuocTempt.cs" />
+    <Compile Include="VNS\HIS\DAL\TblKedonthuocTemptCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\TblKedonthuocTemptController.cs" />
+    <Compile Include="VNS\HIS\DAL\TDmucKho.cs" />
+    <Compile Include="VNS\HIS\DAL\TDmucKhoCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\TDmucKhoController.cs" />
+    <Compile Include="VNS\HIS\DAL\TDutruThuoc.cs" />
+    <Compile Include="VNS\HIS\DAL\TDutruThuocCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\TDutruThuocController.cs" />
+    <Compile Include="VNS\HIS\DAL\TLichsuChotthuoc.cs" />
+    <Compile Include="VNS\HIS\DAL\TLichsuChotthuocCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\TLichsuChotthuocController.cs" />
+    <Compile Include="VNS\HIS\DAL\TLichsuHieuchinhDonthuoc.cs" />
+    <Compile Include="VNS\HIS\DAL\TLichsuHieuchinhDonthuocChitiet.cs" />
+    <Compile Include="VNS\HIS\DAL\TLichsuHieuchinhDonthuocChitietCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\TLichsuHieuchinhDonthuocChitietController.cs" />
+    <Compile Include="VNS\HIS\DAL\TLichsuHieuchinhDonthuocCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\TLichsuHieuchinhDonthuocController.cs" />
+    <Compile Include="VNS\HIS\DAL\TLog.cs" />
+    <Compile Include="VNS\HIS\DAL\TLogCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\TLogController.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieuCapphatChitiet.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieuCapphatChitietCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieuCapphatChitietController.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieuCapphatNoitru.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieuCapphatNoitruCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieuCapphatNoitruController.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieuNhapxuatthuoc.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieuNhapxuatthuocChitiet.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieuNhapxuatthuocChitietCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieuNhapxuatthuocChitietController.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieuNhapxuatthuocCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieuNhapxuatthuocController.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieutrathuocKholeVekhochan.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieutrathuocKholeVekhochanChitiet.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieutrathuocKholeVekhochanChitietCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieutrathuocKholeVekhochanChitietController.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieutrathuocKholeVekhochanCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieutrathuocKholeVekhochanController.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieutrathuocthua.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieutrathuocthuaCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieutrathuocthuaController.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieuXuatthuocBenhnhan.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieuXuatthuocBenhnhanChitiet.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieuXuatthuocBenhnhanChitietCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieuXuatthuocBenhnhanChitietController.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieuXuatthuocBenhnhanCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\TPhieuXuatthuocBenhnhanController.cs" />
+    <Compile Include="VNS\HIS\DAL\TThethuoc.cs" />
+    <Compile Include="VNS\HIS\DAL\TThethuocCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\TThethuocController.cs" />
+    <Compile Include="VNS\HIS\DAL\TThongtinRavien.cs" />
+    <Compile Include="VNS\HIS\DAL\TThongtinRavienCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\TThongtinRavienController.cs" />
+    <Compile Include="VNS\HIS\DAL\TThuocCapphatChitiet.cs" />
+    <Compile Include="VNS\HIS\DAL\TThuocCapphatChitietCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\TThuocCapphatChitietController.cs" />
+    <Compile Include="VNS\HIS\DAL\TThuockho.cs" />
+    <Compile Include="VNS\HIS\DAL\TThuockhoCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\TThuockhoController.cs" />
+    <Compile Include="VNS\HIS\DAL\TThuocThua.cs" />
+    <Compile Include="VNS\HIS\DAL\TThuocThuaCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\TThuocThuaController.cs" />
+    <Compile Include="VNS\HIS\DAL\TTongChiphi.cs" />
+    <Compile Include="VNS\HIS\DAL\TTongChiphiCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\TTongChiphiController.cs" />
+    <Compile Include="VNS\HIS\DAL\TXuatthuocTheodon.cs" />
+    <Compile Include="VNS\HIS\DAL\TXuatthuocTheodonCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\TXuatthuocTheodonController.cs" />
+    <Compile Include="VNS\HIS\DAL\VDanhmucbenh.cs" />
+    <Compile Include="VNS\HIS\DAL\VDanhmucbenhCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\VDmucDiachinh.cs" />
+    <Compile Include="VNS\HIS\DAL\VDmucDiachinhCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\VDmucDichvucl.cs" />
+    <Compile Include="VNS\HIS\DAL\VDmucDichvuclCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\VDmucDichvuclsChitiet.cs" />
+    <Compile Include="VNS\HIS\DAL\VDmucDichvuclsChitietCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\VDmucDichvukcb.cs" />
+    <Compile Include="VNS\HIS\DAL\VDmucDichvukcbCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\VDmucDoituongbhyt.cs" />
+    <Compile Include="VNS\HIS\DAL\VDmucDoituongbhytCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\VDmucKhoaphong.cs" />
+    <Compile Include="VNS\HIS\DAL\VDmucKhoaphongCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\VDmucNhanvien.cs" />
+    <Compile Include="VNS\HIS\DAL\VDmucNhanvienCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\VDmucNoiKCBBD.cs" />
+    <Compile Include="VNS\HIS\DAL\VDmucNoiKCBBDCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\VDmucThuoc.cs" />
+    <Compile Include="VNS\HIS\DAL\VDmucThuocCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\Views.cs" />
+    <Compile Include="VNS\HIS\DAL\VKcbChidinhcl.cs" />
+    <Compile Include="VNS\HIS\DAL\VKcbChidinhclCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\VKcbDonthuoc.cs" />
+    <Compile Include="VNS\HIS\DAL\VKcbDonthuocCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\VKcbLuotkham.cs" />
+    <Compile Include="VNS\HIS\DAL\VKcbLuotkhamCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\VKcbThanhtoan.cs" />
+    <Compile Include="VNS\HIS\DAL\VKcbThanhtoanCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\VQheDoituongDichvucl.cs" />
+    <Compile Include="VNS\HIS\DAL\VQheDoituongDichvuclCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\VQheDoituongThuoc.cs" />
+    <Compile Include="VNS\HIS\DAL\VQheDoituongThuocCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\VQm.cs" />
+    <Compile Include="VNS\HIS\DAL\VQmCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\VThuocPhieunhapxuat.cs" />
+    <Compile Include="VNS\HIS\DAL\VThuocPhieunhapxuatCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\VTimkiembenhnhan.cs" />
+    <Compile Include="VNS\HIS\DAL\VTimkiembenhnhanCollection.cs" />
+    <Compile Include="VNS\HIS\DAL\VTimkiemThongtinTiepdon.cs" />
+    <Compile Include="VNS\HIS\DAL\VTimkiemThongtinTiepdonCollection.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SubSonic\SubSonic.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C97B}</Project>
+      <Name>SubSonic</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Web\System.Web.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A4}</Project>
+      <Name>System.Web</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml\System.Xml.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A7}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

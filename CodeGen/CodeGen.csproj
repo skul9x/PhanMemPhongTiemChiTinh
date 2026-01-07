@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C92B}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CodeGen</RootNamespace>
+    <AssemblyName>CodeGen</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ApplicationIcon>CodeGen.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DbLinq" />
+    <Reference Include="DbLinq.Localization" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CommonLib\Properties\Resources.cs" />
+    <Compile Include="DbMetal\AbstractParameters.cs" />
+    <Compile Include="DbMetal\CodeGenerator.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DbMetal\CodeGenerator.Designer.cs">
+      <DependentUpon>CodeGenerator.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DbMetal\Configuration\ProvidersSection.cs" />
+    <Compile Include="DbMetal\Generator\AttributeDefinition.cs" />
+    <Compile Include="DbMetal\Generator\CodeWriter.cs" />
+    <Compile Include="DbMetal\Generator\EntityInterface\IImplementation.cs" />
+    <Compile Include="DbMetal\Generator\EntityInterface\Implementation\IModifiedImplementation.cs" />
+    <Compile Include="DbMetal\Generator\EntityInterface\Implementation\INotifyPropertyChangedImplementation.cs" />
+    <Compile Include="DbMetal\Generator\EntityInterface\Implementation\INotifyPropertyChangingImplementation.cs" />
+    <Compile Include="DbMetal\Generator\EntityInterface\Implementation\InterfaceImplementation.cs" />
+    <Compile Include="DbMetal\Generator\GenerationContext.cs" />
+    <Compile Include="DbMetal\Generator\ICodeGenerator.cs" />
+    <Compile Include="DbMetal\Generator\Implementation\CodeDomGenerator\AbstractCodeDomGenerator.cs" />
+    <Compile Include="DbMetal\Generator\Implementation\CodeDomGenerator\CSharpCodeDomGenerator.cs" />
+    <Compile Include="DbMetal\Generator\Implementation\CodeDomGenerator\VisualBasicCodeDomGenerator.cs" />
+    <Compile Include="DbMetal\Generator\Implementation\CodeTextGenerator\CodeGenerator.cs" />
+    <Compile Include="DbMetal\Generator\Implementation\CodeTextGenerator\CSCodeGenerator.cs" />
+    <Compile Include="DbMetal\Generator\Implementation\CodeTextGenerator\CSCodeWriter.cs" />
+    <Compile Include="DbMetal\Generator\Implementation\Processor.cs" />
+    <Compile Include="DbMetal\Generator\IProcessor.cs" />
+    <Compile Include="DbMetal\Generator\ISchemaLoaderFactory.cs" />
+    <Compile Include="DbMetal\Generator\ParameterDefinition.cs" />
+    <Compile Include="DbMetal\Generator\SpecificationDefinition.cs" />
+    <Compile Include="DbMetal\Parameters.cs" />
+    <Compile Include="DbMetal\Program.cs" />
+    <Compile Include="DbMetal\SchemaLoaderFactory.cs" />
+    <Compile Include="DbMetal\Schema\DbmlRename.cs" />
+    <Compile Include="DbMetal\Schema\DbmlRenameLoader.cs" />
+    <Compile Include="DbMetal\Schema\NameAliasesLoader.cs" />
+    <Compile Include="DbMetal\Schema\SchemaPostprocess.cs" />
+    <Compile Include="DbMetal\Schema\TableAlias.cs" />
+    <Compile Include="DbMetal\Utility\EnvironmentExtension.cs" />
+    <Compile Include="DbMetal\Utility\VariableExtension.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="CommonLib\Properties\Resources.resources" />
+    <EmbeddedResource Include="DbMetal\CodeGenerator.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CommonLibrary\CommonLibrary.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C92D}</Project>
+      <Name>CommonLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml\System.Xml.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A7}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

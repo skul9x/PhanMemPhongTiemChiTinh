@@ -1,0 +1,347 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C94E}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Janus.Windows.Schedule</RootNamespace>
+    <AssemblyName>Janus.Windows.Schedule.v3</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Design" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="a.cs" />
+    <Compile Include="AddAction.cs" />
+    <Compile Include="AddAppointmentEventArgs.cs" />
+    <Compile Include="AddAppointmentEventHandler.cs" />
+    <Compile Include="AddNewMode.cs" />
+    <Compile Include="AllowAppointmentDrag.cs" />
+    <Compile Include="AlphaMode.cs" />
+    <Compile Include="Appearance.cs" />
+    <Compile Include="AppointmentCancelEventArgs.cs" />
+    <Compile Include="AppointmentCancelEventHandler.cs" />
+    <Compile Include="AppointmentChange.cs" />
+    <Compile Include="AppointmentChangeCancelEventArgs.cs" />
+    <Compile Include="AppointmentChangeCancelEventHandler.cs" />
+    <Compile Include="AppointmentChangeEventArgs.cs" />
+    <Compile Include="AppointmentChangeEventHandler.cs" />
+    <Compile Include="AppointmentCopiedCancelEventArgs.cs" />
+    <Compile Include="AppointmentCopiedCancelEventHandler.cs" />
+    <Compile Include="AppointmentCopiedEventArgs.cs" />
+    <Compile Include="AppointmentCopiedEventHandler.cs" />
+    <Compile Include="AppointmentDragEventArgs.cs" />
+    <Compile Include="AppointmentDragEventHandler.cs" />
+    <Compile Include="AppointmentDragHelper.cs" />
+    <Compile Include="AppointmentDragType.cs" />
+    <Compile Include="AppointmentEventArgs.cs" />
+    <Compile Include="AppointmentEventHandler.cs" />
+    <Compile Include="AppointmentState.cs" />
+    <Compile Include="BackgroundGradientMode.cs" />
+    <Compile Include="BoldDatesMode.cs" />
+    <Compile Include="BorderFlags.cs" />
+    <Compile Include="BorderStyle.cs" />
+    <Compile Include="Calendar.cs" />
+    <Compile Include="CalendarDayOfWeek.cs" />
+    <Compile Include="CalendarHitTest.cs" />
+    <Compile Include="CalendarSelectionStyle.cs" />
+    <Compile Include="ClockStyle.cs" />
+    <Compile Include="ConditionOperator.cs" />
+    <Compile Include="DailyRecurrenceMode.cs" />
+    <Compile Include="DataMemberMapping.cs" />
+    <Compile Include="DateCollection.cs" />
+    <Compile Include="DateRange.cs" />
+    <Compile Include="DayOfWeekAbbreviation.cs" />
+    <Compile Include="DayViewPrintMode.cs" />
+    <Compile Include="Design\AppointmentOwnerConverter.cs" />
+    <Compile Include="Design\ColorSchemeConverter.cs" />
+    <Compile Include="Design\ColorSchemeEditor.cs" />
+    <Compile Include="Design\DataMemberEditor.cs" />
+    <Compile Include="Design\DataSourceFieldsConverter.cs" />
+    <Compile Include="Design\DataSourceFieldsEditor.cs" />
+    <Compile Include="Design\DateRangeConverter.cs" />
+    <Compile Include="Design\DateTimeConverter.cs" />
+    <Compile Include="Design\DateTimeEditor.cs" />
+    <Compile Include="Design\ExceptionConverter.cs" />
+    <Compile Include="Design\FieldConverter.cs" />
+    <Compile Include="Design\FieldEditor.cs" />
+    <Compile Include="Design\FilterConditionConverter.cs" />
+    <Compile Include="Design\FilterConditionEditor.cs" />
+    <Compile Include="Design\ImageEditor.cs" />
+    <Compile Include="Design\ImageIndexConverter.cs" />
+    <Compile Include="Design\ImageIndexEditor.cs" />
+    <Compile Include="Design\ImageKeyConverter.cs" />
+    <Compile Include="Design\ImageKeyEditor.cs" />
+    <Compile Include="Design\JNSAG.cs" />
+    <Compile Include="Design\JNSAM.cs" />
+    <Compile Include="Design\JNSAN.cs" />
+    <Compile Include="Design\JNSAX.cs" />
+    <Compile Include="Design\JNSB.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\JNSB.Designer.cs">
+      <DependentUpon>JNSB.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\JNSBB.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\JNSBB.Designer.cs">
+      <DependentUpon>JNSBB.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\JNSD.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\JNSD.Designer.cs">
+      <DependentUpon>JNSD.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\JNSE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\JNSE.Designer.cs">
+      <DependentUpon>JNSE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\JNSR.cs" />
+    <Compile Include="Design\JNSS.cs" />
+    <Compile Include="Design\RecurrencePatternConverter.cs" />
+    <Compile Include="Design\RecurrencePatternEditor.cs" />
+    <Compile Include="Design\ScheduleDesigner.cs" />
+    <Compile Include="Design\ScheduleFieldConverter.cs" />
+    <Compile Include="Design\ScheduleFilterConditionConverter.cs" />
+    <Compile Include="Design\ScheduleFormatConditionConverter.cs" />
+    <Compile Include="Design\ScheduleLayoutSerializer.cs" />
+    <Compile Include="Design\ScheduleStoredFilterConverter.cs" />
+    <Compile Include="Design\TableFilterConditionEditor.cs" />
+    <Compile Include="Design\TableFilterConverter.cs" />
+    <Compile Include="Design\ToolbarOptions.cs" />
+    <Compile Include="DragType.cs" />
+    <Compile Include="DrawScheduleAreaEventArgs.cs" />
+    <Compile Include="DrawScheduleEventHandler.cs" />
+    <Compile Include="DroppingAppointmentEventArgs.cs" />
+    <Compile Include="DroppingAppointmentEventHandler.cs" />
+    <Compile Include="EditControls\JNSAD.cs" />
+    <Compile Include="EditControls\JNSAE.cs" />
+    <Compile Include="EditControls\JNSAF.cs" />
+    <Compile Include="EditControls\JNSAL.cs" />
+    <Compile Include="EditControls\JNSK.cs" />
+    <Compile Include="EditControls\JNSX.cs" />
+    <Compile Include="EditType.cs" />
+    <Compile Include="FieldEditType.cs" />
+    <Compile Include="FindButtonType.cs" />
+    <Compile Include="FlagsEnumConverter.cs" />
+    <Compile Include="FlagsEnumEditor.cs" />
+    <Compile Include="GetNewObjectEventArgs.cs" />
+    <Compile Include="GetNewObjectEventHandler.cs" />
+    <Compile Include="HiddenAppointmentMode.cs" />
+    <Compile Include="HiddenAppointmentsEventArgs.cs" />
+    <Compile Include="HiddenAppointmentsEventHandler.cs" />
+    <Compile Include="HideSelection.cs" />
+    <Compile Include="HitTest.cs" />
+    <Compile Include="HourEvenOdd.cs" />
+    <Compile Include="HourRangeConverter.cs" />
+    <Compile Include="IFilterCondition.cs" />
+    <Compile Include="ImageDrawMode.cs" />
+    <Compile Include="ImageSource.cs" />
+    <Compile Include="Interval.cs" />
+    <Compile Include="JNSA.cs" />
+    <Compile Include="JNSAA.cs" />
+    <Compile Include="JNSAB.cs" />
+    <Compile Include="JNSAC.cs" />
+    <Compile Include="JNSAH.cs" />
+    <Compile Include="JNSAI.cs" />
+    <Compile Include="JNSAJ.cs" />
+    <Compile Include="JNSAK.cs" />
+    <Compile Include="JNSAO.cs" />
+    <Compile Include="JNSAP.cs" />
+    <Compile Include="JNSAQ.cs" />
+    <Compile Include="JNSAR.cs" />
+    <Compile Include="JNSAS.cs" />
+    <Compile Include="JNSAT.cs" />
+    <Compile Include="JNSAU.cs" />
+    <Compile Include="JNSAV.cs" />
+    <Compile Include="JNSAW.cs" />
+    <Compile Include="JNSAY.cs" />
+    <Compile Include="JNSAZ.cs" />
+    <Compile Include="JNSBC.cs" />
+    <Compile Include="JNSBD.cs" />
+    <Compile Include="JNSC.cs" />
+    <Compile Include="JNSF.cs" />
+    <Compile Include="JNSG.cs" />
+    <Compile Include="JNSH.cs" />
+    <Compile Include="JNSI.cs" />
+    <Compile Include="JNSJ.cs" />
+    <Compile Include="JNSL.cs" />
+    <Compile Include="JNSM.cs" />
+    <Compile Include="JNSN.cs" />
+    <Compile Include="JNSO.cs" />
+    <Compile Include="JNSP.cs" />
+    <Compile Include="JNSQ.cs" />
+    <Compile Include="JNST.cs" />
+    <Compile Include="JNSU.cs" />
+    <Compile Include="JNSV.cs" />
+    <Compile Include="JNSW.cs" />
+    <Compile Include="JNSY.cs" />
+    <Compile Include="JNSZ.cs" />
+    <Compile Include="LayoutPages.cs" />
+    <Compile Include="LogicalOperator.cs" />
+    <Compile Include="MenuType.cs" />
+    <Compile Include="MonthViewHeaderNaming.cs" />
+    <Compile Include="OccurrenceInMonth.cs" />
+    <Compile Include="Office2007ColorScheme.cs" />
+    <Compile Include="ON.cs" />
+    <Compile Include="OwnerDrawnArea.cs" />
+    <Compile Include="PersistenceMode.cs" />
+    <Compile Include="PredefinedStyle.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="QueryHourRangeEventArgs.cs" />
+    <Compile Include="QueryHourRangeEventHandler.cs" />
+    <Compile Include="RecurrenceAppointmentCollection.cs" />
+    <Compile Include="RecurrenceEndMode.cs" />
+    <Compile Include="RecurrenceException.cs" />
+    <Compile Include="RecurrenceExceptionCollection.cs" />
+    <Compile Include="RecurrenceForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RecurrenceForm.Designer.cs">
+      <DependentUpon>RecurrenceForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RecurrencePattern.cs" />
+    <Compile Include="RecurrencePatternBase.cs" />
+    <Compile Include="RecurrenceState.cs" />
+    <Compile Include="RecurrenceType.cs" />
+    <Compile Include="Reminder.cs" />
+    <Compile Include="RemovingRecurrentAppointmentEventArgs.cs" />
+    <Compile Include="RemovingRecurrentAppointmentEventHandler.cs" />
+    <Compile Include="ResourceFile.cs" />
+    <Compile Include="Schedule.cs" />
+    <Compile Include="ScheduleAppointment.cs" />
+    <Compile Include="ScheduleAppointmentCollection.cs" />
+    <Compile Include="ScheduleAppointmentOwner.cs" />
+    <Compile Include="ScheduleAppointmentOwnerCollection.cs" />
+    <Compile Include="ScheduleArea.cs" />
+    <Compile Include="ScheduleDayOfWeek.cs" />
+    <Compile Include="ScheduleField.cs" />
+    <Compile Include="ScheduleFieldCollection.cs" />
+    <Compile Include="ScheduleFilterCondition.cs" />
+    <Compile Include="ScheduleFilterConditionCollection.cs" />
+    <Compile Include="ScheduleFormatCondition.cs" />
+    <Compile Include="ScheduleFormatConditionCollection.cs" />
+    <Compile Include="ScheduleFormatStyle.cs" />
+    <Compile Include="ScheduleHourRange.cs" />
+    <Compile Include="ScheduleHourRangeCollection.cs" />
+    <Compile Include="ScheduleLayout.cs" />
+    <Compile Include="ScheduleLayoutCollection.cs" />
+    <Compile Include="ScheduleLayoutConverter.cs" />
+    <Compile Include="ScheduleLicenseProvider.cs" />
+    <Compile Include="SchedulePrintDocument.cs" />
+    <Compile Include="ScheduleSelectedAppointments.cs" />
+    <Compile Include="ScheduleStoredFilter.cs" />
+    <Compile Include="ScheduleStoredFilterCollection.cs" />
+    <Compile Include="ScheduleView.cs" />
+    <Compile Include="ScheduleVisualStyleAreas.cs" />
+    <Compile Include="ScheduleWatermarkImage.cs" />
+    <Compile Include="ScrollableBase.cs" />
+    <Compile Include="ScrollAreaType.cs" />
+    <Compile Include="ScrollBars.cs" />
+    <Compile Include="ScrollBarStyle.cs" />
+    <Compile Include="ScrollBarType.cs" />
+    <Compile Include="ThemedArea.cs" />
+    <Compile Include="TimeFormat.cs" />
+    <Compile Include="TimeHintOnAppointments.cs" />
+    <Compile Include="TriState.cs" />
+    <Compile Include="ValidatingAppointmentTextEventArgs.cs" />
+    <Compile Include="ValidatingAppointmentTextEventHandler.cs" />
+    <Compile Include="VerticalScrollBar.cs" />
+    <Compile Include="VisualStyle.cs" />
+    <Compile Include="WashMode.cs" />
+    <Compile Include="WorkingHourException.cs" />
+    <Compile Include="WorkingHourExceptionCollection.cs" />
+    <Compile Include="WorkingHourRecurrencePattern.cs" />
+    <Compile Include="WorkingHoursSchema.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Calendar.bmp" />
+    <EmbeddedResource Include="Calendar.resources" />
+    <EmbeddedResource Include="Design\JNSAG.resources" />
+    <EmbeddedResource Include="Design\JNSAN.resources" />
+    <EmbeddedResource Include="Design\JNSAX.resources" />
+    <EmbeddedResource Include="Design\JNSBB.resources" />
+    <EmbeddedResource Include="Design\JNSD.resources" />
+    <EmbeddedResource Include="Design\JNSE.resources" />
+    <EmbeddedResource Include="Design\JNSS.resources" />
+    <EmbeddedResource Include="EditControls\JNSAD.resources" />
+    <EmbeddedResource Include="EditControls\JNSAL.resources" />
+    <EmbeddedResource Include="EditControls\JNSK.resources" />
+    <EmbeddedResource Include="EditControls\JNSX.resources" />
+    <EmbeddedResource Include="JNSAS.resources" />
+    <EmbeddedResource Include="JNSI.resources" />
+    <EmbeddedResource Include="JNSQ.resources" />
+    <EmbeddedResource Include="RecurrenceForm.resources" />
+    <EmbeddedResource Include="ResourceFile.resources" />
+    <EmbeddedResource Include="Schedule.bmp" />
+    <EmbeddedResource Include="Schedule.resources" />
+    <EmbeddedResource Include="SchedulePrintDocument.bmp" />
+    <EmbeddedResource Include="SchedulePrintDocument.resources" />
+    <EmbeddedResource Include="ScrollableBase.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Janus.Windows.Common.v3\Janus.Windows.Common.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C949}</Project>
+      <Name>Janus.Windows.Common.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml\System.Xml.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A7}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

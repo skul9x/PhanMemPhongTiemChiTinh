@@ -1,0 +1,678 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C94C}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Janus.Windows.GridEX</RootNamespace>
+    <AssemblyName>Janus.Windows.GridEX.v3</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Design" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="a.cs" />
+    <Compile Include="AggregateFunction.cs" />
+    <Compile Include="AlphaMode.cs" />
+    <Compile Include="Appearance.cs" />
+    <Compile Include="BackgroundGradientMode.cs" />
+    <Compile Include="BackgroundImageDrawMode.cs" />
+    <Compile Include="BorderFlags.cs" />
+    <Compile Include="BorderStyle.cs" />
+    <Compile Include="BoundMode.cs" />
+    <Compile Include="ButtonAppearance.cs" />
+    <Compile Include="ButtonStyle.cs" />
+    <Compile Include="CardViewGridlines.cs" />
+    <Compile Include="CellButtonDisplayMode.cs" />
+    <Compile Include="CellLayoutMode.cs" />
+    <Compile Include="CellSelectionMode.cs" />
+    <Compile Include="CellToolTip.cs" />
+    <Compile Include="CheckBoxAlignment.cs" />
+    <Compile Include="CheckedComboUpdateMode.cs" />
+    <Compile Include="CheckStateChangeType.cs" />
+    <Compile Include="ColumnActionCancelEventArgs.cs" />
+    <Compile Include="ColumnActionCancelEventHandler.cs" />
+    <Compile Include="ColumnActionEventArgs.cs" />
+    <Compile Include="ColumnActionEventHandler.cs" />
+    <Compile Include="ColumnAutoSizeMode.cs" />
+    <Compile Include="ColumnBoundMode.cs" />
+    <Compile Include="ColumnCompareTarget.cs" />
+    <Compile Include="ColumnOwnerDrawnMode.cs" />
+    <Compile Include="ColumnPrintMode.cs" />
+    <Compile Include="ColumnSetActionCancelEventArgs.cs" />
+    <Compile Include="ColumnSetActionCancelEventHandler.cs" />
+    <Compile Include="ColumnSetNavigation.cs" />
+    <Compile Include="ColumnType.cs" />
+    <Compile Include="ComboDropDownHideEventArgs.cs" />
+    <Compile Include="ComboDropDownHideEventHandler.cs" />
+    <Compile Include="ComboStyle.cs" />
+    <Compile Include="ComboThemedArea.cs" />
+    <Compile Include="ConditionOperator.cs" />
+    <Compile Include="ControlStyle.cs" />
+    <Compile Include="ControlThemedAreas.cs" />
+    <Compile Include="CreateMultipleValueItemEventArgs.cs" />
+    <Compile Include="CreateMultipleValueItemEventHandler.cs" />
+    <Compile Include="CurrentCellChangingEventArgs.cs" />
+    <Compile Include="CurrentCellChangingEventHandler.cs" />
+    <Compile Include="CustomGroupType.cs" />
+    <Compile Include="Data\JNSBV.cs" />
+    <Compile Include="Data\JNSCB.cs" />
+    <Compile Include="Data\JNSCT.cs" />
+    <Compile Include="Data\JNSCZ.cs" />
+    <Compile Include="Data\JNSDA.cs" />
+    <Compile Include="Data\JNSDG.cs" />
+    <Compile Include="Data\JNSEE.cs" />
+    <Compile Include="Design\CheckedComboBoxDesigner.cs" />
+    <Compile Include="Design\ColorSchemeConverter.cs" />
+    <Compile Include="Design\ColorSchemeEditor.cs" />
+    <Compile Include="Design\ColumnConverter.cs" />
+    <Compile Include="Design\ColumnEditor.cs" />
+    <Compile Include="Design\CompositeColumnConverter.cs" />
+    <Compile Include="Design\CompositeColumnsEditor.cs" />
+    <Compile Include="Design\CustomGroupConverter.cs" />
+    <Compile Include="Design\CustomGroupEditor.cs" />
+    <Compile Include="Design\CustomGroupRowsEditor.cs" />
+    <Compile Include="Design\DataMemberEditor.cs" />
+    <Compile Include="Design\DataSourceDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\DataSourceDialog.Designer.cs">
+      <DependentUpon>DataSourceDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\DataSourceFieldsConverter.cs" />
+    <Compile Include="Design\DataSourceFieldsEditor.cs" />
+    <Compile Include="Design\Designer\JNSCA.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\Designer\JNSCA.Designer.cs">
+      <DependentUpon>JNSCA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\Designer\JNSCL.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\Designer\JNSCL.Designer.cs">
+      <DependentUpon>JNSCL.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\Designer\JNSCM.cs" />
+    <Compile Include="Design\Designer\JNSCX.cs" />
+    <Compile Include="Design\Designer\JNSDF.cs" />
+    <Compile Include="Design\Designer\JNSDP.cs" />
+    <Compile Include="Design\Designer\JNSEP.cs" />
+    <Compile Include="Design\Designer\JNSH.cs" />
+    <Compile Include="Design\Designer\JNSI.cs" />
+    <Compile Include="Design\Designer\ToolbarOptions.cs" />
+    <Compile Include="Design\DropDownConverter.cs" />
+    <Compile Include="Design\DropDownEditor.cs" />
+    <Compile Include="Design\EditBaseDesigner.cs" />
+    <Compile Include="Design\EditBoxImageIndexConverter.cs" />
+    <Compile Include="Design\EditBoxImageIndexEditor.cs" />
+    <Compile Include="Design\FilterConditionConverter.cs" />
+    <Compile Include="Design\FilterConditionEditor.cs" />
+    <Compile Include="Design\FlagsEnumConverter.cs" />
+    <Compile Include="Design\FlagsEnumEditor.cs" />
+    <Compile Include="Design\FormatStylePropertyEditor.cs" />
+    <Compile Include="Design\GridEXDesigner.cs" />
+    <Compile Include="Design\GridEXLayoutConverter.cs" />
+    <Compile Include="Design\GridEXLayoutSerializer.cs" />
+    <Compile Include="Design\ImageEditor.cs" />
+    <Compile Include="Design\ImageIndexConverter.cs" />
+    <Compile Include="Design\ImageIndexEditor.cs" />
+    <Compile Include="Design\InputMaskEditor.cs" />
+    <Compile Include="Design\JNSBF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\JNSBF.Designer.cs">
+      <DependentUpon>JNSBF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\JNSBN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\JNSBN.Designer.cs">
+      <DependentUpon>JNSBN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\JNSBO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\JNSBO.Designer.cs">
+      <DependentUpon>JNSBO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\JNSBP.cs" />
+    <Compile Include="Design\JNSBU.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\JNSBU.Designer.cs">
+      <DependentUpon>JNSBU.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\JNSCY.cs" />
+    <Compile Include="Design\JNSDW.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\JNSDW.Designer.cs">
+      <DependentUpon>JNSDW.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\JNSDX.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\JNSDX.Designer.cs">
+      <DependentUpon>JNSDX.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\JNSDY.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\JNSDY.Designer.cs">
+      <DependentUpon>JNSDY.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\JNSEO.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\JNSEO.Designer.cs">
+      <DependentUpon>JNSEO.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\JNSEQ.cs" />
+    <Compile Include="Design\JNSF.cs" />
+    <Compile Include="Design\JNSG.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\JNSG.Designer.cs">
+      <DependentUpon>JNSG.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\JNSJ.cs" />
+    <Compile Include="Design\JNSX.cs" />
+    <Compile Include="Design\JNSY.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\JNSY.Designer.cs">
+      <DependentUpon>JNSY.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\JNSZ.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\JNSZ.Designer.cs">
+      <DependentUpon>JNSZ.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\MultiColumnComboDesigner.cs" />
+    <Compile Include="Design\ObjectTypeConverter.cs" />
+    <Compile Include="Design\ObjectTypeDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\ObjectTypeDialog.Designer.cs">
+      <DependentUpon>ObjectTypeDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\ObjectTypeEditor.cs" />
+    <Compile Include="Design\TableFilterConditionEditor.cs" />
+    <Compile Include="Design\TableFilterConverter.cs" />
+    <Compile Include="Design\ValueConverter.cs" />
+    <Compile Include="Design\ValueListDesigner.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Design\ValueListDesigner.Designer.cs">
+      <DependentUpon>ValueListDesigner.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Design\ValueListEditor.cs" />
+    <Compile Include="DrawGridAreaEventArgs.cs" />
+    <Compile Include="DrawGridAreaEventHandler.cs" />
+    <Compile Include="DropDownHideEventArgs.cs" />
+    <Compile Include="DropDownHideEventHandler.cs" />
+    <Compile Include="EditControls\Calendar\DayOfWeekAbbreviationEnum.cs" />
+    <Compile Include="EditControls\Calendar\DaysOfWeekEnum.cs" />
+    <Compile Include="EditControls\Calendar\JNSBS.cs" />
+    <Compile Include="EditControls\Calendar\JNSBT.cs" />
+    <Compile Include="EditControls\Calendar\JNSCG.cs" />
+    <Compile Include="EditControls\Calendar\JNSDN.cs" />
+    <Compile Include="EditControls\Calendar\JNSDO.cs" />
+    <Compile Include="EditControls\Calendar\JNSEL.cs" />
+    <Compile Include="EditControls\Calendar\JNSEM.cs" />
+    <Compile Include="EditControls\Calendar\JNSEN.cs" />
+    <Compile Include="EditControls\Calendar\SelectionStyleEnum.cs" />
+    <Compile Include="EditControls\CheckedBoxNotInListEventArs.cs" />
+    <Compile Include="EditControls\CheckedBoxNotInListEventHandler.cs" />
+    <Compile Include="EditControls\CheckedComboBox.cs" />
+    <Compile Include="EditControls\ComboBase.cs" />
+    <Compile Include="EditControls\EditBase.cs" />
+    <Compile Include="EditControls\EditBox.cs" />
+    <Compile Include="EditControls\EditButton.cs" />
+    <Compile Include="EditControls\EditButtonStyle.cs" />
+    <Compile Include="EditControls\EditButtonType.cs" />
+    <Compile Include="EditControls\EditStyle.cs" />
+    <Compile Include="EditControls\HideDropDownAction.cs" />
+    <Compile Include="EditControls\IntegerUpDown.cs" />
+    <Compile Include="EditControls\JNSBA.cs" />
+    <Compile Include="EditControls\JNSBB.cs" />
+    <Compile Include="EditControls\JNSBC.cs" />
+    <Compile Include="EditControls\JNSBD.cs" />
+    <Compile Include="EditControls\JNSBE.cs" />
+    <Compile Include="EditControls\JNSBM.cs" />
+    <Compile Include="EditControls\JNSBR.cs" />
+    <Compile Include="EditControls\JNSCF.cs" />
+    <Compile Include="EditControls\JNSCO.cs" />
+    <Compile Include="EditControls\JNSCP.cs" />
+    <Compile Include="EditControls\JNSCQ.cs" />
+    <Compile Include="EditControls\JNSCR.cs" />
+    <Compile Include="EditControls\JNSCS.cs" />
+    <Compile Include="EditControls\JNSCV.cs" />
+    <Compile Include="EditControls\JNSCW.cs" />
+    <Compile Include="EditControls\JNSD.cs" />
+    <Compile Include="EditControls\JNSDM.cs" />
+    <Compile Include="EditControls\JNSDR.cs" />
+    <Compile Include="EditControls\JNSDS.cs" />
+    <Compile Include="EditControls\JNSDT.cs" />
+    <Compile Include="EditControls\JNSDU.cs" />
+    <Compile Include="EditControls\JNSE.cs" />
+    <Compile Include="EditControls\JNSED.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EditControls\JNSED.Designer.cs">
+      <DependentUpon>JNSED.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EditControls\JNSEI.cs" />
+    <Compile Include="EditControls\JNSEJ.cs" />
+    <Compile Include="EditControls\JNSEK.cs" />
+    <Compile Include="EditControls\JNST.cs" />
+    <Compile Include="EditControls\JNSU.cs" />
+    <Compile Include="EditControls\JNSV.cs" />
+    <Compile Include="EditControls\JNSW.cs" />
+    <Compile Include="EditControls\MaskedEditBox.cs" />
+    <Compile Include="EditControls\MaskEdit.cs" />
+    <Compile Include="EditControls\MultiColumnCombo.cs" />
+    <Compile Include="EditControls\NavigatorButton.cs" />
+    <Compile Include="EditControls\NumericEdit.cs" />
+    <Compile Include="EditControls\NumericEditBox.cs" />
+    <Compile Include="EditControls\UpDownBase.cs" />
+    <Compile Include="EditControls\ValueListUpDown.cs" />
+    <Compile Include="EditingCellEventArgs.cs" />
+    <Compile Include="EditingCellEventHandler.cs" />
+    <Compile Include="EditMode.cs" />
+    <Compile Include="EditTarget.cs" />
+    <Compile Include="EditType.cs" />
+    <Compile Include="EndCustomEditEventArgs.cs" />
+    <Compile Include="EndCustomEditEventHandler.cs" />
+    <Compile Include="EnterKeyBehavior.cs" />
+    <Compile Include="ErrorEventArgs.cs" />
+    <Compile Include="ErrorEventHandler.cs" />
+    <Compile Include="ExportMode.cs" />
+    <Compile Include="Export\GridEXExporter.cs" />
+    <Compile Include="Export\JNSBJ.cs" />
+    <Compile Include="Export\JNSBK.cs" />
+    <Compile Include="Export\JNSBL.cs" />
+    <Compile Include="Export\JNSCE.cs" />
+    <Compile Include="Export\JNSCU.cs" />
+    <Compile Include="Export\JNSDE.cs" />
+    <Compile Include="Export\JNSS.cs" />
+    <Compile Include="FilterConditionOperator.cs" />
+    <Compile Include="FilterEditType.cs" />
+    <Compile Include="FilterMode.cs" />
+    <Compile Include="FilterRowButtonStyle.cs" />
+    <Compile Include="FilterRowUpdateMode.cs" />
+    <Compile Include="FitColumnsMode.cs" />
+    <Compile Include="FlatBorderHoverBehavior.cs" />
+    <Compile Include="FocusCellDisplayMode.cs" />
+    <Compile Include="FocusStyle.cs" />
+    <Compile Include="FormatMode.cs" />
+    <Compile Include="GetChildListEventArgs.cs" />
+    <Compile Include="GetChildListEventHandler.cs" />
+    <Compile Include="GetNewRowEventArgs.cs" />
+    <Compile Include="GetNewRowEventHandler.cs" />
+    <Compile Include="GridArea.cs" />
+    <Compile Include="GridColors.cs" />
+    <Compile Include="GridEX.cs" />
+    <Compile Include="GridEXBuiltInText.cs" />
+    <Compile Include="GridEXBuiltInTextList.cs" />
+    <Compile Include="GridEXCell.cs" />
+    <Compile Include="GridEXCellCollection.cs" />
+    <Compile Include="GridEXChildTableCollection.cs" />
+    <Compile Include="GridEXColumn.cs" />
+    <Compile Include="GridEXColumnCollection.cs" />
+    <Compile Include="GridEXColumnSet.cs" />
+    <Compile Include="GridEXColumnSetCollection.cs" />
+    <Compile Include="GridEXCustomGroup.cs" />
+    <Compile Include="GridEXCustomGroupCollection.cs" />
+    <Compile Include="GridEXCustomGroupRow.cs" />
+    <Compile Include="GridEXCustomGroupRowCollection.cs" />
+    <Compile Include="GridEXDropDown.cs" />
+    <Compile Include="GridEXDropDownCollection.cs" />
+    <Compile Include="GridEXFieldChooser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GridEXFieldChooser.Designer.cs">
+      <DependentUpon>GridEXFieldChooser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GridEXFieldChooserControl.cs" />
+    <Compile Include="GridEXFilterCondition.cs" />
+    <Compile Include="GridEXFilterConditionCollection.cs" />
+    <Compile Include="GridEXFormatCondition.cs" />
+    <Compile Include="GridEXFormatConditionCollection.cs" />
+    <Compile Include="GridEXFormatStyle.cs" />
+    <Compile Include="GridEXFormatStyleCollection.cs" />
+    <Compile Include="GridEXGroup.cs" />
+    <Compile Include="GridEXGroupCollection.cs" />
+    <Compile Include="GridEXGroupHeaderTotal.cs" />
+    <Compile Include="GridEXGroupHeaderTotalCollection.cs" />
+    <Compile Include="GridEXLayout.cs" />
+    <Compile Include="GridEXLayoutCollection.cs" />
+    <Compile Include="GridEXLicenseProvider.cs" />
+    <Compile Include="GridEXOwnerDrawnArea.cs" />
+    <Compile Include="GridEXPrintDocument.cs" />
+    <Compile Include="GridEXRow.cs" />
+    <Compile Include="GridEXSelectedItem.cs" />
+    <Compile Include="GridEXSelectedItemCollection.cs" />
+    <Compile Include="GridEXSelfReferencingSettings.cs" />
+    <Compile Include="GridEXSortKey.cs" />
+    <Compile Include="GridEXSortKeyCollection.cs" />
+    <Compile Include="GridEXStoredFilter.cs" />
+    <Compile Include="GridEXStoredFilterCollection.cs" />
+    <Compile Include="GridEXTable.cs" />
+    <Compile Include="GridEXTableCollection.cs" />
+    <Compile Include="GridEXValueListItem.cs" />
+    <Compile Include="GridEXValueListItemCollection.cs" />
+    <Compile Include="GridEXVisualStyleAreas.cs" />
+    <Compile Include="GridEXWatermarkImage.cs" />
+    <Compile Include="GridImages.cs" />
+    <Compile Include="GridLines.cs" />
+    <Compile Include="GridLineStyle.cs" />
+    <Compile Include="GridStyleArea.cs" />
+    <Compile Include="GroupActionCancelEventArgs.cs" />
+    <Compile Include="GroupActionCancelEventHandler.cs" />
+    <Compile Include="GroupActionEventArgs.cs" />
+    <Compile Include="GroupActionEventHandler.cs" />
+    <Compile Include="GroupChangeAction.cs" />
+    <Compile Include="GroupInterval.cs" />
+    <Compile Include="GroupMode.cs" />
+    <Compile Include="GroupRowVisualStyle.cs" />
+    <Compile Include="GroupsChangedEventArgs.cs" />
+    <Compile Include="GroupsChangedEventHandler.cs" />
+    <Compile Include="GroupsChangingEventArgs.cs" />
+    <Compile Include="GroupsChangingEventHandler.cs" />
+    <Compile Include="GroupTotals.cs" />
+    <Compile Include="HeaderOrder.cs" />
+    <Compile Include="HideSelection.cs" />
+    <Compile Include="HierarchicalGroupMode.cs" />
+    <Compile Include="HierarchicalMode.cs" />
+    <Compile Include="HoverMode.cs" />
+    <Compile Include="IFilterCondition.cs" />
+    <Compile Include="ImageHorizontalAlignment.cs" />
+    <Compile Include="ImageSource.cs" />
+    <Compile Include="ImageVerticalAlignment.cs" />
+    <Compile Include="IncrementalSearchMode.cs" />
+    <Compile Include="InheritableBoolean.cs" />
+    <Compile Include="InitCustomEditEventArgs.cs" />
+    <Compile Include="InitCustomEditEventHandler.cs" />
+    <Compile Include="InputMaskErrorAction.cs" />
+    <Compile Include="InputMaskErrorEventArgs.cs" />
+    <Compile Include="InputMaskErrorEventHandler.cs" />
+    <Compile Include="Internal\IFormatStyleOwner.cs" />
+    <Compile Include="Internal\IJanusContainer.cs" />
+    <Compile Include="Internal\JNSA.cs" />
+    <Compile Include="Internal\JNSAA.cs" />
+    <Compile Include="Internal\JNSAB.cs" />
+    <Compile Include="Internal\JNSAC.cs" />
+    <Compile Include="Internal\JNSAD.cs" />
+    <Compile Include="Internal\JNSAE.cs" />
+    <Compile Include="Internal\JNSAF.cs" />
+    <Compile Include="Internal\JNSAG.cs" />
+    <Compile Include="Internal\JNSAH.cs" />
+    <Compile Include="Internal\JNSAI.cs" />
+    <Compile Include="Internal\JNSAJ.cs" />
+    <Compile Include="Internal\JNSAK.cs" />
+    <Compile Include="Internal\JNSAL.cs" />
+    <Compile Include="Internal\JNSAM.cs" />
+    <Compile Include="Internal\JNSAN.cs" />
+    <Compile Include="Internal\JNSAO.cs" />
+    <Compile Include="Internal\JNSAP.cs" />
+    <Compile Include="Internal\JNSAQ.cs" />
+    <Compile Include="Internal\JNSAR.cs" />
+    <Compile Include="Internal\JNSAS.cs" />
+    <Compile Include="Internal\JNSAT.cs" />
+    <Compile Include="Internal\JNSAU.cs" />
+    <Compile Include="Internal\JNSAV.cs" />
+    <Compile Include="Internal\JNSAW.cs" />
+    <Compile Include="Internal\JNSAX.cs" />
+    <Compile Include="Internal\JNSAY.cs" />
+    <Compile Include="Internal\JNSAZ.cs" />
+    <Compile Include="Internal\JNSBH.cs" />
+    <Compile Include="Internal\JNSBQ.cs" />
+    <Compile Include="Internal\JNSBW.cs" />
+    <Compile Include="Internal\JNSBX.cs" />
+    <Compile Include="Internal\JNSBY.cs" />
+    <Compile Include="Internal\JNSCC.cs" />
+    <Compile Include="Internal\JNSCH.cs" />
+    <Compile Include="Internal\JNSCI.cs" />
+    <Compile Include="Internal\JNSDC.cs" />
+    <Compile Include="Internal\JNSDD.cs" />
+    <Compile Include="Internal\JNSDH.cs" />
+    <Compile Include="Internal\JNSDI.cs" />
+    <Compile Include="Internal\JNSDJ.cs" />
+    <Compile Include="Internal\JNSDK.cs" />
+    <Compile Include="Internal\JNSDL.cs" />
+    <Compile Include="Internal\JNSDV.cs" />
+    <Compile Include="Internal\JNSDZ.cs" />
+    <Compile Include="Internal\JNSEA.cs" />
+    <Compile Include="Internal\JNSEB.cs" />
+    <Compile Include="Internal\JNSEC.cs" />
+    <Compile Include="Internal\JNSEF.cs" />
+    <Compile Include="Internal\JNSEG.cs" />
+    <Compile Include="Internal\JNSEH.cs" />
+    <Compile Include="Internal\JNSK.cs" />
+    <Compile Include="Internal\JNSL.cs" />
+    <Compile Include="Internal\JNSM.cs" />
+    <Compile Include="Internal\JNSN.cs" />
+    <Compile Include="Internal\JNSO.cs" />
+    <Compile Include="Internal\JNSP.cs" />
+    <Compile Include="Internal\JNSQ.cs" />
+    <Compile Include="Internal\LayoutItemType.cs" />
+    <Compile Include="Internal\LayoutRowType.cs" />
+    <Compile Include="InvalidValueAction.cs" />
+    <Compile Include="JNSB.cs" />
+    <Compile Include="JNSBI.cs" />
+    <Compile Include="JNSBZ.cs" />
+    <Compile Include="JNSC.cs" />
+    <Compile Include="JNSCD.cs" />
+    <Compile Include="JNSCJ.cs" />
+    <Compile Include="JNSCK.cs" />
+    <Compile Include="JNSDB.cs" />
+    <Compile Include="JNSDQ.cs" />
+    <Compile Include="JNSR.cs" />
+    <Compile Include="LogicalOperator.cs" />
+    <Compile Include="MovingColumnEventArgs.cs" />
+    <Compile Include="MovingColumnEventHandler.cs" />
+    <Compile Include="NewRowEnterKeyBehavior.cs" />
+    <Compile Include="NewRowPosition.cs" />
+    <Compile Include="NotInListAction.cs" />
+    <Compile Include="NotInListEventArgs.cs" />
+    <Compile Include="NotInListEventHandler.cs" />
+    <Compile Include="NumericEditFormatMask.cs" />
+    <Compile Include="NumericEditMode.cs" />
+    <Compile Include="NumericEditNullBehavior.cs" />
+    <Compile Include="NumericEditValueType.cs" />
+    <Compile Include="Office2007Colors.cs" />
+    <Compile Include="Office2007ColorScheme.cs" />
+    <Compile Include="OwnerDrawnArea.cs" />
+    <Compile Include="ParentRootMode.cs" />
+    <Compile Include="ParseEditValueEventArgs.cs" />
+    <Compile Include="ParseEditValueEventHandler.cs" />
+    <Compile Include="PersistenceMode.cs" />
+    <Compile Include="PredefinedStyle.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <DependentUpon>Settings.settings</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="RowActionCancelEventArgs.cs" />
+    <Compile Include="RowActionCancelEventHandler.cs" />
+    <Compile Include="RowActionEventArgs.cs" />
+    <Compile Include="RowActionEventHandler.cs" />
+    <Compile Include="RowCheckState.cs" />
+    <Compile Include="RowCheckStateBehavior.cs" />
+    <Compile Include="RowCheckStateChangeEventArgs.cs" />
+    <Compile Include="RowCheckStateChangeEventHandler.cs" />
+    <Compile Include="RowCheckStateChangingEventArgs.cs" />
+    <Compile Include="RowCheckStateChangingEventHandler.cs" />
+    <Compile Include="RowDragEventArgs.cs" />
+    <Compile Include="RowDragEventHandler.cs" />
+    <Compile Include="RowHeaderContent.cs" />
+    <Compile Include="RowLoadEventArgs.cs" />
+    <Compile Include="RowLoadEventHandler.cs" />
+    <Compile Include="RowType.cs" />
+    <Compile Include="ScrollableBase.cs" />
+    <Compile Include="ScrollBars.cs" />
+    <Compile Include="ScrollBarType.cs" />
+    <Compile Include="SelectableCells.cs" />
+    <Compile Include="SelectionMode.cs" />
+    <Compile Include="SelfReferencingAggregationMode.cs" />
+    <Compile Include="SizingCardsEventArgs.cs" />
+    <Compile Include="SizingCardsEventHandler.cs" />
+    <Compile Include="SizingColumnEventArgs.cs" />
+    <Compile Include="SizingColumnEventHandler.cs" />
+    <Compile Include="SizingColumnSetEventArgs.cs" />
+    <Compile Include="SizingColumnSetEventHandler.cs" />
+    <Compile Include="SortIndicator.cs" />
+    <Compile Include="SortOrder.cs" />
+    <Compile Include="TabKeyBehavior.cs" />
+    <Compile Include="TextAlignment.cs" />
+    <Compile Include="ThemedArea.cs" />
+    <Compile Include="TotalRowPosition.cs" />
+    <Compile Include="Trimming.cs" />
+    <Compile Include="TriState.cs" />
+    <Compile Include="UpdateMode.cs" />
+    <Compile Include="UpdatingCellEventArgs.cs" />
+    <Compile Include="UpdatingCellEventHandler.cs" />
+    <Compile Include="UpDownStyle.cs" />
+    <Compile Include="UpDownThemedArea.cs" />
+    <Compile Include="ValueListItemConverter.cs" />
+    <Compile Include="View.cs" />
+    <Compile Include="VisualStyle.cs" />
+    <Compile Include="WashMode.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Arrow.cur" />
+    <EmbeddedResource Include="Design\DataSourceDialog.resources" />
+    <EmbeddedResource Include="Design\Designer\JNSCA.resources" />
+    <EmbeddedResource Include="Design\Designer\JNSCL.resources" />
+    <EmbeddedResource Include="Design\Designer\JNSCM.resources" />
+    <EmbeddedResource Include="Design\Designer\JNSCX.resources" />
+    <EmbeddedResource Include="Design\Designer\JNSDF.resources" />
+    <EmbeddedResource Include="Design\Designer\JNSDP.resources" />
+    <EmbeddedResource Include="Design\Designer\JNSEP.resources" />
+    <EmbeddedResource Include="Design\JNSBF.resources" />
+    <EmbeddedResource Include="Design\JNSBN.resources" />
+    <EmbeddedResource Include="Design\JNSBO.resources" />
+    <EmbeddedResource Include="Design\JNSBU.resources" />
+    <EmbeddedResource Include="Design\JNSCY.resources" />
+    <EmbeddedResource Include="Design\JNSDW.resources" />
+    <EmbeddedResource Include="Design\JNSDX.resources" />
+    <EmbeddedResource Include="Design\JNSDY.resources" />
+    <EmbeddedResource Include="Design\JNSEO.resources" />
+    <EmbeddedResource Include="Design\JNSF.resources" />
+    <EmbeddedResource Include="Design\JNSG.resources" />
+    <EmbeddedResource Include="Design\JNSJ.resources" />
+    <EmbeddedResource Include="Design\JNSY.resources" />
+    <EmbeddedResource Include="Design\JNSZ.resources" />
+    <EmbeddedResource Include="Design\ObjectTypeDialog.resources" />
+    <EmbeddedResource Include="Design\ValueListDesigner.resources" />
+    <EmbeddedResource Include="EditControls\Calendar\JNSDN.resources" />
+    <EmbeddedResource Include="EditControls\CheckedComboBox.bmp" />
+    <EmbeddedResource Include="EditControls\EditBox.bmp" />
+    <EmbeddedResource Include="EditControls\IntegerUpDown.bmp" />
+    <EmbeddedResource Include="EditControls\IntegerUpDown.resources" />
+    <EmbeddedResource Include="EditControls\JNSBA.resources" />
+    <EmbeddedResource Include="EditControls\JNSBC.resources" />
+    <EmbeddedResource Include="EditControls\JNSCO.resources" />
+    <EmbeddedResource Include="EditControls\JNSCR.resources" />
+    <EmbeddedResource Include="EditControls\JNSCW.resources" />
+    <EmbeddedResource Include="EditControls\JNSD.resources" />
+    <EmbeddedResource Include="EditControls\JNSDT.resources" />
+    <EmbeddedResource Include="EditControls\JNSEI.resources" />
+    <EmbeddedResource Include="EditControls\JNST.resources" />
+    <EmbeddedResource Include="EditControls\MaskedEditBox.bmp" />
+    <EmbeddedResource Include="EditControls\MaskEdit.resources" />
+    <EmbeddedResource Include="EditControls\MultiColumnCombo.bmp" />
+    <EmbeddedResource Include="EditControls\MultiColumnCombo.resources" />
+    <EmbeddedResource Include="EditControls\NumericEditBox.bmp" />
+    <EmbeddedResource Include="EditControls\NumericEditBox.resources" />
+    <EmbeddedResource Include="EditControls\ValueListUpDown.bmp" />
+    <EmbeddedResource Include="EditControls\ValueListUpDown.resources" />
+    <EmbeddedResource Include="Export\GridEXExporter.bmp" />
+    <EmbeddedResource Include="GridEX.bmp" />
+    <EmbeddedResource Include="GridEX.resources" />
+    <EmbeddedResource Include="GridEXDropDown.resources" />
+    <EmbeddedResource Include="GridEXFieldChooser.resources" />
+    <EmbeddedResource Include="GridEXFieldChooserControl.bmp" />
+    <EmbeddedResource Include="GridEXPrintDocument.bmp" />
+    <EmbeddedResource Include="GridEXPrintDocument.resources" />
+    <EmbeddedResource Include="GridImages.resources" />
+    <EmbeddedResource Include="Internal\JNSEG.resources" />
+    <EmbeddedResource Include="ScrollableBase.resources" />
+    <EmbeddedResource Include="v3\dll.licenses" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Janus.Data.v3\Janus.Data.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C946}</Project>
+      <Name>Janus.Data.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Windows.Common.v3\Janus.Windows.Common.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C949}</Project>
+      <Name>Janus.Windows.Common.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml\System.Xml.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A7}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

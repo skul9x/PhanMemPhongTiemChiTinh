@@ -1,0 +1,218 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C98D}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>VMS.HIS.KN</RootNamespace>
+    <AssemblyName>VMS.HIS.KN</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Transactions" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CanLamSang\frm_nhapketquaKN.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CanLamSang\frm_nhapketquaKN.Designer.cs">
+      <DependentUpon>frm_nhapketquaKN.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Classess\KcbInphieu.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NGOAITRU\frm_Chidinh_Maukiemnghiem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NGOAITRU\frm_Chidinh_Maukiemnghiem.Designer.cs">
+      <DependentUpon>frm_Chidinh_Maukiemnghiem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NGOAITRU\frm_Dangky_Kiemnghiem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NGOAITRU\frm_Dangky_Kiemnghiem.Designer.cs">
+      <DependentUpon>frm_Dangky_Kiemnghiem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NGOAITRU\frm_Quanly_Maukiemnghiem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NGOAITRU\frm_Quanly_Maukiemnghiem.Designer.cs">
+      <DependentUpon>frm_Quanly_Maukiemnghiem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <DependentUpon>Settings.settings</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="QuanlyMauKiemnghiem\FrmBanGiaoMauKiemNghiem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QuanlyMauKiemnghiem\FrmBanGiaoMauKiemNghiem.Designer.cs">
+      <DependentUpon>FrmBanGiaoMauKiemNghiem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QuanlyMauKiemnghiem\FrmQuanlyKetquaMaukiemnghiem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QuanlyMauKiemnghiem\FrmQuanlyKetquaMaukiemnghiem.Designer.cs">
+      <DependentUpon>FrmQuanlyKetquaMaukiemnghiem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VNS\HIS\Classes\INPHIEU_THANHTOAN_NGOAITRU.cs" />
+    <Compile Include="VNS\HIS\Classes\INPHIEU_THANHTOAN_NGOAITRU1.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="CanLamSang\frm_nhapketquaKN.resources" />
+    <EmbeddedResource Include="dll.licenses" />
+    <EmbeddedResource Include="NGOAITRU\frm_Chidinh_Maukiemnghiem.resources" />
+    <EmbeddedResource Include="NGOAITRU\frm_Dangky_Kiemnghiem.resources" />
+    <EmbeddedResource Include="NGOAITRU\frm_Quanly_Maukiemnghiem.resources" />
+    <EmbeddedResource Include="Properties\Resources.resources" />
+    <EmbeddedResource Include="QuanlyMauKiemnghiem\FrmBanGiaoMauKiemNghiem.resources" />
+    <EmbeddedResource Include="QuanlyMauKiemnghiem\FrmQuanlyKetquaMaukiemnghiem.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CrystalDecisions.CrystalReports.Engine\CrystalDecisions.CrystalReports.Engine.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C932}</Project>
+      <Name>CrystalDecisions.CrystalReports.Engine</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CrystalDecisions.Windows.Forms\CrystalDecisions.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C937}</Project>
+      <Name>CrystalDecisions.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Data.v3\Janus.Data.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C946}</Project>
+      <Name>Janus.Data.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Windows.CalendarCombo.v3\Janus.Windows.CalendarCombo.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C948}</Project>
+      <Name>Janus.Windows.CalendarCombo.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Windows.Common.v3\Janus.Windows.Common.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C949}</Project>
+      <Name>Janus.Windows.Common.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Windows.GridEX.v3\Janus.Windows.GridEX.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C94C}</Project>
+      <Name>Janus.Windows.GridEX.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Windows.UI.v3\Janus.Windows.UI.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C950}</Project>
+      <Name>Janus.Windows.UI.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\NLog\NLog.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C970}</Project>
+      <Name>NLog</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SubSonic\SubSonic.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C97B}</Project>
+      <Name>SubSonic</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Bus\VNS.Bus.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C992}</Project>
+      <Name>VNS.Bus</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Dal.2\VNS.Dal.2.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C994}</Project>
+      <Name>VNS.Dal</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.HIS.UI\VNS.HIS.UI.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C995}</Project>
+      <Name>VNS.HIS.UI</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Libs\VNS.Libs.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C996}</Project>
+      <Name>VNS.Libs</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Libs\VNS.Libs.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C996}</Project>
+      <Name>VNS.Libs</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.UCs\VNS.UCs.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C998}</Project>
+      <Name>VNS.UCs</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C924}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Castle.Core</RootNamespace>
+    <AssemblyName>Castle.Core</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>4096</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Configuration" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CastleComponentAttribute.cs" />
+    <Compile Include="ComponentActivatorAttribute.cs" />
+    <Compile Include="ComponentModel.cs" />
+    <Compile Include="ComponentProxyBehaviorAttribute.cs" />
+    <Compile Include="Configuration\AbstractConfiguration.cs" />
+    <Compile Include="Configuration\ConfigurationCollection.cs" />
+    <Compile Include="Configuration\IConfiguration.cs" />
+    <Compile Include="Configuration\MutableConfiguration.cs" />
+    <Compile Include="ConstructorCandidate.cs" />
+    <Compile Include="ConstructorCandidateCollection.cs" />
+    <Compile Include="CustomLifestyleAttribute.cs" />
+    <Compile Include="DependencyModel.cs" />
+    <Compile Include="DependencyModelCollection.cs" />
+    <Compile Include="DependencyType.cs" />
+    <Compile Include="DoNotWireAttribute.cs" />
+    <Compile Include="GraphNode.cs" />
+    <Compile Include="IInitializable.cs" />
+    <Compile Include="InterceptorAttribute.cs" />
+    <Compile Include="InterceptorReference.cs" />
+    <Compile Include="InterceptorReferenceCollection.cs" />
+    <Compile Include="InterceptorReferenceType.cs" />
+    <Compile Include="Interceptor\IChangeProxyTarget.cs" />
+    <Compile Include="Interceptor\IInterceptor.cs" />
+    <Compile Include="Interceptor\IInvocation.cs" />
+    <Compile Include="Interceptor\IOnBehalfAware.cs" />
+    <Compile Include="Interceptor\IProxyTargetAccessor.cs" />
+    <Compile Include="Interceptor\StandardInterceptor.cs" />
+    <Compile Include="Internal\ColorsSet.cs" />
+    <Compile Include="Internal\LinkedList.cs" />
+    <Compile Include="Internal\LinkedListEnumerator.cs" />
+    <Compile Include="Internal\LinkNode.cs" />
+    <Compile Include="Internal\TimestampSet.cs" />
+    <Compile Include="Internal\TopologicalSortAlgo.cs" />
+    <Compile Include="Internal\VertexColor.cs" />
+    <Compile Include="IRecyclable.cs" />
+    <Compile Include="IServiceEnabledComponent.cs" />
+    <Compile Include="IServiceProviderEx.cs" />
+    <Compile Include="IServiceProviderExAccessor.cs" />
+    <Compile Include="IStartable.cs" />
+    <Compile Include="IVertex.cs" />
+    <Compile Include="LifecycleStepCollection.cs" />
+    <Compile Include="LifecycleStepType.cs" />
+    <Compile Include="LifestyleAttribute.cs" />
+    <Compile Include="LifestyleType.cs" />
+    <Compile Include="Logging\AbstractLoggerFactory.cs" />
+    <Compile Include="Logging\ConsoleFactory.cs" />
+    <Compile Include="Logging\ConsoleLogger.cs" />
+    <Compile Include="Logging\DiagnosticsLogger.cs" />
+    <Compile Include="Logging\DiagnosticsLoggerFactory.cs" />
+    <Compile Include="Logging\Factories\AbstractExtendedLoggerFactory.cs" />
+    <Compile Include="Logging\IContextProperties.cs" />
+    <Compile Include="Logging\IContextStack.cs" />
+    <Compile Include="Logging\IContextStacks.cs" />
+    <Compile Include="Logging\IExtendedLogger.cs" />
+    <Compile Include="Logging\IExtendedLoggerFactory.cs" />
+    <Compile Include="Logging\ILogger.cs" />
+    <Compile Include="Logging\ILoggerFactory.cs" />
+    <Compile Include="Logging\LevelFilteredLogger.cs" />
+    <Compile Include="Logging\LoggerException.cs" />
+    <Compile Include="Logging\LoggerLevel.cs" />
+    <Compile Include="Logging\NullLogFactory.cs" />
+    <Compile Include="Logging\NullLogger.cs" />
+    <Compile Include="Logging\StreamLogger.cs" />
+    <Compile Include="Logging\StreamLoggerFactory.cs" />
+    <Compile Include="Logging\WebLogger.cs" />
+    <Compile Include="Logging\WebLoggerFactory.cs" />
+    <Compile Include="MethodMetaModel.cs" />
+    <Compile Include="MethodMetaModelCollection.cs" />
+    <Compile Include="Pair.cs" />
+    <Compile Include="ParameterModel.cs" />
+    <Compile Include="ParameterModelCollection.cs" />
+    <Compile Include="PerThreadAttribute.cs" />
+    <Compile Include="PerWebRequestAttribute.cs" />
+    <Compile Include="PooledAttribute.cs" />
+    <Compile Include="PropertiesInspectionBehavior.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PropertySet.cs" />
+    <Compile Include="PropertySetCollection.cs" />
+    <Compile Include="Resource\AbstractResource.cs" />
+    <Compile Include="Resource\AbstractStreamResource.cs" />
+    <Compile Include="Resource\AssemblyResource.cs" />
+    <Compile Include="Resource\AssemblyResourceFactory.cs" />
+    <Compile Include="Resource\ConfigResource.cs" />
+    <Compile Include="Resource\ConfigResourceFactory.cs" />
+    <Compile Include="Resource\CustomUri.cs" />
+    <Compile Include="Resource\FileResource.cs" />
+    <Compile Include="Resource\FileResourceFactory.cs" />
+    <Compile Include="Resource\IResource.cs" />
+    <Compile Include="Resource\IResourceFactory.cs" />
+    <Compile Include="Resource\ResourceException.cs" />
+    <Compile Include="Resource\StaticContentResource.cs" />
+    <Compile Include="Resource\UncResource.cs" />
+    <Compile Include="Resource\UncResourceFactory.cs" />
+    <Compile Include="SingletonAttribute.cs" />
+    <Compile Include="TransientAttribute.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Web\System.Web.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A4}</Project>
+      <Name>System.Web</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml\System.Xml.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A7}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

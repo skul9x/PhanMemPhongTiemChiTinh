@@ -1,0 +1,124 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C969}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Microsoft.QualityTools.Testing.Fakes</RootNamespace>
+    <AssemblyName>Microsoft.QualityTools.Testing.Fakes</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Engine\DelegateInstantiationType.cs" />
+    <Compile Include="Engine\RuntimeDelegateTypePool.cs" />
+    <Compile Include="FakesAssemblyAttribute.cs" />
+    <Compile Include="FakesDelegates.cs" />
+    <Compile Include="FakesDelegatesTypeAttribute.cs" />
+    <Compile Include="FakesExtensions.cs" />
+    <Compile Include="FakesFrameworkResources.cs" />
+    <Compile Include="FakesTraceSources.cs" />
+    <Compile Include="Instances\IInstanced.2.cs" />
+    <Compile Include="Instances\IInstanced.cs" />
+    <Compile Include="Instances\InstancedPool.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ShimsContext.cs" />
+    <Compile Include="Shims\IShimBehavior.cs" />
+    <Compile Include="Shims\IUncurrifier.2.cs" />
+    <Compile Include="Shims\IUncurrifier.cs" />
+    <Compile Include="Shims\ShimBase.2.cs" />
+    <Compile Include="Shims\ShimBase.cs" />
+    <Compile Include="Shims\ShimBehaviorBase.cs" />
+    <Compile Include="Shims\ShimBehaviors.cs" />
+    <Compile Include="Shims\ShimBinding.cs" />
+    <Compile Include="Shims\ShimClassAttribute.cs" />
+    <Compile Include="Shims\ShimInstanceBehaviorClosure.cs" />
+    <Compile Include="Shims\ShimInvalidOperationException.cs" />
+    <Compile Include="Shims\ShimMethodAttribute.cs" />
+    <Compile Include="Shims\ShimMethodNotBindableException.cs" />
+    <Compile Include="Shims\ShimMethodShimmedEventArgs.cs" />
+    <Compile Include="Shims\ShimNotImplementedException.cs" />
+    <Compile Include="Shims\ShimNotSupportedException.cs" />
+    <Compile Include="Shims\ShimOutdatedException.cs" />
+    <Compile Include="Shims\ShimRuntime.cs" />
+    <Compile Include="Shims\Uncurrifier.cs" />
+    <Compile Include="Stubs\IPartialStub.cs" />
+    <Compile Include="Stubs\IStub.2.cs" />
+    <Compile Include="Stubs\IStub.cs" />
+    <Compile Include="Stubs\IStubBehavior.cs" />
+    <Compile Include="Stubs\IStubObservable.cs" />
+    <Compile Include="Stubs\IStubObserver.cs" />
+    <Compile Include="Stubs\StubBase.2.cs" />
+    <Compile Include="Stubs\StubBase.cs" />
+    <Compile Include="Stubs\StubBehaviors.cs" />
+    <Compile Include="Stubs\StubClassAttribute.cs" />
+    <Compile Include="Stubs\StubDelegateMap.cs" />
+    <Compile Include="Stubs\StubObservedCall.cs" />
+    <Compile Include="Stubs\StubObserver.cs" />
+    <Compile Include="Stubs\StubObservers.cs" />
+    <Compile Include="Stubs\StubRuntime.cs" />
+    <Compile Include="Stubs\StubValueHolder.cs" />
+    <Compile Include="System\Diagnostics\Contracts\Contract.cs" />
+    <Compile Include="System\Diagnostics\Contracts\PureAttribute.cs" />
+    <Compile Include="System\Diagnostics\Contracts\ReflectionContract.cs" />
+    <Compile Include="UnitTestIsolation\DetourCallback.cs" />
+    <Compile Include="UnitTestIsolation\DetourFactory.cs" />
+    <Compile Include="UnitTestIsolation\IntelliTraceInstrumentationProvider.cs" />
+    <Compile Include="UnitTestIsolation\IUnitTestIsolationInstrumentationProvider.cs" />
+    <Compile Include="UnitTestIsolation\LibraryMethods.cs" />
+    <Compile Include="UnitTestIsolation\NativeCanDetour.cs" />
+    <Compile Include="UnitTestIsolation\NativeMethods.cs" />
+    <Compile Include="UnitTestIsolation\NativeSetDetourProvider.cs" />
+    <Compile Include="UnitTestIsolation\ObjectReferenceIdentity.cs" />
+    <Compile Include="UnitTestIsolation\PROCESSOR_ARCHITECTURE.cs" />
+    <Compile Include="UnitTestIsolation\SYSTEM_INFO.cs" />
+    <Compile Include="UnitTestIsolation\UnitTestIsolationException.cs" />
+    <Compile Include="UnitTestIsolation\UnitTestIsolationRuntime.cs" />
+    <Compile Include="Utils\ReflectionHelper.cs" />
+    <Compile Include="Utils\TypeSpec.cs" />
+    <Compile Include="VisualStudioVersionInfo.cs" />
+    <Compile Include="__DoNotInstrumentAttribute.cs" />
+    <Compile Include="__InstrumentAttribute.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="FakesFrameworkResources.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

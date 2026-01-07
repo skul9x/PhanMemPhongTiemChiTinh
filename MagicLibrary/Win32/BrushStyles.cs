@@ -1,0 +1,31 @@
+﻿using System;
+
+namespace Crownwood.Magic.Win32
+{
+	// Token: 0x0200009E RID: 158
+	public enum BrushStyles
+	{
+		// Token: 0x04000573 RID: 1395
+		BS_SOLID,
+		// Token: 0x04000574 RID: 1396
+		BS_NULL,
+		// Token: 0x04000575 RID: 1397
+		BS_HOLLOW = 1,
+		// Token: 0x04000576 RID: 1398
+		BS_HATCHED,
+		// Token: 0x04000577 RID: 1399
+		BS_PATTERN,
+		// Token: 0x04000578 RID: 1400
+		BS_INDEXED,
+		// Token: 0x04000579 RID: 1401
+		BS_DIBPATTERN,
+		// Token: 0x0400057A RID: 1402
+		BS_DIBPATTERNPT,
+		// Token: 0x0400057B RID: 1403
+		BS_PATTERN8X8,
+		// Token: 0x0400057C RID: 1404
+		BS_DIBPATTERN8X8,
+		// Token: 0x0400057D RID: 1405
+		BS_MONOPATTERN
+	}
+}

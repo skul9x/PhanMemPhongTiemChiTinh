@@ -1,0 +1,31 @@
+﻿using System;
+
+namespace Crownwood.Magic.Win32
+{
+	// Token: 0x0200009A RID: 154
+	public enum DialogCodes
+	{
+		// Token: 0x04000550 RID: 1360
+		DLGC_WANTARROWS = 1,
+		// Token: 0x04000551 RID: 1361
+		DLGC_WANTTAB,
+		// Token: 0x04000552 RID: 1362
+		DLGC_WANTALLKEYS = 4,
+		// Token: 0x04000553 RID: 1363
+		DLGC_WANTMESSAGE = 4,
+		// Token: 0x04000554 RID: 1364
+		DLGC_HASSETSEL = 8,
+		// Token: 0x04000555 RID: 1365
+		DLGC_DEFPUSHBUTTON = 16,
+		// Token: 0x04000556 RID: 1366
+		DLGC_UNDEFPUSHBUTTON = 32,
+		// Token: 0x04000557 RID: 1367
+		DLGC_RADIOBUTTON = 64,
+		// Token: 0x04000558 RID: 1368
+		DLGC_WANTCHARS = 128,
+		// Token: 0x04000559 RID: 1369
+		DLGC_STATIC = 256,
+		// Token: 0x0400055A RID: 1370
+		DLGC_BUTTON = 8192
+	}
+}

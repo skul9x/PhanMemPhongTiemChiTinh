@@ -1,0 +1,119 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C968}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Microsoft.Practices.Unity</RootNamespace>
+    <AssemblyName>Microsoft.Practices.Unity</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>4096</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ArrayResolutionStrategy.cs" />
+    <Compile Include="ContainerControlledLifetimeManager.cs" />
+    <Compile Include="DependencyAttribute.cs" />
+    <Compile Include="DependencyResolutionAttribute.cs" />
+    <Compile Include="ExtensionContext.cs" />
+    <Compile Include="ExternallyControlledLifetimeManager.cs" />
+    <Compile Include="GenericParameter.cs" />
+    <Compile Include="GenericResolvedArrayParameter.cs" />
+    <Compile Include="InjectedMembers.cs" />
+    <Compile Include="InjectionConstructor.cs" />
+    <Compile Include="InjectionConstructorAttribute.cs" />
+    <Compile Include="InjectionMember.cs" />
+    <Compile Include="InjectionMethod.cs" />
+    <Compile Include="InjectionMethodAttribute.cs" />
+    <Compile Include="InjectionParameter.2.cs" />
+    <Compile Include="InjectionParameter.cs" />
+    <Compile Include="InjectionParameterValue.cs" />
+    <Compile Include="InjectionProperty.cs" />
+    <Compile Include="IUnityContainer.cs" />
+    <Compile Include="IUnityContainerExtensionConfigurator.cs" />
+    <Compile Include="LifetimeManager.cs" />
+    <Compile Include="LifetimeManagerFactory.cs" />
+    <Compile Include="NamedEventArgs.cs" />
+    <Compile Include="NamedTypesRegistry.cs" />
+    <Compile Include="ObjectBuilder\DefaultUnityConstructorSelectorPolicy.cs" />
+    <Compile Include="ObjectBuilder\DefaultUnityMethodSelectorPolicy.cs" />
+    <Compile Include="ObjectBuilder\DefaultUnityPropertySelectorPolicy.cs" />
+    <Compile Include="ObjectBuilder\LiteralValueDependencyResolverPolicy.cs" />
+    <Compile Include="ObjectBuilder\NamedTypeDependencyResolverPolicy.cs" />
+    <Compile Include="ObjectBuilder\SpecifiedConstructorSelectorPolicy.cs" />
+    <Compile Include="ObjectBuilder\SpecifiedMemberSelectorHelper.cs" />
+    <Compile Include="ObjectBuilder\SpecifiedMethodsSelectorPolicy.cs" />
+    <Compile Include="ObjectBuilder\SpecifiedPropertiesSelectorPolicy.cs" />
+    <Compile Include="ObjectBuilder\UnityBuildStage.cs" />
+    <Compile Include="PerThreadLifetimeManager.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.cs" />
+    <Compile Include="RegisterEventArgs.cs" />
+    <Compile Include="RegisterInstanceEventArgs.cs" />
+    <Compile Include="ResolutionFailedException.cs" />
+    <Compile Include="ResolvedArrayParameter.2.cs" />
+    <Compile Include="ResolvedArrayParameter.cs" />
+    <Compile Include="ResolvedArrayWithElementsResolverPolicy.cs" />
+    <Compile Include="ResolvedParameter.2.cs" />
+    <Compile Include="ResolvedParameter.cs" />
+    <Compile Include="SynchronizedLifetimeManager.cs" />
+    <Compile Include="TransientLifetimeManager.cs" />
+    <Compile Include="TypedInjectionValue.cs" />
+    <Compile Include="UnityContainer.cs" />
+    <Compile Include="UnityContainerBase.cs" />
+    <Compile Include="UnityContainerExtension.cs" />
+    <Compile Include="UnityDefaultBehaviorExtension.cs" />
+    <Compile Include="UnityDefaultStrategiesExtension.cs" />
+    <Compile Include="Utility\Guard.cs" />
+    <Compile Include="Utility\MethodReflectionHelper.cs" />
+    <Compile Include="Utility\Pair.2.cs" />
+    <Compile Include="Utility\Pair.cs" />
+    <Compile Include="Utility\ParameterMatcher.cs" />
+    <Compile Include="Utility\ParameterReflectionHelper.cs" />
+    <Compile Include="Utility\ReflectionHelper.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Properties\Resources.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Microsoft.Practices.ObjectBuilder2\Microsoft.Practices.ObjectBuilder2.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C966}</Project>
+      <Name>Microsoft.Practices.ObjectBuilder2</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

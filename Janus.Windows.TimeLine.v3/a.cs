@@ -1,0 +1,32 @@
+﻿using System;
+
+// Token: 0x02000006 RID: 6
+internal static class a
+{
+	// Token: 0x0600031D RID: 797 RVA: 0x0001B893 File Offset: 0x00019A93
+	private a()
+	{
+	}
+
+	// Token: 0x0600031E RID: 798 RVA: 0x0001B89C File Offset: 0x00019A9C
+	static string a(string A_0)
+	{
+		char[] array2;
+		char[] array;
+		char[] value;
+		object obj = (value = (array = (array2 = A_0.ToCharArray()))).Length;
+		for (;;)
+		{
+			object obj2 = obj;
+			if (obj2 <= 0)
+			{
+				break;
+			}
+			int num;
+			array[num = obj2 + -1] = array2[num] - 'ᑩ';
+			array = (value = array2);
+			obj = num;
+		}
+		return string.Intern(new string(value));
+	}
+}

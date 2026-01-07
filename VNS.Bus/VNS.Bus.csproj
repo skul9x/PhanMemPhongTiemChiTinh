@@ -1,0 +1,144 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C992}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>VNS.Bus</RootNamespace>
+    <AssemblyName>VNS.Bus</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Transactions" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="newBus\Class1.cs" />
+    <Compile Include="newBus\Ngoaitru\KCB_GUIMAU.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="VNS\HIS\BusRule\Classes\BAOCAO_BHYT.cs" />
+    <Compile Include="VNS\HIS\BusRule\Classes\BAOCAO_NGOAITRU.cs" />
+    <Compile Include="VNS\HIS\BusRule\Classes\BAOCAO_THUOC.cs" />
+    <Compile Include="VNS\HIS\BusRule\Classes\clsHinhanh.cs" />
+    <Compile Include="VNS\HIS\BusRule\Classes\clsXN.cs" />
+    <Compile Include="VNS\HIS\BusRule\Classes\DMUC_CHUNG.cs" />
+    <Compile Include="VNS\HIS\BusRule\Classes\KCB_CHIDINH_CANLAMSANG.cs" />
+    <Compile Include="VNS\HIS\BusRule\Classes\KCB_DANGKY.cs" />
+    <Compile Include="VNS\HIS\BusRule\Classes\KCB_HinhAnh.cs" />
+    <Compile Include="VNS\HIS\BusRule\Classes\KCB_HOADONDO.cs" />
+    <Compile Include="VNS\HIS\BusRule\Classes\KCB_KEDONTHUOC.cs" />
+    <Compile Include="VNS\HIS\BusRule\Classes\KCB_PHIEUTHU.cs" />
+    <Compile Include="VNS\HIS\BusRule\Classes\KCB_QMS.cs" />
+    <Compile Include="VNS\HIS\BusRule\Classes\KCB_THAMKHAM.cs" />
+    <Compile Include="VNS\HIS\BusRule\Classes\KCB_THANHTOAN.cs" />
+    <Compile Include="VNS\HIS\BusRule\Classes\KCB_TIEMCHUNG.cs" />
+    <Compile Include="VNS\HIS\BusRule\Classes\noitru_nhapvien.cs" />
+    <Compile Include="VNS\HIS\BusRule\Classes\noitru_phieudieutri.cs" />
+    <Compile Include="VNS\HIS\BusRule\Classes\noitru_TamungHoanung.cs" />
+    <Compile Include="VNS\HIS\BusRule\Classes\noitru_tonghopchiphi.cs" />
+    <Compile Include="VNS\HIS\NGHIEPVU\dmucDichvuCLS_busrule.cs" />
+    <Compile Include="VNS\HIS\NGHIEPVU\dmucgiagiuong_busrule.cs" />
+    <Compile Include="VNS\HIS\NGHIEPVU\dmuckieukham_busrule.cs" />
+    <Compile Include="VNS\HIS\NGHIEPVU\dmucnhanvien_busrule.cs" />
+    <Compile Include="VNS\HIS\NGHIEPVU\dmucThuoc_busrule.cs" />
+    <Compile Include="VNS\HIS\NGHIEPVU\DMUC_CHUNG_BUSRULE.cs" />
+    <Compile Include="VNS\HIS\NGHIEPVU\DMUC_KIEUDMUC_BUSRULE.cs" />
+    <Compile Include="VNS\HIS\NGHIEPVU\THUOC\CapphatThuocKhoa.cs" />
+    <Compile Include="VNS\HIS\NGHIEPVU\THUOC\ChotThuoc.cs" />
+    <Compile Include="VNS\HIS\NGHIEPVU\THUOC\DuocNoitru.cs" />
+    <Compile Include="VNS\HIS\NGHIEPVU\THUOC\PhieuTraLai.cs" />
+    <Compile Include="VNS\HIS\NGHIEPVU\THUOC\PhieuTralaiThuocKhoaVeKho.cs" />
+    <Compile Include="VNS\HIS\NGHIEPVU\THUOC\QuanHeDoiTuongKho.cs" />
+    <Compile Include="VNS\HIS\NGHIEPVU\THUOC\Quaythuoc.cs" />
+    <Compile Include="VNS\HIS\NGHIEPVU\THUOC\THUOC_NHAPKHO.cs" />
+    <Compile Include="VNS\HIS\NGHIEPVU\THUOC\Trathuocthua.cs" />
+    <Compile Include="VNS\HIS\NGHIEPVU\THUOC\XuatThuoc.cs" />
+    <Compile Include="VNS\HIS\NGHIEPVU\THUOC\XuatThuocAo.cs" />
+    <Compile Include="VNS\Libs\ChuyenDoituongKCB.cs" />
+    <Compile Include="VNS\Libs\ChuyenPhongkham.cs" />
+    <Compile Include="VNS\Libs\CommonLoadDuoc.cs" />
+    <Compile Include="VNS\Libs\THU_VIEN_CHUNG.cs" />
+    <Compile Include="VNS\Libs\TinhCLS.cs" />
+    <Compile Include="VNS\Libs\TinhGiaThuoc.cs" />
+    <Compile Include="VNS\Libs\TinhToanPtramBHYT.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CrystalDecisions.CrystalReports.Engine\CrystalDecisions.CrystalReports.Engine.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C932}</Project>
+      <Name>CrystalDecisions.CrystalReports.Engine</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CrystalDecisions.Windows.Forms\CrystalDecisions.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C937}</Project>
+      <Name>CrystalDecisions.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\NLog\NLog.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C970}</Project>
+      <Name>NLog</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SubSonic\SubSonic.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C97B}</Project>
+      <Name>SubSonic</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Dal.2\VNS.Dal.2.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C994}</Project>
+      <Name>VNS.Dal</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\VNS.Libs\VNS.Libs.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C996}</Project>
+      <Name>VNS.Libs</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

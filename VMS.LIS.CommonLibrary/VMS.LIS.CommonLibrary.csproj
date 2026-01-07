@@ -1,0 +1,296 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C990}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>VMS.LIS.CommonLibrary</RootNamespace>
+    <AssemblyName>VMS.LIS.CommonLibrary</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="VietBa.HISLink.DataAcessLayer" />
+    <Reference Include="VMS.LIS.Model" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="GridViewUtils\GridviewOption.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GridViewUtils\GridviewOption.Designer.cs">
+      <DependentUpon>GridviewOption.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="VietBaIT\CommonLibrary\HisFTPReportProperties.cs" />
+    <Compile Include="VietBa\HISLink\Services\IExamService.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\action.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\actionExamPres.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\actionHeathCare.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\ActionObject.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\ActionResult.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\AppLogger\LogAction.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\AppProperties.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\AppType\AppEnum.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\AppUI\UIAction.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\BaseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VMS\LIS\CommonLibrary\BaseForm.Designer.cs">
+      <DependentUpon>BaseForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VMS\LIS\CommonLibrary\BenhAnProperties.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\BusinessHelper.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\CalendarCell.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\CalendarColumn.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\CalendarEditingControl.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\CallAction.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\ChuyenkhoProperties.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\cls_SignInfor.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\CodeGeneratorStatus.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\Config.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\ConfigProperties.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\ConnectorType.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\CustomSqlProvider.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\DataBinding.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\Device.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\DisplayType.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\Doituongdung.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\DRUG_STATUS.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\DuocNoitruProperties.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\DynamicInputProperties.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\Entities\ObjectType.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\Entities\Schedule.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\FileLocationEditor.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\FilterAssignStatff.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\FTPclient.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\FTPdirectory.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\FTPfileInfo.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\FTPProperties.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\FtpReportClient.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\globalMessages\List\MaterialEnd.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\globalMessages\List\MeasureUnit.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\globalMessages\List\Stock.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\GlobalVariables.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\GridOptions.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VMS\LIS\CommonLibrary\GridOptions.Designer.cs">
+      <DependentUpon>GridOptions.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VMS\LIS\CommonLibrary\GridViewUtils.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\HISBaoBenhAnProperties1.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\HISBaoCaoBHYTProperties1.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\HISBaoCaoProperties1.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\HISCauHinhPhanBuongGiuongProperties1.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\HISCLSProperties.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\HisDuocProperties.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\HISPrintProperties1.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\HISQMSProperties.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\HISThanhToanNoiTruProperties1.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\IDataBoundable.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\Item.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\ItemCollection.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\ItemSettings.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\KCBProperties.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\KetNoiTienIchProperties1.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\Kieuhienthi.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\KieuIn.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\KieuView.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\KSKProperties.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\LablinkBusinessConfig.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\LablinkServiceConfig.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\LoaiphieuIn.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\MayInProperties.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\ModifyRegistry.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\MoneyByLetter.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\MultiLanguage.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\NhapkhoProperties.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\NoitruProperties.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\objHisLink.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\Papersize.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\ParamsPaymentType.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\Processing.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VMS\LIS\CommonLibrary\Processing.Designer.cs">
+      <DependentUpon>Processing.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VMS\LIS\CommonLibrary\ProcessStatus.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\PropertyLib.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\QheGiaCLSProperties.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\QheGiaThuocProperties.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\QMSPrintProperties.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\QuaythuocProperties.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\ReportCode.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\SearchOnGridView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VMS\LIS\CommonLibrary\SearchOnGridView.Designer.cs">
+      <DependentUpon>SearchOnGridView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VMS\LIS\CommonLibrary\SystemReports.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\ThamKhamProperties.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\ThanhtoanProperties.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\ThuocProperties.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\TraceController.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\TraceInfor.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\TrathuocthuaProperties.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\Utilities\UserControls\Banner.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\Utility.cs" />
+    <Compile Include="VMS\LIS\CommonLibrary\XMLProperties.cs" />
+    <Compile Include="VMS\LIS\HISLink\Business\ExternalExam\IDepartExamService.cs" />
+    <Compile Include="VNS\Libs\frmPrintPreview.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VNS\Libs\frmPrintPreview.Designer.cs">
+      <DependentUpon>frmPrintPreview.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VNS\Libs\frm_SignInfor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VNS\Libs\frm_SignInfor.Designer.cs">
+      <DependentUpon>frm_SignInfor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VNS\Libs\frm_SysUsers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VNS\Libs\frm_SysUsers.Designer.cs">
+      <DependentUpon>frm_SysUsers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VNS\Libs\ReportTitle.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="GridViewUtils\GridviewOption.resources" />
+    <EmbeddedResource Include="VMS\LIS\CommonLibrary\dll.licenses" />
+    <EmbeddedResource Include="VMS\LIS\CommonLibrary\GridOptions.resources" />
+    <EmbeddedResource Include="VMS\LIS\CommonLibrary\Processing.resources" />
+    <EmbeddedResource Include="VMS\LIS\CommonLibrary\SearchOnGridView.resources" />
+    <EmbeddedResource Include="VMS\LIS\CommonLibrary\Utilities\UserControls\Banner.resources" />
+    <EmbeddedResource Include="VNS\Libs\frmPrintPreview.resources" />
+    <EmbeddedResource Include="VNS\Libs\frm_SignInfor.resources" />
+    <EmbeddedResource Include="VNS\Libs\frm_SysUsers.resources" />
+    <EmbeddedResource Include="VNS\Libs\ReportTitle.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CrystalDecisions.CrystalReports.Engine\CrystalDecisions.CrystalReports.Engine.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C932}</Project>
+      <Name>CrystalDecisions.CrystalReports.Engine</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CrystalDecisions.Shared\CrystalDecisions.Shared.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C934}</Project>
+      <Name>CrystalDecisions.Shared</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CrystalDecisions.Windows.Forms\CrystalDecisions.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C937}</Project>
+      <Name>CrystalDecisions.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DAL\DAL.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C938}</Project>
+      <Name>DAL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Windows.GridEX.v3\Janus.Windows.GridEX.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C94C}</Project>
+      <Name>Janus.Windows.GridEX.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Janus.Windows.UI.v3\Janus.Windows.UI.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C950}</Project>
+      <Name>Janus.Windows.UI.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Mabry.Barcode\Mabry.Barcode.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C95F}</Project>
+      <Name>Mabry.Barcode</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Microsoft.VisualBasic\Microsoft.VisualBasic.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C96B}</Project>
+      <Name>Microsoft.VisualBasic</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\NLog\NLog.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C970}</Project>
+      <Name>NLog</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\RicherTextBox\RicherTextBox.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C979}</Project>
+      <Name>RicherTextBox</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SubSonic\SubSonic.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C97B}</Project>
+      <Name>SubSonic</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml\System.Xml.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A7}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

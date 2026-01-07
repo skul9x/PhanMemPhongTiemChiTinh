@@ -1,0 +1,151 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C925}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Castle.DynamicProxy</RootNamespace>
+    <AssemblyName>Castle.DynamicProxy2</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>4096</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AbstractInvocation.cs" />
+    <Compile Include="AllMethodsHook.cs" />
+    <Compile Include="DefaultProxyBuilder.cs" />
+    <Compile Include="Generators\BaseProxyGenerator.cs" />
+    <Compile Include="Generators\CacheKey.cs" />
+    <Compile Include="Generators\ClassProxyGenerator.cs" />
+    <Compile Include="Generators\Constants.cs" />
+    <Compile Include="Generators\ConstructorVersion.cs" />
+    <Compile Include="Generators\Emitters\AbstractTypeEmitter.cs" />
+    <Compile Include="Generators\Emitters\ApplyGenArgs.cs" />
+    <Compile Include="Generators\Emitters\ArgumentsUtil.cs" />
+    <Compile Include="Generators\Emitters\ClassEmitter.cs" />
+    <Compile Include="Generators\Emitters\CodeBuilders\AbstractCodeBuilder.cs" />
+    <Compile Include="Generators\Emitters\CodeBuilders\ConstructorCodeBuilder.cs" />
+    <Compile Include="Generators\Emitters\CodeBuilders\MethodCodeBuilder.cs" />
+    <Compile Include="Generators\Emitters\ConstructorCollection.cs" />
+    <Compile Include="Generators\Emitters\ConstructorEmitter.cs" />
+    <Compile Include="Generators\Emitters\CustomAttributeUtil.cs" />
+    <Compile Include="Generators\Emitters\EventCollection.cs" />
+    <Compile Include="Generators\Emitters\EventEmitter.cs" />
+    <Compile Include="Generators\Emitters\GenericUtil.cs" />
+    <Compile Include="Generators\Emitters\IMemberEmitter.cs" />
+    <Compile Include="Generators\Emitters\LdcOpCodesDictionary.cs" />
+    <Compile Include="Generators\Emitters\LdindOpCodesDictionary.cs" />
+    <Compile Include="Generators\Emitters\MethodCollection.cs" />
+    <Compile Include="Generators\Emitters\MethodEmitter.cs" />
+    <Compile Include="Generators\Emitters\NestedClassCollection.cs" />
+    <Compile Include="Generators\Emitters\NestedClassEmitter.cs" />
+    <Compile Include="Generators\Emitters\OpCodeUtil.cs" />
+    <Compile Include="Generators\Emitters\PropertiesCollection.cs" />
+    <Compile Include="Generators\Emitters\PropertyEmitter.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\AddressOfReferenceExpression.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\ArgumentReference.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\AssignArrayStatement.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\AssignStatement.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\ByRefReference.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\ConstReference.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\ConstructorInvocationStatement.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\ConvertExpression.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\Expression.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\ExpressionStatement.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\FieldReference.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\IILEmitter.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\IndirectReference.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\LiteralIntExpression.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\LoadArrayElementExpression.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\LoadRefArrayElementExpression.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\LocalReference.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\MethodInvocationExpression.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\MethodTokenExpression.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\NewArrayExpression.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\NewInstanceExpression.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\NopStatement.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\NullExpression.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\Reference.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\ReferenceExpression.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\ReferencesToObjectArrayExpression.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\ReturnReferenceExpression.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\ReturnStatement.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\SelfReference.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\Statement.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\ThrowStatement.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\TypeReference.cs" />
+    <Compile Include="Generators\Emitters\SimpleAST\TypeTokenExpression.cs" />
+    <Compile Include="Generators\Emitters\StindOpCodesDictionary.cs" />
+    <Compile Include="Generators\Emitters\StrongNameUtil.cs" />
+    <Compile Include="Generators\Emitters\TypeConstructorEmitter.cs" />
+    <Compile Include="Generators\Emitters\TypeUtil.cs" />
+    <Compile Include="Generators\EventToGenerate.cs" />
+    <Compile Include="Generators\GeneratorException.cs" />
+    <Compile Include="Generators\InterfaceGeneratorType.cs" />
+    <Compile Include="Generators\InterfaceProxyWithoutTargetGenerator.cs" />
+    <Compile Include="Generators\InterfaceProxyWithTargetGenerator.cs" />
+    <Compile Include="Generators\InterfaceProxyWithTargetInterfaceGenerator.cs" />
+    <Compile Include="Generators\MethodFinder.cs" />
+    <Compile Include="Generators\MethodSignatureComparer.cs" />
+    <Compile Include="Generators\PropertyToGenerate.cs" />
+    <Compile Include="IInterceptorSelector.cs" />
+    <Compile Include="InternalsHelper.cs" />
+    <Compile Include="IProxyBuilder.cs" />
+    <Compile Include="IProxyGenerationHook.cs" />
+    <Compile Include="ModuleScope.cs" />
+    <Compile Include="PersistentProxyBuilder.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ProxyGenerationOptions.cs" />
+    <Compile Include="ProxyGenerator.cs" />
+    <Compile Include="RemotableInvocation.cs" />
+    <Compile Include="Serialization\ProxyObjectReference.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="DynProxy.snk" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Castle.Core\Castle.Core.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C924}</Project>
+      <Name>Castle.Core</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml\System.Xml.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A7}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

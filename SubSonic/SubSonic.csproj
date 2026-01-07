@@ -1,0 +1,297 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C97B}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SubSonic</RootNamespace>
+    <AssemblyName>SubSonic</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data.OracleClient" />
+    <Reference Include="System.Data.SqlServerCe" />
+    <Reference Include="System.Transactions" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AbstractList.cs" />
+    <Compile Include="AbstractRecord.cs" />
+    <Compile Include="ActiveController.cs" />
+    <Compile Include="ActiveHelper.cs" />
+    <Compile Include="ActiveList.cs" />
+    <Compile Include="ActiveRecord.cs" />
+    <Compile Include="Aggregate.cs" />
+    <Compile Include="AggregateFunction.cs" />
+    <Compile Include="AggregateFunctionName.cs" />
+    <Compile Include="ANSISqlGenerator.cs" />
+    <Compile Include="AutomaticConnectionScope.cs" />
+    <Compile Include="BetweenAnd.cs" />
+    <Compile Include="BindingListEx.cs" />
+    <Compile Include="BuildProvider.cs" />
+    <Compile Include="CalendarControl.cs" />
+    <Compile Include="ClassName.cs" />
+    <Compile Include="CodeBlock.cs" />
+    <Compile Include="CodeFragment.cs" />
+    <Compile Include="CodeLanguageFactory.cs" />
+    <Compile Include="CodeService.cs" />
+    <Compile Include="CodingHorror.cs" />
+    <Compile Include="Comparison.cs" />
+    <Compile Include="ConfigurationPropertyName.cs" />
+    <Compile Include="ConfigurationSectionName.cs" />
+    <Compile Include="Constraint.cs" />
+    <Compile Include="ConstraintType.cs" />
+    <Compile Include="ControlValueProperty.cs" />
+    <Compile Include="CSharpCodeLanguage.cs" />
+    <Compile Include="DataProvider.cs" />
+    <Compile Include="DataProviderCollection.cs" />
+    <Compile Include="DataProviderTypeName.cs" />
+    <Compile Include="DataService.cs" />
+    <Compile Include="Delete.cs" />
+    <Compile Include="DeleteQuery.cs" />
+    <Compile Include="Destroy.cs" />
+    <Compile Include="DropDown.cs" />
+    <Compile Include="ELib2DataProvider.cs" />
+    <Compile Include="ELib3DataProvider.cs" />
+    <Compile Include="ExtendedPropertyName.cs" />
+    <Compile Include="FileExtension.cs" />
+    <Compile Include="GenericConstraint.cs" />
+    <Compile Include="HiddenForDataBindingAttribute.cs" />
+    <Compile Include="IAbstractList.cs" />
+    <Compile Include="IActiveRecord.cs" />
+    <Compile Include="ICodeLanguage.cs" />
+    <Compile Include="IConstraint.cs" />
+    <Compile Include="Inflector.cs" />
+    <Compile Include="InlineQuery.cs" />
+    <Compile Include="Insert.cs" />
+    <Compile Include="InsertSetting.cs" />
+    <Compile Include="IReadOnlyRecord.cs" />
+    <Compile Include="IRecordBase.cs" />
+    <Compile Include="Is.cs" />
+    <Compile Include="ISqlGenerator.cs" />
+    <Compile Include="ISubSonicRepository.cs" />
+    <Compile Include="Join.cs" />
+    <Compile Include="LavaBlastManyManyList.cs" />
+    <Compile Include="ListComparer.cs" />
+    <Compile Include="ManyManyList.cs" />
+    <Compile Include="Migration.cs" />
+    <Compile Include="MySqlDataProvider.cs" />
+    <Compile Include="MySqlGenerator.cs" />
+    <Compile Include="MySqlInnoDBDataProvider.cs" />
+    <Compile Include="MySqlSchemaVariable.cs" />
+    <Compile Include="OracleDataProvider.cs" />
+    <Compile Include="OracleGenerator.cs" />
+    <Compile Include="OracleSchemaVariable.cs" />
+    <Compile Include="OrderBy.cs" />
+    <Compile Include="OrderByCollection.cs" />
+    <Compile Include="Parser\XmlToJSONParser.cs" />
+    <Compile Include="Ports.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PropertyComparer.cs" />
+    <Compile Include="ProtocolPrefix.cs" />
+    <Compile Include="Query.cs" />
+    <Compile Include="QueryCommand.cs" />
+    <Compile Include="QueryCommandCollection.cs" />
+    <Compile Include="QueryParameter.cs" />
+    <Compile Include="QueryParameterCollection.cs" />
+    <Compile Include="QueryType.cs" />
+    <Compile Include="QuickTable.cs" />
+    <Compile Include="RadioButtons.cs" />
+    <Compile Include="ReadOnlyList.cs" />
+    <Compile Include="ReadOnlyRecord.cs" />
+    <Compile Include="RecordBase.cs" />
+    <Compile Include="RegexPattern.cs" />
+    <Compile Include="RepositoryList.cs" />
+    <Compile Include="RepositoryRecord.cs" />
+    <Compile Include="ReservedColumnName.cs" />
+    <Compile Include="Scaffold.cs" />
+    <Compile Include="ScaffoldCss.cs" />
+    <Compile Include="Select.cs" />
+    <Compile Include="ServerVariable.cs" />
+    <Compile Include="Setting.cs" />
+    <Compile Include="SharedDbConnectionScope.cs" />
+    <Compile Include="SpecialString.cs" />
+    <Compile Include="Sql2000Generator.cs" />
+    <Compile Include="Sql2005Generator.cs" />
+    <Compile Include="Sql2008Generator.cs" />
+    <Compile Include="SqlCEGenerator.cs" />
+    <Compile Include="SqlCEProvider.cs" />
+    <Compile Include="SqlComparison.cs" />
+    <Compile Include="SqlDataProvider.cs" />
+    <Compile Include="SqlFragment.cs" />
+    <Compile Include="SQLiteDataProvider.cs" />
+    <Compile Include="SqlLiteGenerator.cs" />
+    <Compile Include="SqlQuery.cs" />
+    <Compile Include="SqlQueryBridge.cs" />
+    <Compile Include="SqlQueryException.cs" />
+    <Compile Include="SqlSchemaVariable.cs" />
+    <Compile Include="StoredProcedure.cs" />
+    <Compile Include="SubSonicConfig.cs" />
+    <Compile Include="SubSonicRepository.cs" />
+    <Compile Include="SubSonicSection.cs" />
+    <Compile Include="Sugar\Dates.cs" />
+    <Compile Include="Sugar\Files.cs" />
+    <Compile Include="Sugar\Numbers.cs" />
+    <Compile Include="Sugar\Strings.cs" />
+    <Compile Include="Sugar\Validation.cs" />
+    <Compile Include="Sugar\Web.cs" />
+    <Compile Include="TableSchema.cs" />
+    <Compile Include="TableType.cs" />
+    <Compile Include="TemplateName.cs" />
+    <Compile Include="TemplateVariable.cs" />
+    <Compile Include="TurboCompiler.cs" />
+    <Compile Include="TurboTemplate.cs" />
+    <Compile Include="TurboTemplateCollection.cs" />
+    <Compile Include="Update.cs" />
+    <Compile Include="UpdateQuery.cs" />
+    <Compile Include="Utilities\Utility.cs" />
+    <Compile Include="VBCodeLanguage.cs" />
+    <Compile Include="WebUIHelper.cs" />
+    <Compile Include="WebUtility\RESTCommand.cs" />
+    <Compile Include="WebUtility\RESTfullUrl.cs" />
+    <Compile Include="WebUtility\RESTHandler.cs" />
+    <Compile Include="WebUtility\RESTReturnType.cs" />
+    <Compile Include="Where.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="CodeGeneration\Templates\CS_ClassTemplate.aspx" />
+    <EmbeddedResource Include="CodeGeneration\Templates\CS_DynamicScaffold.aspx" />
+    <EmbeddedResource Include="CodeGeneration\Templates\CS_GeneratedScaffoldCodeBehind.aspx" />
+    <EmbeddedResource Include="CodeGeneration\Templates\CS_GeneratedScaffoldMarkup.aspx" />
+    <EmbeddedResource Include="CodeGeneration\Templates\CS_ODSController.aspx" />
+    <EmbeddedResource Include="CodeGeneration\Templates\CS_SPTemplate.aspx" />
+    <EmbeddedResource Include="CodeGeneration\Templates\CS_StructsTemplate.aspx" />
+    <EmbeddedResource Include="CodeGeneration\Templates\CS_ViewTemplate.aspx" />
+    <EmbeddedResource Include="CodeGeneration\Templates\VB_ClassTemplate.aspx" />
+    <EmbeddedResource Include="CodeGeneration\Templates\VB_DynamicScaffold.aspx" />
+    <EmbeddedResource Include="CodeGeneration\Templates\VB_GeneratedScaffoldCodeBehind.aspx" />
+    <EmbeddedResource Include="CodeGeneration\Templates\VB_GeneratedScaffoldMarkup.aspx" />
+    <EmbeddedResource Include="CodeGeneration\Templates\VB_ODSController.aspx" />
+    <EmbeddedResource Include="CodeGeneration\Templates\VB_SPTemplate.aspx" />
+    <EmbeddedResource Include="CodeGeneration\Templates\VB_StructsTemplate.aspx" />
+    <EmbeddedResource Include="CodeGeneration\Templates\VB_ViewTemplate.aspx" />
+    <EmbeddedResource Include="Controls\Calendar\calendar-setup.js" />
+    <EmbeddedResource Include="Controls\Calendar\calendar.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-af.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-al.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-bg.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-big5-utf8.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-big5.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-br.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-ca.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-cs-utf8.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-cs-win.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-da.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-de.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-du.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-el.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-en.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-es.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-fi.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-fr.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-he-utf8.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-hr-utf8.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-hr.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-hu.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-it.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-jp.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-ko-utf8.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-ko.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-lt-utf8.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-lt.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-lv.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-nl.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-no.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-pl-utf8.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-pl.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-pt.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-ro.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-ru.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-ru_win_.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-si.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-sk.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-sp.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-sv.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-tr.js" />
+    <EmbeddedResource Include="Controls\Calendar\lang\calendar-zh.js" />
+    <EmbeddedResource Include="Controls\Calendar\skin\active-bg.gif" />
+    <EmbeddedResource Include="Controls\Calendar\skin\calendar.gif" />
+    <EmbeddedResource Include="Controls\Calendar\skin\dark-bg.gif" />
+    <EmbeddedResource Include="Controls\Calendar\skin\hover-bg.gif" />
+    <EmbeddedResource Include="Controls\Calendar\skin\menuarrow.gif" />
+    <EmbeddedResource Include="Controls\Calendar\skin\normal-bg.gif" />
+    <EmbeddedResource Include="Controls\Calendar\skin\rowhover-bg.gif" />
+    <EmbeddedResource Include="Controls\Calendar\skin\status-bg.gif" />
+    <EmbeddedResource Include="Controls\Calendar\skin\theme.css" />
+    <EmbeddedResource Include="Controls\Calendar\skin\title-bg.gif" />
+    <EmbeddedResource Include="Controls\Calendar\skin\today-bg.gif" />
+    <EmbeddedResource Include="Controls\Resources\ClientScripts.js" />
+    <EmbeddedResource Include="Controls\Resources\Scaffold.css" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Microsoft.Practices.EnterpriseLibrary.Data\Microsoft.Practices.EnterpriseLibrary.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C965}</Project>
+      <Name>Microsoft.Practices.EnterpriseLibrary.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\MySql.Data\MySql.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C96D}</Project>
+      <Name>MySql.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data.SQLite\System.Data.SQLite.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C97D}</Project>
+      <Name>System.Data.SQLite</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Web\System.Web.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A4}</Project>
+      <Name>System.Web</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml\System.Xml.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A7}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,214 @@
+﻿using System;
+using System.ComponentModel;
+using System.Threading;
+using System.Web;
+using SubSonic;
+
+namespace VNS.HIS.DAL
+{
+	// Token: 0x020000C1 RID: 193
+	[DataObject]
+	public class KcbChidinhclsChitietController
+	{
+		// Token: 0x170009CA RID: 2506
+		// (get) Token: 0x06001920 RID: 6432 RVA: 0x0005EDA8 File Offset: 0x0005CFA8
+		protected string UserName
+		{
+			get
+			{
+				if (this.userName.Length == 0)
+				{
+					if (HttpContext.Current != null)
+					{
+						this.userName = HttpContext.Current.User.Identity.Name;
+					}
+					else
+					{
+						this.userName = Thread.CurrentPrincipal.Identity.Name;
+					}
+				}
+				return this.userName;
+			}
+		}
+
+		// Token: 0x06001921 RID: 6433 RVA: 0x0005EE18 File Offset: 0x0005D018
+		[DataObjectMethod(DataObjectMethodType.Select, true)]
+		public KcbChidinhclsChitietCollection FetchAll()
+		{
+			KcbChidinhclsChitietCollection kcbChidinhclsChitietCollection = new KcbChidinhclsChitietCollection();
+			Query query = new Query(KcbChidinhclsChitiet.Schema);
+			kcbChidinhclsChitietCollection.LoadAndCloseReader(query.ExecuteReader());
+			return kcbChidinhclsChitietCollection;
+		}
+
+		// Token: 0x06001922 RID: 6434 RVA: 0x0005EE4C File Offset: 0x0005D04C
+		[DataObjectMethod(DataObjectMethodType.Select, false)]
+		public KcbChidinhclsChitietCollection FetchByID(object IdChitietchidinh)
+		{
+			return new KcbChidinhclsChitietCollection().Where("id_chitietchidinh", IdChitietchidinh).Load();
+		}
+
+		// Token: 0x06001923 RID: 6435 RVA: 0x0005EE78 File Offset: 0x0005D078
+		[DataObjectMethod(DataObjectMethodType.Select, false)]
+		public KcbChidinhclsChitietCollection FetchByQuery(Query qry)
+		{
+			KcbChidinhclsChitietCollection kcbChidinhclsChitietCollection = new KcbChidinhclsChitietCollection();
+			kcbChidinhclsChitietCollection.LoadAndCloseReader(qry.ExecuteReader());
+			return kcbChidinhclsChitietCollection;
+		}
+
+		// Token: 0x06001924 RID: 6436 RVA: 0x0005EEA0 File Offset: 0x0005D0A0
+		[DataObjectMethod(DataObjectMethodType.Delete, true)]
+		public bool Delete(object IdChitietchidinh)
+		{
+			return ActiveRecord<KcbChidinhclsChitiet>.Delete(IdChitietchidinh) == 1;
+		}
+
+		// Token: 0x06001925 RID: 6437 RVA: 0x0005EEBC File Offset: 0x0005D0BC
+		[DataObjectMethod(DataObjectMethodType.Delete, false)]
+		public bool Destroy(object IdChitietchidinh)
+		{
+			return ActiveRecord<KcbChidinhclsChitiet>.Destroy(IdChitietchidinh) == 1;
+		}
+
+		// Token: 0x06001926 RID: 6438 RVA: 0x0005EED8 File Offset: 0x0005D0D8
+		[DataObjectMethod(DataObjectMethodType.Insert, true)]
+		public void Insert(long? IdKham, long IdChidinh, long? IdChidinhChuyengoi, short? IdDichvu, int IdChitietdichvu, decimal? PtramBhytGoc, decimal? PtramBhyt, decimal GiaDanhmuc, string MadoituongGia, decimal? DonGia, decimal? PhuThu, string NguoiTao, byte? IdLoaichidinh, DateTime? NgayTao, DateTime? NgaySua, string NguoiSua, byte? TrangthaiThanhtoan, DateTime? NgayThanhtoan, byte? TrangthaiHuy, byte? TuTuc, byte? LoaiChietkhau, short? IdDoituongKcb, long? IdBenhnhan, string MaLuotkham, decimal? SoLuong, byte? TrangThai, byte? TrangthaiBhyt, byte HienthiBaocao, decimal? BhytChitra, decimal? BnhanChitra, long? IdThanhtoan, short? IdKhoaThuchien, short? IdPhongThuchien, decimal? TileChietkhau, decimal? TienChietkhau, string KieuChietkhau, int? IdGoi, byte? TrongGoi, short? IdBacsiThuchien, string NguoiThuchien, DateTime? NgayThuchien, string ImgPath1, string ImgPath2, string ImgPath3, string ImgPath4, byte? FTPImage, string KetQua, byte? ChidinhGoidichvu, byte? NguonThanhtoan, string IpMaytao, string IpMaysua, string TenMaytao, string TenMaysua, string MahoaMau, byte? MauUutien, DateTime? NgayhenTrakq, decimal? TyleTt)
+		{
+			new KcbChidinhclsChitiet
+			{
+				IdKham = IdKham,
+				IdChidinh = IdChidinh,
+				IdChidinhChuyengoi = IdChidinhChuyengoi,
+				IdDichvu = IdDichvu,
+				IdChitietdichvu = IdChitietdichvu,
+				PtramBhytGoc = PtramBhytGoc,
+				PtramBhyt = PtramBhyt,
+				GiaDanhmuc = GiaDanhmuc,
+				MadoituongGia = MadoituongGia,
+				DonGia = DonGia,
+				PhuThu = PhuThu,
+				NguoiTao = NguoiTao,
+				IdLoaichidinh = IdLoaichidinh,
+				NgayTao = NgayTao,
+				NgaySua = NgaySua,
+				NguoiSua = NguoiSua,
+				TrangthaiThanhtoan = TrangthaiThanhtoan,
+				NgayThanhtoan = NgayThanhtoan,
+				TrangthaiHuy = TrangthaiHuy,
+				TuTuc = TuTuc,
+				LoaiChietkhau = LoaiChietkhau,
+				IdDoituongKcb = IdDoituongKcb,
+				IdBenhnhan = IdBenhnhan,
+				MaLuotkham = MaLuotkham,
+				SoLuong = SoLuong,
+				TrangThai = TrangThai,
+				TrangthaiBhyt = TrangthaiBhyt,
+				HienthiBaocao = HienthiBaocao,
+				BhytChitra = BhytChitra,
+				BnhanChitra = BnhanChitra,
+				IdThanhtoan = IdThanhtoan,
+				IdKhoaThuchien = IdKhoaThuchien,
+				IdPhongThuchien = IdPhongThuchien,
+				TileChietkhau = TileChietkhau,
+				TienChietkhau = TienChietkhau,
+				KieuChietkhau = KieuChietkhau,
+				IdGoi = IdGoi,
+				TrongGoi = TrongGoi,
+				IdBacsiThuchien = IdBacsiThuchien,
+				NguoiThuchien = NguoiThuchien,
+				NgayThuchien = NgayThuchien,
+				ImgPath1 = ImgPath1,
+				ImgPath2 = ImgPath2,
+				ImgPath3 = ImgPath3,
+				ImgPath4 = ImgPath4,
+				FTPImage = FTPImage,
+				KetQua = KetQua,
+				ChidinhGoidichvu = ChidinhGoidichvu,
+				NguonThanhtoan = NguonThanhtoan,
+				IpMaytao = IpMaytao,
+				IpMaysua = IpMaysua,
+				TenMaytao = TenMaytao,
+				TenMaysua = TenMaysua,
+				MahoaMau = MahoaMau,
+				MauUutien = MauUutien,
+				NgayhenTrakq = NgayhenTrakq,
+				TyleTt = TyleTt
+			}.Save(this.UserName);
+		}
+
+		// Token: 0x06001927 RID: 6439 RVA: 0x0005F0F8 File Offset: 0x0005D2F8
+		[DataObjectMethod(DataObjectMethodType.Update, true)]
+		public void Update(long IdChitietchidinh, long? IdKham, long IdChidinh, long? IdChidinhChuyengoi, short? IdDichvu, int IdChitietdichvu, decimal? PtramBhytGoc, decimal? PtramBhyt, decimal GiaDanhmuc, string MadoituongGia, decimal? DonGia, decimal? PhuThu, string NguoiTao, byte? IdLoaichidinh, DateTime? NgayTao, DateTime? NgaySua, string NguoiSua, byte? TrangthaiThanhtoan, DateTime? NgayThanhtoan, byte? TrangthaiHuy, byte? TuTuc, byte? LoaiChietkhau, short? IdDoituongKcb, long? IdBenhnhan, string MaLuotkham, decimal? SoLuong, byte? TrangThai, byte? TrangthaiBhyt, byte HienthiBaocao, decimal? BhytChitra, decimal? BnhanChitra, long? IdThanhtoan, short? IdKhoaThuchien, short? IdPhongThuchien, decimal? TileChietkhau, decimal? TienChietkhau, string KieuChietkhau, int? IdGoi, byte? TrongGoi, short? IdBacsiThuchien, string NguoiThuchien, DateTime? NgayThuchien, string ImgPath1, string ImgPath2, string ImgPath3, string ImgPath4, byte? FTPImage, string KetQua, byte? ChidinhGoidichvu, byte? NguonThanhtoan, string IpMaytao, string IpMaysua, string TenMaytao, string TenMaysua, string MahoaMau, byte? MauUutien, DateTime? NgayhenTrakq, decimal? TyleTt)
+		{
+			KcbChidinhclsChitiet kcbChidinhclsChitiet = new KcbChidinhclsChitiet();
+			kcbChidinhclsChitiet.MarkOld();
+			kcbChidinhclsChitiet.IsLoaded = true;
+			kcbChidinhclsChitiet.IdChitietchidinh = IdChitietchidinh;
+			kcbChidinhclsChitiet.IdKham = IdKham;
+			kcbChidinhclsChitiet.IdChidinh = IdChidinh;
+			kcbChidinhclsChitiet.IdChidinhChuyengoi = IdChidinhChuyengoi;
+			kcbChidinhclsChitiet.IdDichvu = IdDichvu;
+			kcbChidinhclsChitiet.IdChitietdichvu = IdChitietdichvu;
+			kcbChidinhclsChitiet.PtramBhytGoc = PtramBhytGoc;
+			kcbChidinhclsChitiet.PtramBhyt = PtramBhyt;
+			kcbChidinhclsChitiet.GiaDanhmuc = GiaDanhmuc;
+			kcbChidinhclsChitiet.MadoituongGia = MadoituongGia;
+			kcbChidinhclsChitiet.DonGia = DonGia;
+			kcbChidinhclsChitiet.PhuThu = PhuThu;
+			kcbChidinhclsChitiet.NguoiTao = NguoiTao;
+			kcbChidinhclsChitiet.IdLoaichidinh = IdLoaichidinh;
+			kcbChidinhclsChitiet.NgayTao = NgayTao;
+			kcbChidinhclsChitiet.NgaySua = NgaySua;
+			kcbChidinhclsChitiet.NguoiSua = NguoiSua;
+			kcbChidinhclsChitiet.TrangthaiThanhtoan = TrangthaiThanhtoan;
+			kcbChidinhclsChitiet.NgayThanhtoan = NgayThanhtoan;
+			kcbChidinhclsChitiet.TrangthaiHuy = TrangthaiHuy;
+			kcbChidinhclsChitiet.TuTuc = TuTuc;
+			kcbChidinhclsChitiet.LoaiChietkhau = LoaiChietkhau;
+			kcbChidinhclsChitiet.IdDoituongKcb = IdDoituongKcb;
+			kcbChidinhclsChitiet.IdBenhnhan = IdBenhnhan;
+			kcbChidinhclsChitiet.MaLuotkham = MaLuotkham;
+			kcbChidinhclsChitiet.SoLuong = SoLuong;
+			kcbChidinhclsChitiet.TrangThai = TrangThai;
+			kcbChidinhclsChitiet.TrangthaiBhyt = TrangthaiBhyt;
+			kcbChidinhclsChitiet.HienthiBaocao = HienthiBaocao;
+			kcbChidinhclsChitiet.BhytChitra = BhytChitra;
+			kcbChidinhclsChitiet.BnhanChitra = BnhanChitra;
+			kcbChidinhclsChitiet.IdThanhtoan = IdThanhtoan;
+			kcbChidinhclsChitiet.IdKhoaThuchien = IdKhoaThuchien;
+			kcbChidinhclsChitiet.IdPhongThuchien = IdPhongThuchien;
+			kcbChidinhclsChitiet.TileChietkhau = TileChietkhau;
+			kcbChidinhclsChitiet.TienChietkhau = TienChietkhau;
+			kcbChidinhclsChitiet.KieuChietkhau = KieuChietkhau;
+			kcbChidinhclsChitiet.IdGoi = IdGoi;
+			kcbChidinhclsChitiet.TrongGoi = TrongGoi;
+			kcbChidinhclsChitiet.IdBacsiThuchien = IdBacsiThuchien;
+			kcbChidinhclsChitiet.NguoiThuchien = NguoiThuchien;
+			kcbChidinhclsChitiet.NgayThuchien = NgayThuchien;
+			kcbChidinhclsChitiet.ImgPath1 = ImgPath1;
+			kcbChidinhclsChitiet.ImgPath2 = ImgPath2;
+			kcbChidinhclsChitiet.ImgPath3 = ImgPath3;
+			kcbChidinhclsChitiet.ImgPath4 = ImgPath4;
+			kcbChidinhclsChitiet.FTPImage = FTPImage;
+			kcbChidinhclsChitiet.KetQua = KetQua;
+			kcbChidinhclsChitiet.ChidinhGoidichvu = ChidinhGoidichvu;
+			kcbChidinhclsChitiet.NguonThanhtoan = NguonThanhtoan;
+			kcbChidinhclsChitiet.IpMaytao = IpMaytao;
+			kcbChidinhclsChitiet.IpMaysua = IpMaysua;
+			kcbChidinhclsChitiet.TenMaytao = TenMaytao;
+			kcbChidinhclsChitiet.TenMaysua = TenMaysua;
+			kcbChidinhclsChitiet.MahoaMau = MahoaMau;
+			kcbChidinhclsChitiet.MauUutien = MauUutien;
+			kcbChidinhclsChitiet.NgayhenTrakq = NgayhenTrakq;
+			kcbChidinhclsChitiet.TyleTt = TyleTt;
+			kcbChidinhclsChitiet.Save(this.UserName);
+		}
+
+		// Token: 0x0400058F RID: 1423
+		private KcbChidinhclsChitiet thisSchemaLoad = new KcbChidinhclsChitiet();
+
+		// Token: 0x04000590 RID: 1424
+		private string userName = string.Empty;
+	}
+}

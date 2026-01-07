@@ -1,0 +1,25 @@
+﻿using System;
+using System.Runtime.InteropServices;
+
+namespace Shell32
+{
+	// Token: 0x02000023 RID: 35
+	[Guid("742A99A0-C77E-11D0-A32C-00A0C91EEDBA")]
+	public enum ShellFolderViewOptions
+	{
+		// Token: 0x04000008 RID: 8
+		SFVVO_SHOWALLOBJECTS = 1,
+		// Token: 0x04000009 RID: 9
+		SFVVO_SHOWEXTENSIONS,
+		// Token: 0x0400000A RID: 10
+		SFVVO_SHOWCOMPCOLOR = 8,
+		// Token: 0x0400000B RID: 11
+		SFVVO_SHOWSYSFILES = 32,
+		// Token: 0x0400000C RID: 12
+		SFVVO_WIN95CLASSIC = 64,
+		// Token: 0x0400000D RID: 13
+		SFVVO_DOUBLECLICKINWEBVIEW = 128,
+		// Token: 0x0400000E RID: 14
+		SFVVO_DESKTOPHTML = 512
+	}
+}

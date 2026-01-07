@@ -1,0 +1,406 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C93C}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>GemBox.Spreadsheet</RootNamespace>
+    <AssemblyName>GemBox.Spreadsheet</AssemblyName>
+    <TargetFrameworkVersion>v3.0</TargetFrameworkVersion>
+    <FileAlignment>4096</FileAlignment>
+    <ProjectTypeGuids>{60DC8134-EBA5-43B8-BCC9-BB4BC16C2548};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="a.cs" />
+    <Compile Include="a0.cs" />
+    <Compile Include="a1.cs" />
+    <Compile Include="a2.cs" />
+    <Compile Include="a3.cs" />
+    <Compile Include="a4.cs" />
+    <Compile Include="a5.cs" />
+    <Compile Include="a6.cs" />
+    <Compile Include="a7.cs" />
+    <Compile Include="a8.cs" />
+    <Compile Include="a9.cs" />
+    <Compile Include="aa.cs" />
+    <Compile Include="ab.cs" />
+    <Compile Include="AbstractRange.cs" />
+    <Compile Include="ac.cs" />
+    <Compile Include="ad.cs" />
+    <Compile Include="ae.cs" />
+    <Compile Include="af.cs" />
+    <Compile Include="ag.cs" />
+    <Compile Include="ah.cs" />
+    <Compile Include="ai.cs" />
+    <Compile Include="aj.cs" />
+    <Compile Include="ak.cs" />
+    <Compile Include="al.cs" />
+    <Compile Include="am.cs" />
+    <Compile Include="an.cs" />
+    <Compile Include="AnchorCell.cs" />
+    <Compile Include="ao.cs" />
+    <Compile Include="ap.cs" />
+    <Compile Include="aq.cs" />
+    <Compile Include="ar.cs" />
+    <Compile Include="as.cs" />
+    <Compile Include="at.cs" />
+    <Compile Include="au.cs" />
+    <Compile Include="av.cs" />
+    <Compile Include="aw.cs" />
+    <Compile Include="ax.cs" />
+    <Compile Include="ay.cs" />
+    <Compile Include="az.cs" />
+    <Compile Include="b.cs" />
+    <Compile Include="b0.cs" />
+    <Compile Include="b1.cs" />
+    <Compile Include="b2.cs" />
+    <Compile Include="b3.cs" />
+    <Compile Include="b4.cs" />
+    <Compile Include="b5.cs" />
+    <Compile Include="b6.cs" />
+    <Compile Include="b7.cs" />
+    <Compile Include="b8.cs" />
+    <Compile Include="b9.cs" />
+    <Compile Include="ba.cs" />
+    <Compile Include="bb.cs" />
+    <Compile Include="bc.cs" />
+    <Compile Include="bd.cs" />
+    <Compile Include="be.cs" />
+    <Compile Include="bf.cs" />
+    <Compile Include="bg.cs" />
+    <Compile Include="bh.cs" />
+    <Compile Include="bi.cs" />
+    <Compile Include="bj.cs" />
+    <Compile Include="bk.cs" />
+    <Compile Include="bl.cs" />
+    <Compile Include="bm.cs" />
+    <Compile Include="bn.cs" />
+    <Compile Include="bo.cs" />
+    <Compile Include="bp.cs" />
+    <Compile Include="bq.cs" />
+    <Compile Include="br.cs" />
+    <Compile Include="bs.cs" />
+    <Compile Include="bt.cs" />
+    <Compile Include="bu.cs" />
+    <Compile Include="BuiltInDocumentProperties.cs" />
+    <Compile Include="bv.cs" />
+    <Compile Include="bw.cs" />
+    <Compile Include="bx.cs" />
+    <Compile Include="by.cs" />
+    <Compile Include="bz.cs" />
+    <Compile Include="c.cs" />
+    <Compile Include="c0.cs" />
+    <Compile Include="c1.cs" />
+    <Compile Include="c2.cs" />
+    <Compile Include="c3.cs" />
+    <Compile Include="c4.cs" />
+    <Compile Include="c5.cs" />
+    <Compile Include="c6.cs" />
+    <Compile Include="c7.cs" />
+    <Compile Include="c8.cs" />
+    <Compile Include="c9.cs" />
+    <Compile Include="ca.cs" />
+    <Compile Include="cb.cs" />
+    <Compile Include="cc.cs" />
+    <Compile Include="cd.cs" />
+    <Compile Include="ce.cs" />
+    <Compile Include="CellBorder.cs" />
+    <Compile Include="CellBorders.cs" />
+    <Compile Include="CellRange.cs" />
+    <Compile Include="CellRangeCollection.cs" />
+    <Compile Include="CellRangeEnumerator.cs" />
+    <Compile Include="CellRecordHeader.cs" />
+    <Compile Include="CellStyle.cs" />
+    <Compile Include="cf.cs" />
+    <Compile Include="cg.cs" />
+    <Compile Include="ch.cs" />
+    <Compile Include="ci.cs" />
+    <Compile Include="cj.cs" />
+    <Compile Include="ck.cs" />
+    <Compile Include="cl.cs" />
+    <Compile Include="cm.cs" />
+    <Compile Include="cn.cs" />
+    <Compile Include="co.cs" />
+    <Compile Include="ColumnTypeResolution.cs" />
+    <Compile Include="ComHelper.cs" />
+    <Compile Include="cp.cs" />
+    <Compile Include="cq.cs" />
+    <Compile Include="cr.cs" />
+    <Compile Include="cs.cs" />
+    <Compile Include="CsvType.cs" />
+    <Compile Include="ct.cs" />
+    <Compile Include="cu.cs" />
+    <Compile Include="cv.cs" />
+    <Compile Include="cw.cs" />
+    <Compile Include="cx.cs" />
+    <Compile Include="cy.cs" />
+    <Compile Include="cz.cs" />
+    <Compile Include="d.cs" />
+    <Compile Include="d0.cs" />
+    <Compile Include="d1.cs" />
+    <Compile Include="d2.cs" />
+    <Compile Include="d3.cs" />
+    <Compile Include="d4.cs" />
+    <Compile Include="d5.cs" />
+    <Compile Include="d6.cs" />
+    <Compile Include="d7.cs" />
+    <Compile Include="d8.cs" />
+    <Compile Include="d9.cs" />
+    <Compile Include="da.cs" />
+    <Compile Include="DataValidation.cs" />
+    <Compile Include="DataValidationCollection.cs" />
+    <Compile Include="DataValidationErrorStyle.cs" />
+    <Compile Include="DataValidationOperator.cs" />
+    <Compile Include="DataValidationType.cs" />
+    <Compile Include="db.cs" />
+    <Compile Include="dc.cs" />
+    <Compile Include="dd.cs" />
+    <Compile Include="de.cs" />
+    <Compile Include="DefaultHtmlExporter.cs" />
+    <Compile Include="DefinedName.cs" />
+    <Compile Include="DefinedNameCollection.cs" />
+    <Compile Include="df.cs" />
+    <Compile Include="dg.cs" />
+    <Compile Include="dh.cs" />
+    <Compile Include="di.cs" />
+    <Compile Include="dj.cs" />
+    <Compile Include="dk.cs" />
+    <Compile Include="dl.cs" />
+    <Compile Include="dm.cs" />
+    <Compile Include="dn.cs" />
+    <Compile Include="do.cs" />
+    <Compile Include="DocumentProperties.cs" />
+    <Compile Include="DotfuscatorAttribute.cs" />
+    <Compile Include="dp.cs" />
+    <Compile Include="dq.cs" />
+    <Compile Include="dr.cs" />
+    <Compile Include="ds.cs" />
+    <Compile Include="dt.cs" />
+    <Compile Include="du.cs" />
+    <Compile Include="dv.cs" />
+    <Compile Include="dw.cs" />
+    <Compile Include="dx.cs" />
+    <Compile Include="dy.cs" />
+    <Compile Include="dz.cs" />
+    <Compile Include="e.cs" />
+    <Compile Include="e0.cs" />
+    <Compile Include="e1.cs" />
+    <Compile Include="e2.cs" />
+    <Compile Include="e3.cs" />
+    <Compile Include="e4.cs" />
+    <Compile Include="e5.cs" />
+    <Compile Include="e6.cs" />
+    <Compile Include="e7.cs" />
+    <Compile Include="e8.cs" />
+    <Compile Include="e9.cs" />
+    <Compile Include="ea.cs" />
+    <Compile Include="eb.cs" />
+    <Compile Include="ec.cs" />
+    <Compile Include="ed.cs" />
+    <Compile Include="ee.cs" />
+    <Compile Include="ef.cs" />
+    <Compile Include="eg.cs" />
+    <Compile Include="eh.cs" />
+    <Compile Include="ei.cs" />
+    <Compile Include="ej.cs" />
+    <Compile Include="ek.cs" />
+    <Compile Include="el.cs" />
+    <Compile Include="em.cs" />
+    <Compile Include="en.cs" />
+    <Compile Include="eo.cs" />
+    <Compile Include="ep.cs" />
+    <Compile Include="eq.cs" />
+    <Compile Include="er.cs" />
+    <Compile Include="es.cs" />
+    <Compile Include="et.cs" />
+    <Compile Include="eu.cs" />
+    <Compile Include="ev.cs" />
+    <Compile Include="ew.cs" />
+    <Compile Include="ex.cs" />
+    <Compile Include="ExcelCell.cs" />
+    <Compile Include="ExcelCellCollection.cs" />
+    <Compile Include="ExcelColumn.cs" />
+    <Compile Include="ExcelColumnCollection.cs" />
+    <Compile Include="ExcelColumnRowBase.cs" />
+    <Compile Include="ExcelComment.cs" />
+    <Compile Include="ExcelFile.cs" />
+    <Compile Include="ExcelFillPattern.cs" />
+    <Compile Include="ExcelFont.cs" />
+    <Compile Include="ExcelLongString.cs" />
+    <Compile Include="ExcelLongStrings.cs" />
+    <Compile Include="ExcelPicture.cs" />
+    <Compile Include="ExcelPictureCollection.cs" />
+    <Compile Include="ExcelPictureFormat.cs" />
+    <Compile Include="ExcelPrintOptions.cs" />
+    <Compile Include="ExcelRow.cs" />
+    <Compile Include="ExcelRowCollection.cs" />
+    <Compile Include="ExcelRowColumnCellCollectionBase.cs" />
+    <Compile Include="ExcelRowColumnCollectionBase.2.cs" />
+    <Compile Include="ExcelRowColumnCollectionBase.cs" />
+    <Compile Include="ExcelShortString.cs" />
+    <Compile Include="ExcelStringWithoutLength.cs" />
+    <Compile Include="ExcelViewOptions.cs" />
+    <Compile Include="ExcelWorksheet.cs" />
+    <Compile Include="ExcelWorksheetCollection.cs" />
+    <Compile Include="ExtractDataDelegateEventArgs.cs" />
+    <Compile Include="ExtractDataError.cs" />
+    <Compile Include="ExtractDataEventAction.cs" />
+    <Compile Include="ExtractDataOptions.cs" />
+    <Compile Include="ey.cs" />
+    <Compile Include="ez.cs" />
+    <Compile Include="f.cs" />
+    <Compile Include="fa.cs" />
+    <Compile Include="fb.cs" />
+    <Compile Include="fc.cs" />
+    <Compile Include="fd.cs" />
+    <Compile Include="fe.cs" />
+    <Compile Include="ff.cs" />
+    <Compile Include="fg.cs" />
+    <Compile Include="fh.cs" />
+    <Compile Include="fi.cs" />
+    <Compile Include="FillPatternStyle.cs" />
+    <Compile Include="fj.cs" />
+    <Compile Include="fk.cs" />
+    <Compile Include="fl.cs" />
+    <Compile Include="fm.cs" />
+    <Compile Include="fn.cs" />
+    <Compile Include="fo.cs" />
+    <Compile Include="fp.cs" />
+    <Compile Include="fq.cs" />
+    <Compile Include="fr.cs" />
+    <Compile Include="g.cs" />
+    <Compile Include="h.cs" />
+    <Compile Include="HorizontalAlignmentStyle.cs" />
+    <Compile Include="HorizontalPageBreak.cs" />
+    <Compile Include="HorizontalPageBreakCollection.cs" />
+    <Compile Include="HtmlExporterOptions.cs" />
+    <Compile Include="HtmlExportPosition.cs" />
+    <Compile Include="i.cs" />
+    <Compile Include="IndividualBorder.cs" />
+    <Compile Include="IoOperation.cs" />
+    <Compile Include="IoWarningEventArgs.cs" />
+    <Compile Include="IoWarningEventHandler.cs" />
+    <Compile Include="j.cs" />
+    <Compile Include="k.cs" />
+    <Compile Include="l.cs" />
+    <Compile Include="LimitEventArgs.cs" />
+    <Compile Include="LimitEventHandler.cs" />
+    <Compile Include="LineStyle.cs" />
+    <Compile Include="m.cs" />
+    <Compile Include="MsoBaseRecord.cs" />
+    <Compile Include="MultipleBorders.cs" />
+    <Compile Include="n.cs" />
+    <Compile Include="NamedRange.cs" />
+    <Compile Include="NamedRangeCollection.cs" />
+    <Compile Include="o.cs" />
+    <Compile Include="OdsOptions.cs" />
+    <Compile Include="p.cs" />
+    <Compile Include="PageBreak.cs" />
+    <Compile Include="PageBreakCollection.2.cs" />
+    <Compile Include="PageBreakCollection.cs" />
+    <Compile Include="PanePosition.cs" />
+    <Compile Include="PanesState.cs" />
+    <Compile Include="PositioningMode.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="q.cs" />
+    <Compile Include="r.cs" />
+    <Compile Include="RangeIndexingMode.cs" />
+    <Compile Include="RowColumnResolutionMethod.cs" />
+    <Compile Include="s.cs" />
+    <Compile Include="ScriptPosition.cs" />
+    <Compile Include="SheetHeaderFooter.cs" />
+    <Compile Include="SheetIndexes.cs" />
+    <Compile Include="SheetVisibility.cs" />
+    <Compile Include="SortDescription.cs" />
+    <Compile Include="SpreadsheetException.cs" />
+    <Compile Include="SpreadsheetHyperlink.cs" />
+    <Compile Include="SpreadsheetHyperlinkCollection.cs" />
+    <Compile Include="SpreadsheetInfo.cs" />
+    <Compile Include="t.cs" />
+    <Compile Include="u.cs" />
+    <Compile Include="UnderlineStyle.cs" />
+    <Compile Include="v.cs" />
+    <Compile Include="VerticalAlignmentStyle.cs" />
+    <Compile Include="VerticalPageBreak.cs" />
+    <Compile Include="VerticalPageBreakCollection.cs" />
+    <Compile Include="w.cs" />
+    <Compile Include="WorksheetPanes.cs" />
+    <Compile Include="WorksheetProtection.cs" />
+    <Compile Include="WorksheetWindowOptions.cs" />
+    <Compile Include="x.cs" />
+    <Compile Include="XlsOptions.cs" />
+    <Compile Include="XlsxFillStyle.cs" />
+    <Compile Include="XlsxOptions.cs" />
+    <Compile Include="XlsxSaveOptions.cs" />
+    <Compile Include="XlsxType.cs" />
+    <Compile Include="y.cs" />
+    <Compile Include="z.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="OpenDocument\Template\meta.xml" />
+    <EmbeddedResource Include="OpenDocument\Template\OdsWriteDirectorConfiguration.xml" />
+    <EmbeddedResource Include="OpenXml\DrawingParts\VmlDrawingBegining.txt" />
+    <EmbeddedResource Include="OpenXml\DrawingParts\VmlDrawingShape.txt" />
+    <EmbeddedResource Include="OpenXml\Template\docProps\app.xml" />
+    <EmbeddedResource Include="OpenXml\Template\docProps\core.xml" />
+    <EmbeddedResource Include="OpenXml\Template\docProps\custom.xml" />
+    <EmbeddedResource Include="OpenXml\Template\xl\styles.xml" />
+    <EmbeddedResource Include="OpenXml\Template\xl\theme\theme1.xml" />
+    <EmbeddedResource Include="OpenXml\Template\xl\workbook.xml" />
+    <EmbeddedResource Include="OpenXml\Template\xl\_rels\workbook!xml.rels" />
+    <EmbeddedResource Include="OpenXml\Template\[Content_Types].xml" />
+    <EmbeddedResource Include="OpenXml\Template\_rels\@.rels" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml\System.Xml.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A7}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

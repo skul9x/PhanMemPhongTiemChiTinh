@@ -1,0 +1,236 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C932}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CrystalDecisions</RootNamespace>
+    <AssemblyName>CrystalDecisions.CrystalReports.Engine</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>4096</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.Enterprise.Framework" />
+    <Reference Include="CrystalDecisions.Enterprise.InfoStore" />
+    <Reference Include="CrystalDecisions.KeyCode" />
+    <Reference Include="CrystalDecisions.ReportAppServer.ClientDoc" />
+    <Reference Include="CrystalDecisions.ReportAppServer.CommLayer" />
+    <Reference Include="CrystalDecisions.ReportAppServer.Controllers" />
+    <Reference Include="CrystalDecisions.ReportAppServer.DataDefModel" />
+    <Reference Include="CrystalDecisions.ReportAppServer.DataSetConversion" />
+    <Reference Include="CrystalDecisions.ReportAppServer.ObjectFactory" />
+    <Reference Include="CrystalDecisions.ReportAppServer.ReportDefModel" />
+    <Reference Include="CrystalDecisions.ReportAppServer.XmlSerialize" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Runtime.Serialization.Formatters.Soap" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CrystalReports\Engine\Area.cs" />
+    <Compile Include="CrystalReports\Engine\AreaFormat.cs" />
+    <Compile Include="CrystalReports\Engine\Areas.cs" />
+    <Compile Include="CrystalReports\Engine\BlobFieldObject.cs" />
+    <Compile Include="CrystalReports\Engine\BooleanFieldFormat.cs" />
+    <Compile Include="CrystalReports\Engine\Border.cs" />
+    <Compile Include="CrystalReports\Engine\BoxObject.cs" />
+    <Compile Include="CrystalReports\Engine\ChartObject.cs" />
+    <Compile Include="CrystalReports\Engine\CommonFieldFormat.cs" />
+    <Compile Include="CrystalReports\Engine\CREngineRes.cs" />
+    <Compile Include="CrystalReports\Engine\CREngineResCategoryAttribute.cs" />
+    <Compile Include="CrystalReports\Engine\CREngineResDescriptionAttribute.cs" />
+    <Compile Include="CrystalReports\Engine\CREngineResDisplayNameAttribute.cs" />
+    <Compile Include="CrystalReports\Engine\CrossTabObject.cs" />
+    <Compile Include="CrystalReports\Engine\CRPE.cs" />
+    <Compile Include="CrystalReports\Engine\Database.cs" />
+    <Compile Include="CrystalReports\Engine\DatabaseFieldDefinition.cs" />
+    <Compile Include="CrystalReports\Engine\DatabaseFieldDefinitions.cs" />
+    <Compile Include="CrystalReports\Engine\DatabaseTableFieldDefinitions.cs" />
+    <Compile Include="CrystalReports\Engine\DatabaseTableLinkFieldDefinitions.cs" />
+    <Compile Include="CrystalReports\Engine\DataDefinition.cs" />
+    <Compile Include="CrystalReports\Engine\DataSourceCacheItem.cs" />
+    <Compile Include="CrystalReports\Engine\DateFieldFormat.cs" />
+    <Compile Include="CrystalReports\Engine\DateTimeFieldFormat.cs" />
+    <Compile Include="CrystalReports\Engine\DateTimeGroupOptions.cs" />
+    <Compile Include="CrystalReports\Engine\DrawingObject.cs" />
+    <Compile Include="CrystalReports\Engine\EngineObjectBase.cs" />
+    <Compile Include="CrystalReports\Engine\EngineObjectFactory.cs" />
+    <Compile Include="CrystalReports\Engine\EPFPageOptions.cs" />
+    <Compile Include="CrystalReports\Engine\ExceptionFormatter.cs" />
+    <Compile Include="CrystalReports\Engine\ExceptionThrower.cs" />
+    <Compile Include="CrystalReports\Engine\ExchangeMessage.cs" />
+    <Compile Include="CrystalReports\Engine\FieldDefinition.cs" />
+    <Compile Include="CrystalReports\Engine\FieldDefinitions.cs" />
+    <Compile Include="CrystalReports\Engine\FieldFormat.cs" />
+    <Compile Include="CrystalReports\Engine\FieldHeadingObject.cs" />
+    <Compile Include="CrystalReports\Engine\FieldObject.cs" />
+    <Compile Include="CrystalReports\Engine\FormatEngine.cs" />
+    <Compile Include="CrystalReports\Engine\FormulaFieldDefinition.cs" />
+    <Compile Include="CrystalReports\Engine\FormulaFieldDefinitions.cs" />
+    <Compile Include="CrystalReports\Engine\GraphicObject.cs" />
+    <Compile Include="CrystalReports\Engine\Group.cs" />
+    <Compile Include="CrystalReports\Engine\GroupNameFieldDefinition.cs" />
+    <Compile Include="CrystalReports\Engine\GroupNameFieldDefinitions.cs" />
+    <Compile Include="CrystalReports\Engine\GroupOptions.cs" />
+    <Compile Include="CrystalReports\Engine\Groups.cs" />
+    <Compile Include="CrystalReports\Engine\HTMLExporter.cs" />
+    <Compile Include="CrystalReports\Engine\InternalConnectionInfo.cs" />
+    <Compile Include="CrystalReports\Engine\InternalDataSourceConnections.cs" />
+    <Compile Include="CrystalReports\Engine\InternalParameterDiscreteValue.cs" />
+    <Compile Include="CrystalReports\Engine\InternalParameterField.cs" />
+    <Compile Include="CrystalReports\Engine\InternalParameterFields.cs" />
+    <Compile Include="CrystalReports\Engine\InternalParameterRangeValue.cs" />
+    <Compile Include="CrystalReports\Engine\InternalParameterValues.cs" />
+    <Compile Include="CrystalReports\Engine\LineObject.cs" />
+    <Compile Include="CrystalReports\Engine\MAPIMessage.cs" />
+    <Compile Include="CrystalReports\Engine\MapObject.cs" />
+    <Compile Include="CrystalReports\Engine\Message.cs" />
+    <Compile Include="CrystalReports\Engine\Migration\AreaConverter.cs" />
+    <Compile Include="CrystalReports\Engine\Migration\ConnectionConverter.cs" />
+    <Compile Include="CrystalReports\Engine\Migration\FieldConverter.cs" />
+    <Compile Include="CrystalReports\Engine\Migration\FormatConverter.cs" />
+    <Compile Include="CrystalReports\Engine\Migration\GroupOptionsConverter.cs" />
+    <Compile Include="CrystalReports\Engine\Migration\ObjectConverter.cs" />
+    <Compile Include="CrystalReports\Engine\Migration\ParameterConverter.cs" />
+    <Compile Include="CrystalReports\Engine\Migration\PrintOptionsConverter.cs" />
+    <Compile Include="CrystalReports\Engine\Migration\ReportSourceConverter.cs" />
+    <Compile Include="CrystalReports\Engine\Migration\SortConverter.cs" />
+    <Compile Include="CrystalReports\Engine\Migration\SummaryConverter.cs" />
+    <Compile Include="CrystalReports\Engine\Migration\TypeConverter.cs" />
+    <Compile Include="CrystalReports\Engine\NumericFieldFormat.cs" />
+    <Compile Include="CrystalReports\Engine\ObjectFormat.cs" />
+    <Compile Include="CrystalReports\Engine\OlapGridObject.cs" />
+    <Compile Include="CrystalReports\Engine\ParameterFieldDefinition.cs" />
+    <Compile Include="CrystalReports\Engine\ParameterFieldDefinitions.cs" />
+    <Compile Include="CrystalReports\Engine\PEEngineOptions.cs" />
+    <Compile Include="CrystalReports\Engine\PictureObject.cs" />
+    <Compile Include="CrystalReports\Engine\PrintingConverter.cs" />
+    <Compile Include="CrystalReports\Engine\PrintOptions.cs" />
+    <Compile Include="CrystalReports\Engine\ReportClass.cs" />
+    <Compile Include="CrystalReports\Engine\ReportDefinition.cs" />
+    <Compile Include="CrystalReports\Engine\ReportDocument.cs" />
+    <Compile Include="CrystalReports\Engine\ReportObject.cs" />
+    <Compile Include="CrystalReports\Engine\ReportObjectProperty.cs" />
+    <Compile Include="CrystalReports\Engine\ReportObjects.cs" />
+    <Compile Include="CrystalReports\Engine\ReportOptions.cs" />
+    <Compile Include="CrystalReports\Engine\RunningTotalFieldDefinition.cs" />
+    <Compile Include="CrystalReports\Engine\RunningTotalFieldDefinitions.cs" />
+    <Compile Include="CrystalReports\Engine\SCRCollection.cs" />
+    <Compile Include="CrystalReports\Engine\Section.cs" />
+    <Compile Include="CrystalReports\Engine\SectionFormat.cs" />
+    <Compile Include="CrystalReports\Engine\Sections.cs" />
+    <Compile Include="CrystalReports\Engine\SortField.cs" />
+    <Compile Include="CrystalReports\Engine\SortFields.cs" />
+    <Compile Include="CrystalReports\Engine\SpecialVarFieldDefinition.cs" />
+    <Compile Include="CrystalReports\Engine\SQLExpressionFieldDefinition.cs" />
+    <Compile Include="CrystalReports\Engine\SQLExpressionFieldDefinitions.cs" />
+    <Compile Include="CrystalReports\Engine\STACaller.cs" />
+    <Compile Include="CrystalReports\Engine\SubreportObject.cs" />
+    <Compile Include="CrystalReports\Engine\Subreports.cs" />
+    <Compile Include="CrystalReports\Engine\SummaryFieldDefinition.cs" />
+    <Compile Include="CrystalReports\Engine\SummaryFieldDefinitions.cs" />
+    <Compile Include="CrystalReports\Engine\SummaryInfo.cs" />
+    <Compile Include="CrystalReports\Engine\Table.cs" />
+    <Compile Include="CrystalReports\Engine\TableLink.cs" />
+    <Compile Include="CrystalReports\Engine\TableLinks.cs" />
+    <Compile Include="CrystalReports\Engine\Tables.cs" />
+    <Compile Include="CrystalReports\Engine\TextObject.cs" />
+    <Compile Include="CrystalReports\Engine\TimeFieldFormat.cs" />
+    <Compile Include="CrystalReports\Engine\TopBottomNSortField.cs" />
+    <Compile Include="CrystalReports\Engine\UXDFileInfo.cs" />
+    <Compile Include="CrystalReports\Engine\UXDFormatInfo.cs" />
+    <Compile Include="CrystalReports\Engine\UXDJobInfo.cs" />
+    <Compile Include="CrystalReports\Engine\UXDMAPIOptions.cs" />
+    <Compile Include="CrystalReports\Engine\UXDPostFolderOptions.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ReportAppServer\CrystalReportDataRowView.cs" />
+    <Compile Include="ReportAppServer\CrystalReportDataView.cs" />
+    <Compile Include="ReportAppServer\CrystalReportDataViewColumn.cs" />
+    <Compile Include="ReportAppServer\CrystalReportDataViewColumns.cs" />
+    <Compile Include="ReportAppServer\CrystalReportDataViewEnumerator.cs" />
+    <Compile Include="ReportAppServer\DocumentUriEditor.cs" />
+    <Compile Include="ReportAppServer\DocumentUriPropertyDescriptor.cs" />
+    <Compile Include="ReportAppServer\EromPropertyBagConstants.cs" />
+    <Compile Include="ReportAppServer\InternalEnterpriseLogonInfo.cs" />
+    <Compile Include="ReportAppServer\IReportID.cs" />
+    <Compile Include="ReportAppServer\ISCDClientDocumentEvents_EventProvider.cs" />
+    <Compile Include="ReportAppServer\ISCDClientDocumentEvents_SinkHelper.cs" />
+    <Compile Include="ReportAppServer\RASUtils.cs" />
+    <Compile Include="ReportAppServer\ReportClientDocumentWrapper.cs" />
+    <Compile Include="ReportAppServer\ReportDataColumnPropertyDescriptor.cs" />
+    <Compile Include="ReportAppServer\ReportDataRelationPropertyDescriptor.cs" />
+    <Compile Include="ReportAppServer\ReportID.cs" />
+    <Compile Include="ReportAppServer\SubreportWrapper.cs" />
+    <Compile Include="ReportSource\CePropertyID.cs" />
+    <Compile Include="ReportSource\EnterpriseClient.cs" />
+    <Compile Include="ReportSource\EnterpriseException.cs" />
+    <Compile Include="ReportSource\EnterpriseHelper.cs" />
+    <Compile Include="ReportSource\EnterpriseLogonException.cs" />
+    <Compile Include="ReportSource\EnterpriseSessionNotInitializedException.cs" />
+    <Compile Include="ReportSource\EnterpriseXmlSerializationException.cs" />
+    <Compile Include="ReportSource\EromReportSourceBase.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="CrystalReports\Engine\CREngine.resources" />
+    <EmbeddedResource Include="CrystalReports\Engine\ReportDocument.bmp" />
+    <EmbeddedResource Include="ReportAppServer\CrystalReportDataView.bmp" />
+    <EmbeddedResource Include="ver.res" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CrystalDecisions.Shared\CrystalDecisions.Shared.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C934}</Project>
+      <Name>CrystalDecisions.Shared</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Web\System.Web.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A4}</Project>
+      <Name>System.Web</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

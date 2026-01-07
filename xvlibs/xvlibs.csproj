@@ -1,0 +1,187 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C99C}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>xvlibs</RootNamespace>
+    <AssemblyName>xvlibs</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoStdLib>true</NoStdLib>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Leadtools.Annotations" />
+    <Reference Include="Leadtools.Drawing" />
+    <Reference Include="Leadtools.MedicalViewer" />
+    <Reference Include="System.ServiceProcess" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AppEvents\DelegateEvents.cs" />
+    <Compile Include="AppType\AppEnum.cs" />
+    <Compile Include="AppUI\UIAction.cs" />
+    <Compile Include="App\Properties\AlphaProperty.cs" />
+    <Compile Include="App\Properties\AnnotationProperty.cs" />
+    <Compile Include="App\Properties\AppProperty.cs" />
+    <Compile Include="App\Properties\BaudRate.cs" />
+    <Compile Include="App\Properties\BitStored.cs" />
+    <Compile Include="App\Properties\CellProperty.cs" />
+    <Compile Include="App\Properties\ConvertProperty.cs" />
+    <Compile Include="App\Properties\CropProperty.cs" />
+    <Compile Include="App\Properties\DicomPrintType.cs" />
+    <Compile Include="App\Properties\ExposureType.cs" />
+    <Compile Include="App\Properties\FreeMode.cs" />
+    <Compile Include="App\Properties\frm_COMProperties.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="App\Properties\frm_COMProperties.Designer.cs">
+      <DependentUpon>frm_COMProperties.cs</DependentUpon>
+    </Compile>
+    <Compile Include="App\Properties\frm_Properties.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="App\Properties\frm_Properties.Designer.cs">
+      <DependentUpon>frm_Properties.cs</DependentUpon>
+    </Compile>
+    <Compile Include="App\Properties\FullScreenType.cs" />
+    <Compile Include="App\Properties\GCOMProperty.cs" />
+    <Compile Include="App\Properties\GCOMType.cs" />
+    <Compile Include="App\Properties\LANType.cs" />
+    <Compile Include="App\Properties\MagnifyProperty.cs" />
+    <Compile Include="App\Properties\MarkerProperty.cs" />
+    <Compile Include="App\Properties\PrintProperty.cs" />
+    <Compile Include="App\Properties\PropertyLib.cs" />
+    <Compile Include="App\Properties\RatioType.cs" />
+    <Compile Include="App\Properties\SaveThumbType.cs" />
+    <Compile Include="App\Properties\SaveType.cs" />
+    <Compile Include="App\Properties\ScaleProperty.cs" />
+    <Compile Include="App\Properties\StoreType.cs" />
+    <Compile Include="App\Properties\TestProperty.cs" />
+    <Compile Include="App\Properties\ThumbProperty.cs" />
+    <Compile Include="App\Properties\VerifyType.cs" />
+    <Compile Include="App\Properties\WLProperty.cs" />
+    <Compile Include="App\Properties\WorklistType.cs" />
+    <Compile Include="CmLibs\action.cs" />
+    <Compile Include="CmLibs\ActionResult.cs" />
+    <Compile Include="CmLibs\BaseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CmLibs\BaseForm.Designer.cs">
+      <DependentUpon>BaseForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CmLibs\ClickAction.cs" />
+    <Compile Include="CmLibs\CustomerInfo.cs" />
+    <Compile Include="CmLibs\globalVariables.cs" />
+    <Compile Include="CmLibs\Utility.cs" />
+    <Compile Include="CmLibs\_Logger.cs" />
+    <Compile Include="FPDType\DRTechFPD_UnifiedEthernet.cs" />
+    <Compile Include="FPDType\ToshibaFPD.cs" />
+    <Compile Include="Libs\Class1.cs" />
+    <Compile Include="Libs\frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Libs\frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Libs\frmLogin_1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Libs\frmLogin_1.Designer.cs">
+      <DependentUpon>frmLogin_1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Libs\main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Libs\main.Designer.cs">
+      <DependentUpon>main.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <DependentUpon>Settings.settings</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="SView\DataAccess.cs" />
+    <Compile Include="SView\ExportExcel.cs" />
+    <Compile Include="SView\mdlStatic.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="App\Properties\frm_COMProperties.resources" />
+    <EmbeddedResource Include="App\Properties\frm_Properties.resources" />
+    <EmbeddedResource Include="Libs\frmLogin.resources" />
+    <EmbeddedResource Include="Libs\frmLogin_1.resources" />
+    <EmbeddedResource Include="Libs\main.resources" />
+    <EmbeddedResource Include="Properties\Resources.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Janus.Windows.GridEX.v3\Janus.Windows.GridEX.v3.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C94C}</Project>
+      <Name>Janus.Windows.GridEX.v3</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Leadtools\Leadtools.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C95A}</Project>
+      <Name>Leadtools</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Microsoft.VisualBasic\Microsoft.VisualBasic.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C96B}</Project>
+      <Name>Microsoft.VisualBasic</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\mscorlib\mscorlib.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A2}</Project>
+      <Name>mscorlib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Data\System.Data.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A3}</Project>
+      <Name>System.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Drawing\System.Drawing.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A5}</Project>
+      <Name>System.Drawing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Windows.Forms\System.Windows.Forms.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A6}</Project>
+      <Name>System.Windows.Forms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System.Xml\System.Xml.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A7}</Project>
+      <Name>System.Xml</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\System\System.csproj">
+      <Project>{50C5F8C9-EB5C-447E-BCF4-725BA2A2C9A8}</Project>
+      <Name>System</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

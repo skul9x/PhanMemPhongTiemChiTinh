@@ -1,0 +1,107 @@
+﻿using System;
+
+namespace Microsoft.VisualBasic.CompilerServices
+{
+	// Token: 0x020000BF RID: 191
+	internal enum tagVT : short
+	{
+		// Token: 0x040004BB RID: 1211
+		VT_EMPTY,
+		// Token: 0x040004BC RID: 1212
+		VT_NULL,
+		// Token: 0x040004BD RID: 1213
+		VT_I2,
+		// Token: 0x040004BE RID: 1214
+		VT_I4,
+		// Token: 0x040004BF RID: 1215
+		VT_R4,
+		// Token: 0x040004C0 RID: 1216
+		VT_R8,
+		// Token: 0x040004C1 RID: 1217
+		VT_CY,
+		// Token: 0x040004C2 RID: 1218
+		VT_DATE,
+		// Token: 0x040004C3 RID: 1219
+		VT_BSTR,
+		// Token: 0x040004C4 RID: 1220
+		VT_DISPATCH,
+		// Token: 0x040004C5 RID: 1221
+		VT_ERROR,
+		// Token: 0x040004C6 RID: 1222
+		VT_BOOL,
+		// Token: 0x040004C7 RID: 1223
+		VT_VARIANT,
+		// Token: 0x040004C8 RID: 1224
+		VT_UNKNOWN,
+		// Token: 0x040004C9 RID: 1225
+		VT_DECIMAL,
+		// Token: 0x040004CA RID: 1226
+		VT_I1 = 16,
+		// Token: 0x040004CB RID: 1227
+		VT_UI1,
+		// Token: 0x040004CC RID: 1228
+		VT_UI2,
+		// Token: 0x040004CD RID: 1229
+		VT_UI4,
+		// Token: 0x040004CE RID: 1230
+		VT_I8,
+		// Token: 0x040004CF RID: 1231
+		VT_UI8,
+		// Token: 0x040004D0 RID: 1232
+		VT_INT,
+		// Token: 0x040004D1 RID: 1233
+		VT_UINT,
+		// Token: 0x040004D2 RID: 1234
+		VT_VOID,
+		// Token: 0x040004D3 RID: 1235
+		VT_HRESULT,
+		// Token: 0x040004D4 RID: 1236
+		VT_PTR,
+		// Token: 0x040004D5 RID: 1237
+		VT_SAFEARRAY,
+		// Token: 0x040004D6 RID: 1238
+		VT_CARRAY,
+		// Token: 0x040004D7 RID: 1239
+		VT_USERDEFINED,
+		// Token: 0x040004D8 RID: 1240
+		VT_LPSTR,
+		// Token: 0x040004D9 RID: 1241
+		VT_LPWSTR,
+		// Token: 0x040004DA RID: 1242
+		VT_RECORD = 36,
+		// Token: 0x040004DB RID: 1243
+		VT_FILETIME = 64,
+		// Token: 0x040004DC RID: 1244
+		VT_BLOB,
+		// Token: 0x040004DD RID: 1245
+		VT_STREAM,
+		// Token: 0x040004DE RID: 1246
+		VT_STORAGE,
+		// Token: 0x040004DF RID: 1247
+		VT_STREAMED_OBJECT,
+		// Token: 0x040004E0 RID: 1248
+		VT_STORED_OBJECT,
+		// Token: 0x040004E1 RID: 1249
+		VT_BLOB_OBJECT,
+		// Token: 0x040004E2 RID: 1250
+		VT_CF,
+		// Token: 0x040004E3 RID: 1251
+		VT_CLSID,
+		// Token: 0x040004E4 RID: 1252
+		VT_BSTR_BLOB = 4095,
+		// Token: 0x040004E5 RID: 1253
+		VT_VECTOR,
+		// Token: 0x040004E6 RID: 1254
+		VT_ARRAY = 8192,
+		// Token: 0x040004E7 RID: 1255
+		VT_BYREF = 16384,
+		// Token: 0x040004E8 RID: 1256
+		VT_RESERVED = -32768,
+		// Token: 0x040004E9 RID: 1257
+		VT_ILLEGAL = -1,
+		// Token: 0x040004EA RID: 1258
+		VT_ILLEGALMASKED = 4095,
+		// Token: 0x040004EB RID: 1259
+		VT_TYPEMASK = 4095
+	}
+}

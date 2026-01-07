@@ -1,0 +1,18 @@
+﻿using System;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+using Microsoft.VisualC;
+
+namespace Gdiplus
+{
+	// Token: 0x02000389 RID: 905
+	[DebugInfoInPDB]
+	[NativeCppClass]
+	[MiscellaneousBits(64)]
+	[StructLayout(LayoutKind.Sequential, Size = 8)]
+	internal struct PointF
+	{
+		// Token: 0x04000C03 RID: 3075
+		private float a;
+	}
+}

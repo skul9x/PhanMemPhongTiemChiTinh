@@ -1,0 +1,12 @@
+﻿using System;
+using System.Runtime.CompilerServices;
+using Microsoft.VisualC;
+
+// Token: 0x02000071 RID: 113
+[MiscellaneousBits(64)]
+[NativeCppClass]
+[DebugInfoInPDB]
+internal enum tagDVASPECT
+{
+
+}
